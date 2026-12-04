@@ -107,6 +107,12 @@ bash cmd.bash dev stop         # 停 5174
 
 Compose 调用约束：必须 `docker compose --project-directory . -f config/docker-compose.prod.yml ...`，否则 `env_file` 解析到 `config/.env` 报错。
 
+### 6.1 工作树边界
+
+- 本目录是公开仓工作树，只承载 `main` 的可公开内容；本地开发/运行环境在独立工作树，不在本目录。
+- 不要在本目录启动 Docker/ComfyUI，也不要把本地私有词库、插件或运行数据复制进来。
+- 公开提交只在本目录进行；`remote.origin.push` 已限制为 `main`，不要使用 `--all` / `--mirror`。
+
 ## 7. 文档与记忆纪律
 
 **四类落点，别开第五类：**
