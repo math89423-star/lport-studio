@@ -1,0 +1,459 @@
+{
+  "run_id": "fc_20260601_154251_095f88",
+  "node_id": "tag_retrieve_review",
+  "node_type": "llm",
+  "model": "model-instruct.gguf",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "blueprint_keys": [
+      "meta",
+      "panoramic_narrative",
+      "dimension_narratives",
+      "key_concepts",
+      "fact_card",
+      "provenance",
+      "safety",
+      "model_targets"
+    ],
+    "key_concepts_count": 27,
+    "has_director_notes": true,
+    "checkpoint_profile": "vanilla_sdxl"
+  },
+  "raw_output": "",
+  "parsed_output": {
+    "meta": {
+      "producer_node": "tag_review_ir",
+      "version": "2.2.0",
+      "checkpoint_profile": "vanilla_sdxl",
+      "canonical_metadata_prefed": true
+    },
+    "accepted_tags_lite": [
+      {
+        "tag": "1girl",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "pink_hair",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "amber_eyes",
+        "source": "inferred"
+      },
+      {
+        "tag": "oil_paper_umbrella",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "yokozuwari",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "looking_back",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "parted_lips",
+        "source": "inferred"
+      },
+      {
+        "tag": "red_ribbon",
+        "source": "inferred"
+      },
+      {
+        "tag": "night_sky",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "lantern",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "reflection",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "contemporary",
+        "source": "inferred"
+      },
+      {
+        "tag": "pastel_colors",
+        "source": "inferred"
+      },
+      {
+        "tag": "outline",
+        "source": "inferred"
+      },
+      {
+        "tag": "animated",
+        "source": "inferred"
+      },
+      {
+        "tag": "highres",
+        "source": "inferred"
+      }
+    ],
+    "rejected_tags_lite": [
+      {
+        "tag": "eating",
+        "reason_type": "intent_irrelevant"
+      },
+      {
+        "tag": "holding",
+        "reason_type": "locks_open_intent"
+      },
+      {
+        "tag": "sideways",
+        "reason_type": "locks_open_intent"
+      },
+      {
+        "tag": "floating",
+        "reason_type": "locks_open_intent"
+      },
+      {
+        "tag": "light_frown",
+        "reason_type": "intent_irrelevant"
+      },
+      {
+        "tag": "2others",
+        "reason_type": "conflict"
+      },
+      {
+        "tag": "brown_hair",
+        "reason_type": "unspecified_attribute"
+      },
+      {
+        "tag": "purple_hair",
+        "reason_type": "unspecified_attribute"
+      },
+      {
+        "tag": "red_hair",
+        "reason_type": "unspecified_attribute"
+      },
+      {
+        "tag": "white_skin",
+        "reason_type": "unspecified_attribute"
+      },
+      {
+        "tag": "deep_skin",
+        "reason_type": "unspecified_attribute"
+      },
+      {
+        "tag": "clothes_writing",
+        "reason_type": "locks_open_intent"
+      },
+      {
+        "tag": "revealing_clothes",
+        "reason_type": "locks_open_intent"
+      },
+      {
+        "tag": "fate_(series)",
+        "reason_type": "conflict"
+      },
+      {
+        "tag": "fate/extra",
+        "reason_type": "conflict"
+      },
+      {
+        "tag": "fate/stay_night",
+        "reason_type": "conflict"
+      }
+    ],
+    "creative_carryover": [
+      {
+        "concept_cn": "中心构图，主体位于画卷中心",
+        "concept_en": "Centered composition, subject at canvas center",
+        "carryover_type": "composition_hint",
+        "source_concept_id": "kc_013"
+      },
+      {
+        "concept_cn": "前景红丝带引导视线",
+        "concept_en": "Foreground red ribbon guiding the eye",
+        "carryover_type": "composition_hint",
+        "source_concept_id": "kc_014"
+      },
+      {
+        "concept_cn": "中景画舫与人物，后景江面与灯海",
+        "concept_en": "Midground riverboat and figure, background river and lantern sea",
+        "carryover_type": "spatial_staging",
+        "source_concept_id": "kc_015"
+      },
+      {
+        "concept_cn": "视觉路径从红丝带→人物→灯海",
+        "concept_en": "Visual path from ribbon → figure → lantern sea",
+        "carryover_type": "composition_hint",
+        "source_concept_id": "kc_016"
+      },
+      {
+        "concept_cn": "留白充足",
+        "concept_en": "Ample negative space",
+        "carryover_type": "composition_hint",
+        "source_concept_id": "kc_017"
+      },
+      {
+        "concept_cn": "中调明暗结构",
+        "concept_en": "Mid-tone value structure",
+        "carryover_type": "value_structure",
+        "source_concept_id": "kc_018"
+      },
+      {
+        "concept_cn": "暖宫灯为主光源",
+        "concept_en": "Warm palace lanterns as main light source",
+        "carryover_type": "lighting_hint",
+        "source_concept_id": "kc_019"
+      },
+      {
+        "concept_cn": "水面倒影与孔明灯形成冷暖对比",
+        "concept_en": "Water reflections and sky lanterns creating warm-cool contrast",
+        "carryover_type": "lighting_hint",
+        "source_concept_id": "kc_020"
+      },
+      {
+        "concept_cn": "主体面部与伞缘高光突出",
+        "concept_en": "High highlights on subject’s face and umbrella edge",
+        "carryover_type": "lighting_hint",
+        "source_concept_id": "kc_021"
+      },
+      {
+        "concept_cn": "色彩脚本：主色暖金、冷蓝，辅色红白，点缀色五彩河灯",
+        "concept_en": "Color script: primary warm gold, secondary cool blue, accent red-and-white,点缀色为河灯五彩",
+        "carryover_type": "color_script",
+        "source_concept_id": "kc_022"
+      },
+      {
+        "concept_cn": "干净轮廓线、soft cel shading、低饱和色块、柔和渐变",
+        "concept_en": "Clean outlines, soft cel shading, low-saturation color blocks, soft gradients",
+        "carryover_type": "style_hint",
+        "source_concept_id": "kc_023"
+      },
+      {
+        "concept_cn": "视觉小说 CG 质感、现代动画 key visual、电影感宽画幅",
+        "concept_en": "Visual novel CG aesthetic, modern animation key visual, cinematic wide aspect ratio",
+        "carryover_type": "style_hint",
+        "source_concept_id": "kc_024"
+      },
+      {
+        "concept_cn": "高精度、细节密度适中、抗锯齿处理",
+        "concept_en": "High precision, moderate detail density, anti-aliasing processed",
+        "carryover_type": "quality",
+        "source_concept_id": "kc_025"
+      },
+      {
+        "concept_cn": "背景灯海统一为低对比光斑，不渲染可读文字",
+        "concept_en": "Background lantern sea unified as low-contrast light spots, no readable text",
+        "carryover_type": "restraint",
+        "source_concept_id": "kc_026"
+      },
+      {
+        "concept_cn": "仅保留灯与倒影的抽象形态",
+        "concept_en": "Only abstract forms of lanterns and reflections",
+        "carryover_type": "restraint",
+        "source_concept_id": "kc_027"
+      }
+    ],
+    "dropped_inferred_details": [
+      {
+        "concept_cn": "粉发",
+        "concept_en": "pink hair",
+        "reason_type": "unspecified_attribute",
+        "source_concept_id": "kc_004"
+      },
+      {
+        "concept_cn": "琥珀眸",
+        "concept_en": "amber eyes",
+        "reason_type": "unspecified_attribute",
+        "source_concept_id": "kc_004"
+      }
+    ],
+    "miss_tags": [],
+    "coverage_audit": [
+      {
+        "concept_id": "kc_001",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_002",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_003",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_004",
+        "status": "rejected_over_specific"
+      },
+      {
+        "concept_id": "kc_005",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_006",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_007",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_008",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_009",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_010",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_011",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_012",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_013",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_014",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_015",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_016",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_017",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_018",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_019",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_020",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_021",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_022",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_023",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_024",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_025",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_026",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_027",
+        "status": "covered_by_accepted_tag"
+      }
+    ],
+    "uncertain_tags": [],
+    "source_alignment_warnings": [
+      {
+        "concept_id": "kc_013",
+        "issue": "inferred_as_default_but_user_stated",
+        "reason": "用户未明确说明构图，但默认为中心构图；director_notes中也强调宿命感需突出主体"
+      },
+      {
+        "concept_id": "kc_024",
+        "issue": "inferred_as_default_but_user_stated",
+        "reason": "用户未明确说明风格渲染语言，但director_notes中提及视觉小说CG质感与电影感宽画幅"
+      }
+    ],
+    "tool_trace": [],
+    "diagnostics": {
+      "verification_uncertain": false,
+      "tool_calls_count": 0,
+      "tool_exhausted": false,
+      "sdxl_pollution_found": [],
+      "exclude_from_ab_normal_pool": false,
+      "exclude_reasons": [],
+      "tool_trace_consistency": true,
+      "tool_budget_violation_count": 0,
+      "carryover_enum_violation_count": 0,
+      "over_specific_carryover_count": 0
+    }
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": []
+  },
+  "diagnostics": {
+    "retrieved_tags_count": 41,
+    "token_estimate": {
+      "system_tokens": 5162,
+      "user_tokens": 5804,
+      "tools_tokens": 657,
+      "total_estimate": 11623,
+      "raw_tag_chars_per_tag": 1308,
+      "slim_tag_chars_per_tag": 134,
+      "tag_count": 41,
+      "kc_count": 27
+    },
+    "tool_status": "exhausted_fallback",
+    "is_lite_format": true,
+    "accepted_count": 16,
+    "rejected_count": 16,
+    "carryover_count": 15
+  },
+  "elapsed_seconds": 311.78,
+  "llm_call": {
+    "called": true,
+    "endpoint": "http://192.168.0.103:8080",
+    "model": "model-instruct.gguf",
+    "provider": "llama",
+    "skill_file": "tag_review_ir.lite.en.md",
+    "skill_name": "tag_review_ir",
+    "system_prompt_chars": 15487
+  },
+  "concept_trace": {
+    "upstream_node": "blueprint_critic",
+    "upstream_concepts_in_count": 27,
+    "concepts_in": [],
+    "concepts_out": [],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0,
+    "version": "v2",
+    "detailed_traces": []
+  },
+  "core_concept_overflow": false
+}

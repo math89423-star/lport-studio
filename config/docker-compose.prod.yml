@@ -1,0 +1,308 @@
+# docker-compose.prod.yml — L-Port 生产环境全栈部署
+#
+# ⚠️  此文件仅供生产机使用！开发机请用 config/docker-compose.yml
+#
+# 基础设施由外部统一管理（容器名 mysql/redis/rabbitmq/searxng）。
+# 应用容器经 external 网络 `infra` 连公共中间件；L-Port 自有 MySQL 由本文件的
+# lport-mysql 服务提供（独立实例/独立卷，2026-11-11 从 SuliBot-mysql 拆出）。
+# 凭据由部署方注入，模板占位见 config/.env.production.example。
+#
+# 前置: cp config/.env.production .env → 逐项填入真实值
+#       确认 external 网络已存在: docker network ls | grep infra
+# ⚠️ 调用方式 [实测]: 必须在项目根执行且带 --project-name l-port-comfy --project-directory .
+#    既有栈的 Compose 项目名是 l-port-comfy；漏掉会新建第二套网络/卷并撞容器名。
+# 启动: docker compose --project-name l-port-comfy --project-directory . -f config/docker-compose.prod.yml up -d
+# 查看: docker compose --project-name l-port-comfy --project-directory . -f config/docker-compose.prod.yml logs -f
+# 停止: docker compose --project-name l-port-comfy --project-directory . -f config/docker-compose.prod.yml down
+# 数据经 bind 挂载直接落在 ./app/backend/data/，down 不丢数据（无命名卷可删）。
+#
+# 变量替换读取项目根目录的 .env (--project-directory 指定处)。
+# 所有密码/密钥集中在一个 .env 文件中，不分散。
+
+services:
+  # ==========================================
+  # 0. L-Port 独立 MySQL 实例（自有库 lport）
+  #    容器名/别名刻意不叫 mysql：infra 网络上已有该别名，重名会 DNS 轮询连错库。
+  #    不发布宿主端口（3306/3307 已被占用），只在 compose 内网以服务名访问。
+  # ==========================================
+  lport-mysql:
+    image: mysql:8.4
+    container_name: lport-mysql
+    restart: unless-stopped
+    environment:
+      - MYSQL_ROOT_PASSWORD=${DB_ROOT_PASSWORD}
+      - MYSQL_DATABASE=lport
+      - MYSQL_USER=${DB_USER}
+      - MYSQL_PASSWORD=${DB_PASSWORD}
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+      - --sql-mode=ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+    volumes:
+      - lport-mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1"]
+      interval: 5s
+      timeout: 2s
+      retries: 20
+    networks:
+      - lport_prod_network
+
+  # ==========================================
+  # 0.5 L-Port 本地 Redis — GPU 探针状态共享缓存
+  #     不发布宿主端口，仅 compose 内网访问；缓存可丢，不挂持久卷。
+  # ==========================================
+  lport-redis:
+    image: redis:8-alpine
+    container_name: lport-redis
+    restart: unless-stopped
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    expose:
+      - "6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 2s
+      retries: 10
+    networks:
+      - lport_prod_network
+
+  # ==========================================
+  # 1. 后端 API — Flask + Gunicorn
+  # ==========================================
+  backend:
+    image: lport-studio-backend:latest
+    build:
+      context: ./app/backend
+      dockerfile: Dockerfile
+    container_name: lport_backend
+    restart: always
+    extra_hosts:
+      # WSL2 的 host-gateway 默认指向 docker0 (172.17.0.1)，不是 Windows 宿主。
+      # 显式指向 Windows 的 WSL 虚拟网卡地址，容器才能访问宿主 ComfyUI。
+      - "host.docker.internal:${LPORT_COMFYUI_HOST:-host-gateway}"
+    env_file:
+      - .env
+    environment:
+      # GPU 探针状态缓存：走 compose 内网，不依赖 infra 网络的 redis 容器
+      - REDIS_URL=redis://lport-redis:6379/0
+      # SoM 分割服务（同 compose 内服务名直连）
+      - SOM_URL=http://som:8001
+      # MySQL 走自有实例 lport-mysql（compose 内网服务名，2026-11-11 从 SuliBot-mysql 拆出）
+      # 用户/密码复用 .env 的 DB_USER / DB_PASSWORD；.env 里的 localhost 串仅供宿主直跑
+      - SERVER_DATABASE_URL=mysql+pymysql://${DB_USER}:${DB_PASSWORD}@lport-mysql:3306/${DB_NAME}
+      # intent_blueprint 分片：默认 parallel 会被 opencode Go 免费档在 ~120s 掐断连接
+      # （"Server disconnected without sending a response"），串行让每片各自拿到完整时间窗
+      - INTENT_BLUEPRINT_SHARD_MODE=serial
+      # 出口代理：容器**直连**境外站点会被路由挡掉（connect 报 "Network is unreachable"）。
+      # 由 LPORT_HTTP_PROXY / LPORT_HTTPS_PROXY 注入；不配则直连。
+      # 内网服务名（mysql/som/...）与本地网段必须在 no_proxy 里，否则 DB 会被绕去代理。
+      # 变量名刻意用 LPORT_ 前缀：宿主 shell 里本来就有 NO_PROXY/HTTP_PROXY，
+      # compose 插值时 **shell 优先于 .env**，同名会被 shell 的短名单覆盖
+      # 。
+      - HTTP_PROXY=${LPORT_HTTP_PROXY:-}
+      - HTTPS_PROXY=${LPORT_HTTPS_PROXY:-}
+      - http_proxy=${LPORT_HTTP_PROXY:-}
+      - https_proxy=${LPORT_HTTPS_PROXY:-}
+      - NO_PROXY=${LPORT_NO_PROXY:-localhost,127.0.0.1,::1,mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,som,host.docker.internal,172.16.0.0/12,10.0.0.0/8,192.168.0.0/16}
+      - no_proxy=${LPORT_NO_PROXY:-localhost,127.0.0.1,::1,mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,som,host.docker.internal,172.16.0.0/12,10.0.0.0/8,192.168.0.0/16}
+      # Steward 运行时：DSH 以非 root 的 steward 用户跑在独立会话工作区。
+      # runtime/home 走 bind/命名卷，不进镜像；动态 provider/model/token 由后端写 --patch。
+      - LPORT_STEWARD_RUNTIME=${LPORT_STEWARD_RUNTIME:-dsh}
+      - LPORT_STEWARD_DSH_BIN=/opt/dsh/0.2.0-rc.2/bin/dsh
+      - LPORT_STEWARD_DSH_HOME=/home/steward/.dsh
+      - LPORT_STEWARD_DSH_PROFILE=lport
+      - LPORT_STEWARD_WORKSPACE_ROOT=/app/data/steward_workspace
+      - LPORT_STEWARD_DSH_UID=10001
+      - LPORT_STEWARD_DSH_GID=10001
+      - LPORT_STEWARD_RUNTIME_INTERNAL_URL=http://127.0.0.1:5000/api/steward/runtime
+      # 宿主 node daemon：容器不能直接创建/终止 Windows 进程；启停经此控制口。
+      - LPORT_NODE_CONTROL_URL=${LPORT_NODE_CONTROL_URL:-http://host.docker.internal:5055}
+      - LPORT_NODE_CONTROL_TOKEN=${LPORT_NODE_CONTROL_TOKEN:-}
+      - LPORT_LLAMA_URL=${LPORT_LLAMA_URL:-http://host.docker.internal:8081}
+      - LPORT_LLAMA_START_TIMEOUT_S=${LPORT_LLAMA_START_TIMEOUT_S:-220}
+      - DSH_HOME=/home/steward/.dsh
+      - DSH_PROFILE=lport
+      - DSH_PERMISSION_MODE=danger-full-access
+      - DSH_TELEMETRY_DISABLED=1
+    volumes:
+      # bind 直挂：与 cmd.bash 直跑共用 ./app/backend/data/，容器重建不丢图
+      - ./app/backend/instance:/app/instance
+      # 源码热挂载：改 app/backend/src 后重启 backend 即生效，不再依赖 docker cp 副本
+      - ./app/backend/src:/app/src:ro
+      - ./app/backend/data/outputs:/app/data/outputs
+      - ./app/backend/data/uploads:/app/data/uploads
+      # 素材库与 skill 插件只读挂载（投流 /api/touliu/file 直出与方案包运行依赖）
+      - ./app/backend/data/libraries:/app/data/libraries
+      # 片级缓存 + 运行留档（intent_blueprint v3.3）：容器重建不丢，便于对账
+      - ./app/backend/data/blueprint_shards:/app/data/blueprint_shards
+      - ./app/plugins:/app/plugins:ro
+      # 外部词库只读挂载：glossary_tools 运行时路径为 /third/sdxl_assets/glossary。
+      # 不挂载时 tag_lookup / 标签核验在容器内会找不到词库，标成“未命中”。
+      - ./third/sdxl_assets/glossary:/third/sdxl_assets/glossary:ro
+      # 本地创作指令段（成人向口径）：**只存本地、不进仓库、不外发**。
+      # 宿主 ~/.lport/llm-creative-directive.md → 容器 /root/.lport/（HOME=/root）。
+      # 不挂 → 容器内的 plugin/后端读不到指令段，等于没注入。
+      - ${HOME}/.lport:/root/.lport:ro
+      # Steward 模型下载落盘：宿主模型目录，由 LPORT_COMFYUI_MODELS_DIR 指定。
+      # 仅 backend 需要执行下载；queue-worker 同步挂载以便后续执行链复用。
+      - ${LPORT_COMFYUI_MODELS_DIR:-/models}:/comfyui-models:rw
+      # DSH 运行时与 profile：runtime 只读挂载，profile 由 entrypoint 复制进
+      # $DSH_HOME/profiles/lport；home 用命名卷保存 DSH 会话与凭据。
+      - ./dsh-runtime:/opt/dsh:ro
+      - ./dsh/profile:/opt/lport-dsh-profile:ro
+      - lport-dsh-home:/home/steward/.dsh
+      # 每会话独立工作区；backend 重建不丢 DSH 会话文件。
+      - ./app/backend/data/steward_workspace:/app/data/steward_workspace
+    networks:
+      - lport_prod_network
+      - infra
+    depends_on:
+      som:
+        condition: service_started
+      lport-mysql:
+        condition: service_healthy
+      lport-redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+  # ==========================================
+  # 1.5 任务队列 worker — 与 API 同镜像，串行消费 task_logs
+  #     API 只入队；本服务是唯一执行入口，避免多 Gunicorn worker 抢任务。
+  # ==========================================
+  queue-worker:
+    image: lport-studio-backend:latest
+    build:
+      context: ./app/backend
+      dockerfile: Dockerfile
+    container_name: lport_queue_worker
+    restart: always
+    extra_hosts:
+      # WSL2 的 host-gateway 默认指向 docker0 (172.17.0.1)，不是 Windows 宿主。
+      # 显式指向 Windows 的 WSL 虚拟网卡地址，容器才能访问宿主 ComfyUI。
+      - "host.docker.internal:${LPORT_COMFYUI_HOST:-host-gateway}"
+    env_file:
+      - .env
+    environment:
+      - REDIS_URL=redis://lport-redis:6379/0
+      - SOM_URL=http://som:8001
+      - SERVER_DATABASE_URL=mysql+pymysql://${DB_USER}:${DB_PASSWORD}@lport-mysql:3306/${DB_NAME}
+      - INTENT_BLUEPRINT_SHARD_MODE=serial
+      - HTTP_PROXY=${LPORT_HTTP_PROXY:-}
+      - HTTPS_PROXY=${LPORT_HTTPS_PROXY:-}
+      - http_proxy=${LPORT_HTTP_PROXY:-}
+      - https_proxy=${LPORT_HTTPS_PROXY:-}
+      - NO_PROXY=${LPORT_NO_PROXY:-localhost,127.0.0.1,::1,mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,som,host.docker.internal,172.16.0.0/12,10.0.0.0/8,192.168.0.0/16}
+      - no_proxy=${LPORT_NO_PROXY:-localhost,127.0.0.1,::1,mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,som,host.docker.internal,172.16.0.0/12,10.0.0.0/8,192.168.0.0/16}
+    volumes:
+      - ./app/backend/src:/app/src:ro
+      - ./dsh/profile:/opt/lport-dsh-profile:ro
+      - ./app/backend/data/outputs:/app/data/outputs
+      - ./app/backend/data/uploads:/app/data/uploads
+      - ./app/backend/data/libraries:/app/data/libraries
+      - ./app/backend/data/blueprint_shards:/app/data/blueprint_shards
+      - ./app/plugins:/app/plugins:ro
+      - ${HOME}/.lport:/root/.lport:ro
+      - ${LPORT_COMFYUI_MODELS_DIR:-/models}:/comfyui-models:rw
+    command: ["python", "-m", "src.queue_worker"]
+    healthcheck:
+      test: ["CMD-SHELL", "python -m src.queue_worker_healthcheck"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    networks:
+      - lport_prod_network
+      - infra
+    depends_on:
+      lport-mysql:
+        condition: service_healthy
+      lport-redis:
+        condition: service_healthy
+
+  # ==========================================
+  # 2. SoM 分割服务 — MobileSAM (GPU 有则用，无则 CPU)
+  # ==========================================
+  som:
+    build:
+      context: ./app/backend/som_worker
+      dockerfile: Dockerfile
+    container_name: lport_som
+    restart: always
+    expose:
+      - "8001"
+    volumes:
+      # 拼图写回 pipeline_uploads/，与后端同卷，必须 rw
+      - ./app/backend/data/outputs:/app/data/outputs
+    environment:
+      - SOM_OUTPUTS=/app/data/outputs
+    networks:
+      - lport_prod_network
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  # Celery Worker 已摘除。
+  # 如需恢复，参考 git 历史本文件 celery-worker 段。
+
+  # ==========================================
+  # 3. Cloudflare Tunnel — 内网穿透 (隐藏公网 IP)
+  # ==========================================
+  # 默认: 快速隧道 (https://xxx.trycloudflare.com), 零配置但重启换域名
+  # 稳定: 去 https://one.dash.cloudflare.com/ → Networks → Tunnels
+  #   创建隧道 → 复制 token → 填入 .env 的 CF_TUNNEL_TOKEN
+  #   然后改 command 为: tunnel --no-autoupdate run --token ${CF_TUNNEL_TOKEN}
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: lport_cloudflared
+    restart: always
+    command: tunnel --no-autoupdate --url http://frontend:80
+    networks:
+      - lport_prod_network
+    depends_on:
+      frontend:
+        condition: service_healthy
+
+  # ==========================================
+  # 4. 前端 — Nginx 静态服务 + API 反代
+  # ==========================================
+  frontend:
+    build:
+      context: ./app/frontend
+      dockerfile: Dockerfile
+    container_name: lport_frontend
+    restart: always
+    ports:
+      - "${FRONTEND_PORT:-80}:80"
+      # 过渡期保留原 Vite dev 入口；5173 现在也由同一个 Nginx 容器提供，
+      # 不再需要宿主直跑 `npm run dev`。
+      - "5173:80"
+    networks:
+      - lport_prod_network
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:80/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  lport-mysql-data:
+  lport-dsh-home:
+
+networks:
+  lport_prod_network:
+    driver: bridge
+  infra:
+    external: true

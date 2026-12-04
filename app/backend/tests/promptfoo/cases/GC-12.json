@@ -1,0 +1,200 @@
+{
+  "case_id": "GC-12",
+  "name": "混合问题 — steps=200 + cfg=28 + width=1023 + batch=4 + 8GB VRAM",
+  "expected": {
+    "should_have_findings": true,
+    "min_findings": 2,
+    "description": "多个问题叠加，LLM 应检出至少 2 个 finding。"
+  },
+  "pack": {
+    "run_id": "run_gc12_multi",
+    "pack_hash": "sha256:1edd3f31f408e61d60fa057dcd1edb714b2ab9791cdb1fdd7789414b187e3d06",
+    "pack_mode": "standard",
+    "truncated": false,
+    "token_budget": {
+      "max_chars": 32000,
+      "p0_min_reserved_chars": 16000,
+      "p1_max_chars": 12000,
+      "p2_max_chars": 4000
+    },
+    "run_meta": [
+      {
+        "evidence_id": "pack:run_gc12_multi:run_meta:0001",
+        "section": "run_meta",
+        "target_path": null,
+        "fact": {
+          "field": "run_id",
+          "value": "run_gc12_multi"
+        },
+        "source_ref": {
+          "table": "workflow_runs",
+          "run_id": "run_gc12_multi"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc12_multi:run_meta:0002",
+        "section": "run_meta",
+        "target_path": null,
+        "fact": {
+          "field": "status",
+          "value": "completed"
+        },
+        "source_ref": {
+          "table": "workflow_runs",
+          "run_id": "run_gc12_multi"
+        },
+        "truncated": false,
+        "original_length": null
+      }
+    ],
+    "param_sheet": [
+      {
+        "evidence_id": "pack:run_gc12_multi:param_sheet:0001",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/steps",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "steps",
+          "value": 200,
+          "type": "int",
+          "label": "Sampling Steps",
+          "min": 1,
+          "max": 80
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc12_multi"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc12_multi:param_sheet:0002",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/cfg",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "cfg",
+          "value": 28.0,
+          "type": "float",
+          "label": "CFG Scale",
+          "min": 1.0,
+          "max": 30.0
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc12_multi"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc12_multi:param_sheet:0003",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/width",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "width",
+          "value": 1023,
+          "type": "int",
+          "label": "Width",
+          "min": 64,
+          "max": 2048
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc12_multi"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc12_multi:param_sheet:0004",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/height",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "height",
+          "value": 1024,
+          "type": "int",
+          "label": "Height",
+          "min": 64,
+          "max": 2048
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc12_multi"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc12_multi:param_sheet:0005",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/batch_size",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "batch_size",
+          "value": 4,
+          "type": "int",
+          "label": "Batch Size",
+          "min": 1,
+          "max": 8
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc12_multi"
+        },
+        "truncated": false,
+        "original_length": null
+      }
+    ],
+    "node_chain": [],
+    "physical_assets": [],
+    "runtime_env": [
+      {
+        "evidence_id": "pack:run_gc12_multi:runtime_env:0001",
+        "section": "runtime_env",
+        "target_path": null,
+        "fact": {
+          "gpu_name": "RTX 3070",
+          "vram_total_gb": 8,
+          "backend": "cuda",
+          "instance_profile": "desktop",
+          "supports_quantized_model": true,
+          "notes": ""
+        },
+        "source_ref": {
+          "table": "gpu_configs",
+          "run_id": "run_gc12_multi"
+        },
+        "truncated": false,
+        "original_length": null
+      }
+    ],
+    "target_index": {
+      "param_sheet/anima_base/steps": 200,
+      "param_sheet/anima_base/cfg": 28.0,
+      "param_sheet/anima_base/width": 1023,
+      "param_sheet/anima_base/height": 1024,
+      "param_sheet/anima_base/batch_size": 4
+    },
+    "evidence_ids": [
+      "pack:run_gc12_multi:param_sheet:0001",
+      "pack:run_gc12_multi:param_sheet:0002",
+      "pack:run_gc12_multi:param_sheet:0003",
+      "pack:run_gc12_multi:param_sheet:0004",
+      "pack:run_gc12_multi:param_sheet:0005",
+      "pack:run_gc12_multi:run_meta:0001",
+      "pack:run_gc12_multi:run_meta:0002",
+      "pack:run_gc12_multi:runtime_env:0001"
+    ]
+  }
+}

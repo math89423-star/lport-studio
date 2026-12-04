@@ -1,0 +1,249 @@
+{
+  "run_id": "run_resource_risk_001",
+  "pack_hash": "sha256:resource-risk-fixture",
+  "pack_mode": "standard",
+  "truncated": false,
+  "token_budget": {
+    "max_chars": 32000,
+    "p0_min_reserved_chars": 16000,
+    "p1_max_chars": 12000,
+    "p2_max_chars": 4000
+  },
+  "run_meta": [
+    {
+      "evidence_id": "pack:run_resource_risk_001:run_meta:0001",
+      "section": "run_meta",
+      "target_path": null,
+      "fact": { "field": "run_id", "value": "run_resource_risk_001" },
+      "source_ref": { "table": "workflow_runs", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    }
+  ],
+  "param_sheet": [
+    {
+      "evidence_id": "pack:run_resource_risk_001:param_sheet:0001",
+      "section": "param_sheet",
+      "target_path": "param_sheet/anima_base/width",
+      "fact": {
+        "schema_id": "anima_base",
+        "field": "width",
+        "value": 4096,
+        "type": "int",
+        "label": "Width",
+        "min": 64,
+        "max": 4096
+      },
+      "source_ref": { "table": "param_schemas", "schema_id": "anima_base", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    },
+    {
+      "evidence_id": "pack:run_resource_risk_001:param_sheet:0002",
+      "section": "param_sheet",
+      "target_path": "param_sheet/anima_base/height",
+      "fact": {
+        "schema_id": "anima_base",
+        "field": "height",
+        "value": 4096,
+        "type": "int",
+        "label": "Height",
+        "min": 64,
+        "max": 4096
+      },
+      "source_ref": { "table": "param_schemas", "schema_id": "anima_base", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    },
+    {
+      "evidence_id": "pack:run_resource_risk_001:param_sheet:0003",
+      "section": "param_sheet",
+      "target_path": "param_sheet/anima_base/batch_size",
+      "fact": {
+        "schema_id": "anima_base",
+        "field": "batch_size",
+        "value": 4,
+        "type": "int",
+        "label": "Batch Size",
+        "min": 1,
+        "max": 8
+      },
+      "source_ref": { "table": "param_schemas", "schema_id": "anima_base", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    },
+    {
+      "evidence_id": "pack:run_resource_risk_001:param_sheet:0004",
+      "section": "param_sheet",
+      "target_path": "param_sheet/anima_base/precision",
+      "fact": {
+        "schema_id": "anima_base",
+        "field": "precision",
+        "value": "fp16",
+        "type": "string",
+        "label": "Precision"
+      },
+      "source_ref": { "table": "param_schemas", "schema_id": "anima_base", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    }
+  ],
+  "node_chain": [],
+  "physical_assets": [
+    {
+      "evidence_id": "pack:run_resource_risk_001:physical_assets:0001",
+      "section": "physical_assets",
+      "target_path": null,
+      "fact": {
+        "asset_id": "sdxl_base_fp16",
+        "name": "SDXL Base",
+        "family": "sdxl",
+        "semantic_role": "base_model",
+        "precision": "fp16",
+        "file_size_bytes": 6930000000,
+        "local_path_exists": true,
+        "estimated_vram_gb": 6.5,
+        "tags": ["base", "sdxl"]
+      },
+      "source_ref": { "table": "federated_assets", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    }
+  ],
+  "runtime_env": [
+    {
+      "evidence_id": "pack:run_resource_risk_001:runtime_env:0001",
+      "section": "runtime_env",
+      "target_path": null,
+      "fact": {
+        "gpu_name": "RTX 3070",
+        "vram_total_gb": 8,
+        "backend": "cuda",
+        "instance_profile": "desktop",
+        "supports_quantized_model": true,
+        "notes": ""
+      },
+      "source_ref": { "table": "gpu_configs", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    }
+  ],
+  "target_index": {
+    "param_sheet/anima_base/width": 4096,
+    "param_sheet/anima_base/height": 4096,
+    "param_sheet/anima_base/batch_size": 4,
+    "param_sheet/anima_base/precision": "fp16"
+  },
+  "evidence_index": {
+    "pack:run_resource_risk_001:run_meta:0001": {
+      "evidence_id": "pack:run_resource_risk_001:run_meta:0001",
+      "section": "run_meta",
+      "target_path": null,
+      "fact": { "field": "run_id", "value": "run_resource_risk_001" },
+      "source_ref": { "table": "workflow_runs", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    },
+    "pack:run_resource_risk_001:param_sheet:0001": {
+      "evidence_id": "pack:run_resource_risk_001:param_sheet:0001",
+      "section": "param_sheet",
+      "target_path": "param_sheet/anima_base/width",
+      "fact": {
+        "schema_id": "anima_base",
+        "field": "width",
+        "value": 4096,
+        "type": "int",
+        "label": "Width",
+        "min": 64,
+        "max": 4096
+      },
+      "source_ref": { "table": "param_schemas", "schema_id": "anima_base", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    },
+    "pack:run_resource_risk_001:param_sheet:0002": {
+      "evidence_id": "pack:run_resource_risk_001:param_sheet:0002",
+      "section": "param_sheet",
+      "target_path": "param_sheet/anima_base/height",
+      "fact": {
+        "schema_id": "anima_base",
+        "field": "height",
+        "value": 4096,
+        "type": "int",
+        "label": "Height",
+        "min": 64,
+        "max": 4096
+      },
+      "source_ref": { "table": "param_schemas", "schema_id": "anima_base", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    },
+    "pack:run_resource_risk_001:param_sheet:0003": {
+      "evidence_id": "pack:run_resource_risk_001:param_sheet:0003",
+      "section": "param_sheet",
+      "target_path": "param_sheet/anima_base/batch_size",
+      "fact": {
+        "schema_id": "anima_base",
+        "field": "batch_size",
+        "value": 4,
+        "type": "int",
+        "label": "Batch Size",
+        "min": 1,
+        "max": 8
+      },
+      "source_ref": { "table": "param_schemas", "schema_id": "anima_base", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    },
+    "pack:run_resource_risk_001:param_sheet:0004": {
+      "evidence_id": "pack:run_resource_risk_001:param_sheet:0004",
+      "section": "param_sheet",
+      "target_path": "param_sheet/anima_base/precision",
+      "fact": {
+        "schema_id": "anima_base",
+        "field": "precision",
+        "value": "fp16",
+        "type": "string",
+        "label": "Precision"
+      },
+      "source_ref": { "table": "param_schemas", "schema_id": "anima_base", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    },
+    "pack:run_resource_risk_001:physical_assets:0001": {
+      "evidence_id": "pack:run_resource_risk_001:physical_assets:0001",
+      "section": "physical_assets",
+      "target_path": null,
+      "fact": {
+        "asset_id": "sdxl_base_fp16",
+        "name": "SDXL Base",
+        "family": "sdxl",
+        "semantic_role": "base_model",
+        "precision": "fp16",
+        "file_size_bytes": 6930000000,
+        "local_path_exists": true,
+        "estimated_vram_gb": 6.5,
+        "tags": ["base", "sdxl"]
+      },
+      "source_ref": { "table": "federated_assets", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    },
+    "pack:run_resource_risk_001:runtime_env:0001": {
+      "evidence_id": "pack:run_resource_risk_001:runtime_env:0001",
+      "section": "runtime_env",
+      "target_path": null,
+      "fact": {
+        "gpu_name": "RTX 3070",
+        "vram_total_gb": 8,
+        "backend": "cuda",
+        "instance_profile": "desktop",
+        "supports_quantized_model": true,
+        "notes": ""
+      },
+      "source_ref": { "table": "gpu_configs", "run_id": "run_resource_risk_001" },
+      "truncated": false,
+      "original_length": null
+    }
+  }
+}

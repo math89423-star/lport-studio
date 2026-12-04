@@ -1,0 +1,1553 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>L-Port Studio · 青汐与潮汐机库</title>
+<meta name="description" content="L-Port Studio 是 AIGC 创作链路的垂直低代码编排平台：ComfyUI、云端 API、模型资产与审批同台。资源管家青汐负责巡检、记忆与守港。" />
+<meta name="theme-color" content="#050b09" />
+<link rel="canonical" href="https://math89423-star.github.io/lport-studio/" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preload" as="image" href="assets/aoshio-hero.webp" fetchpriority="high" />
+<link rel="preconnect" href="https://miaoda.feishu.cn" crossorigin />
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="L-Port Studio · 青汐与潮汐机库" />
+<meta property="og:description" content="把创作流程编排成一场演出，也让青汐替你守住整座港口。" />
+<meta property="og:url" content="https://math89423-star.github.io/lport-studio/" />
+<meta property="og:image" content="https://math89423-star.github.io/lport-studio/assets/og-aoshio.jpg" />
+<meta property="og:image:alt" content="青汐在潮汐机库的全息控制台前值班" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:site_name" content="L-Port Studio" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="L-Port Studio · 青汐与潮汐机库" />
+<meta name="twitter:description" content="把创作流程编排成一场演出，也让青汐替你守住整座港口。" />
+<meta name="twitter:image" content="https://math89423-star.github.io/lport-studio/assets/og-aoshio.jpg" />
+<meta name="twitter:image:alt" content="青汐在潮汐机库的全息控制台前值班" />
+
+<script>document.documentElement.classList.add('js')</script>
+
+<style>
+/* =========================================================
+   L-PORT / AOSHIO
+   Single-file showcase · no framework · no heavy libraries
+   ========================================================= */
+
+:root {
+  --bg: #050b09;
+  --bg-2: #07110e;
+  --bg-3: #0b1915;
+  --ink: #eef6f0;
+  --muted: #9aaf9f;
+  --dim: #63746b;
+  --line: rgba(188, 239, 220, .13);
+  --line-strong: rgba(188, 239, 220, .24);
+  --teal: #53e2c6;
+  --teal-2: #18b6a2;
+  --teal-soft: rgba(83, 226, 198, .11);
+  --amber: #ffc36b;
+  --amber-soft: rgba(255, 195, 107, .12);
+  --max: 1280px;
+  --sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  --mono: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  overflow-x: clip;
+  scroll-behavior: smooth;
+  scroll-padding-top: 92px;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(900px 600px at 12% 8%, rgba(26, 113, 96, .11), transparent 70%),
+    radial-gradient(780px 580px at 92% 37%, rgba(45, 212, 191, .06), transparent 72%),
+    linear-gradient(180deg, #050b09 0%, #06100d 42%, #040907 100%);
+}
+
+img { display: block; max-width: 100%; }
+main { position: relative; z-index: 1; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; }
+::selection { background: var(--teal); color: #04100d; }
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0);
+  white-space: nowrap; border: 0;
+}
+
+.skip {
+  position: fixed;
+  top: 10px; left: 10px;
+  z-index: 100;
+  padding: 10px 16px;
+  border: 1px solid var(--teal);
+  background: var(--bg);
+  transform: translateY(-200%);
+  transition: transform .2s ease;
+}
+.skip:focus { transform: translateY(0); }
+
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  pointer-events: none;
+  opacity: .035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+  mix-blend-mode: soft-light;
+}
+
+.cursor-glow {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(640px at var(--mx, 50%) var(--my, 40%), rgba(83, 226, 198, .10), transparent 66%);
+  transition: opacity .4s ease;
+}
+@media (pointer: fine) { .cursor-glow { opacity: 1; } }
+
+.progress {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 70;
+  height: 2px;
+  background: rgba(255,255,255,.035);
+}
+.progress span {
+  display: block;
+  width: 100%; height: 100%;
+  transform: scaleX(0);
+  transform-origin: left;
+  background: linear-gradient(90deg, var(--teal), var(--amber));
+}
+
+.wrap {
+  width: min(calc(100% - 48px), var(--max));
+  margin-inline: auto;
+}
+
+.section {
+  position: relative;
+  padding: clamp(86px, 10vw, 142px) 0;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  margin: 0 0 21px;
+  color: var(--teal);
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .21em;
+  text-transform: uppercase;
+}
+.kicker::before {
+  content: "";
+  width: 32px; height: 1px;
+  background: linear-gradient(90deg, var(--teal), transparent);
+}
+.kicker.light { color: #9bf4e4; }
+.kicker.amber { color: var(--amber); }
+
+h1, h2, h3, p { margin-top: 0; }
+h1 {
+  max-width: none;
+  margin-bottom: 25px;
+  font-size: clamp(3.3rem, 6.2vw, 6.2rem);
+  font-weight: 800;
+  line-height: .96;
+  letter-spacing: -.075em;
+  text-wrap: balance;
+}
+h1 em {
+  display: inline-block;
+  font-style: normal;
+  white-space: nowrap;
+  color: var(--teal);
+}
+h2 {
+  max-width: 15ch;
+  margin-bottom: 0;
+  font-size: clamp(2.35rem, 5.2vw, 4.8rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -.06em;
+  text-wrap: balance;
+}
+h2 span { color: var(--teal); }
+h3 { margin-bottom: 10px; font-size: 1.18rem; line-height: 1.28; letter-spacing: -.035em; }
+p { text-wrap: pretty; }
+
+.section-intro {
+  max-width: 430px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.9;
+}
+.section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, .72fr);
+  gap: clamp(32px, 6vw, 96px);
+  align-items: end;
+  margin-bottom: clamp(42px, 6vw, 72px);
+}
+
+/* ---------- topbar ---------- */
+.topbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 50;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid transparent;
+  transition: background .35s ease, border-color .35s ease, backdrop-filter .35s ease;
+}
+.topbar.is-scrolled {
+  background: rgba(5, 11, 9, .78);
+  border-color: var(--line);
+  backdrop-filter: blur(18px) saturate(1.25);
+  -webkit-backdrop-filter: blur(18px) saturate(1.25);
+}
+.topbar-inner {
+  width: min(calc(100% - 48px), var(--max));
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+}
+.brand { display: flex; align-items: center; gap: 11px; }
+.brand-mark {
+  width: 31px; height: 31px;
+  display: grid; place-items: center;
+  border: 1px solid rgba(83,226,198,.5);
+  color: var(--teal);
+  font-family: var(--mono);
+  font-size: 16px;
+  font-weight: 600;
+  background: rgba(83,226,198,.07);
+}
+.brand-name {
+  display: block;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .16em;
+}
+.brand-sub {
+  display: block;
+  margin-top: 2px;
+  color: var(--dim);
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: .14em;
+}
+.nav { display: flex; align-items: center; gap: 24px; margin-left: auto; margin-right: 10px; }
+.nav a {
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: .12em;
+  transition: color .2s ease;
+}
+.nav a:hover, .nav a.is-active { color: var(--teal); }
+.top-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 34px;
+  padding: 0 13px;
+  border: 1px solid var(--line-strong);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .13em;
+  transition: border-color .2s ease, background .2s ease;
+}
+.top-cta:hover { border-color: var(--teal); background: var(--teal-soft); }
+.top-cta span { color: var(--teal); }
+
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 46px;
+  padding: 0 19px;
+  border: 1px solid var(--line-strong);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .08em;
+  transition: transform .2s ease, border-color .2s ease, background .2s ease, color .2s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn.primary {
+  border-color: var(--teal);
+  background: var(--teal);
+  color: #04110c;
+}
+.btn.primary:hover { background: #8df5e3; }
+.btn.ghost { color: var(--ink); background: rgba(7,18,14,.46); }
+.btn.ghost:hover { border-color: var(--teal); color: var(--teal); }
+.btn span { font-size: 15px; line-height: 1; }
+
+/* ---------- hero ---------- */
+.hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  padding: 128px 0 34px;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0 0 auto 0;
+  z-index: 0;
+  height: 100%;
+}
+.hero-bg img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: 64% center;
+  filter: saturate(.92) contrast(1.03);
+  transform: scale(1.025);
+  animation: hero-drift 22s ease-in-out infinite alternate;
+}
+@keyframes hero-drift { from { transform: scale(1.025) translate3d(0,0,0); } to { transform: scale(1.065) translate3d(-1.2%, -.8%, 0); } }
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(3,9,7,.93) 0%, rgba(3,9,7,.74) 34%, rgba(3,9,7,.30) 64%, rgba(3,9,7,.72) 100%),
+    linear-gradient(180deg, rgba(3,9,7,.78) 0%, transparent 34%, rgba(3,9,7,.90) 100%);
+}
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 64px;
+  min-height: calc(100svh - 162px);
+}
+.hero-copy { position: relative; z-index: 1; max-width: 820px; animation: hero-in .9s .06s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes hero-in {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.eyebrow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .18em;
+}
+.eyebrow-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--teal);
+  box-shadow: 0 0 18px var(--teal);
+}
+.eyebrow-sep { color: var(--dim); }
+.eyebrow .name { color: var(--teal); }
+.hero-copy .lede {
+  max-width: 610px;
+  margin-bottom: 29px;
+  color: #b7c8bf;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.9;
+}
+.hero-copy .lede strong { color: var(--ink); font-weight: 500; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 11px; }
+.hero-ident {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: fit-content;
+  margin-top: 31px;
+  padding: 8px 11px 8px 8px;
+  border: 1px solid rgba(188,239,220,.14);
+  background: rgba(5,15,12,.48);
+  backdrop-filter: blur(14px);
+}
+.hero-ident img {
+  width: 42px; height: 42px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid rgba(83,226,198,.38);
+}
+.hero-ident b { display: block; font-size: 12px; font-weight: 500; letter-spacing: .03em; }
+.hero-ident small { display: block; margin-top: 2px; color: var(--muted); font-family: var(--mono); font-size: 8px; letter-spacing: .12em; }
+.status-dot { display: inline-block; width: 5px; height: 5px; margin-right: 5px; border-radius: 50%; background: var(--teal); vertical-align: 1px; }
+
+.hero-side {
+  position: absolute;
+  right: 0; bottom: 6.2rem;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: .27em;
+  color: rgba(220,248,238,.34);
+}
+.hero-side b { color: var(--teal); font-weight: 500; }
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: rgba(4,12,9,.35);
+  backdrop-filter: blur(12px);
+}
+.hero-stat { padding: 17px 17px 15px; border-right: 1px solid var(--line); }
+.hero-stat:last-child { border-right: 0; }
+.hero-stat b {
+  display: block;
+  color: var(--teal);
+  font-family: var(--mono);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+.hero-stat span { display: block; margin-top: 5px; color: var(--muted); font-family: var(--mono); font-size: 8px; letter-spacing: .13em; text-transform: uppercase; }
+
+.scroll-cue {
+  position: absolute;
+  right: 24px;
+  bottom: 50px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: .16em;
+}
+.scroll-cue i { display: block; width: 1px; height: 34px; background: linear-gradient(var(--teal), transparent); }
+
+/* ---------- ticker ---------- */
+.ticker {
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background: #07130f;
+}
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker 32s linear infinite;
+}
+.ticker-track span {
+  display: block;
+  padding: 12px 0;
+  color: #87a49a;
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .19em;
+  white-space: nowrap;
+}
+.ticker-track span b { color: var(--teal); font-weight: 500; }
+@keyframes ticker { to { transform: translateX(-50%); } }
+
+/* ---------- portrait / steward ---------- */
+.steward { background: linear-gradient(180deg, #07130f 0%, #06100d 100%); }
+.steward-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, .82fr) minmax(0, 1.18fr);
+  gap: clamp(38px, 7vw, 100px);
+  align-items: start;
+}
+.portrait-wrap { position: sticky; top: 98px; }
+.portrait {
+  position: relative;
+  margin: 0;
+  border: 1px solid var(--line-strong);
+  background: #091a14;
+  overflow: hidden;
+}
+.portrait::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  z-index: 2;
+  border: 1px solid rgba(83,226,198,.17);
+  pointer-events: none;
+}
+.portrait::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  z-index: 1;
+  background: linear-gradient(180deg, transparent, rgba(3,10,7,.88));
+  pointer-events: none;
+}
+.portrait img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: 50% 20%;
+  filter: saturate(.96) contrast(1.02);
+}
+.portrait figcaption {
+  position: absolute;
+  z-index: 3;
+  left: 26px; right: 26px; bottom: 22px;
+}
+.portrait figcaption span { display: block; color: var(--teal); font-family: var(--mono); font-size: 9px; letter-spacing: .2em; }
+.portrait figcaption b { display: block; margin-top: 6px; font-size: 21px; font-weight: 600; letter-spacing: -.04em; }
+.portrait figcaption small { display: block; margin-top: 3px; color: var(--muted); font-size: 10px; }
+.portrait-note {
+  position: relative;
+  margin-top: 13px;
+  padding: 17px 18px 15px;
+  border-left: 2px solid var(--amber);
+  background: rgba(255,195,107,.055);
+  color: #dfc69a;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.8;
+}
+.portrait-note span { color: var(--amber); }
+
+.steward-copy .lead {
+  max-width: 620px;
+  margin-bottom: 32px;
+  color: #c5d5cc;
+  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+  line-height: 1.86;
+}
+.steward-copy .lead strong { color: var(--teal); font-weight: 500; }
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--line);
+  background: var(--line);
+}
+.feature {
+  min-height: 154px;
+  padding: 21px 20px 19px;
+  background: #081611;
+  transition: background .25s ease, transform .25s ease;
+}
+.feature:hover { background: #0b2119; }
+.feature-code {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  margin-bottom: 17px;
+  padding: 0 6px;
+  border: 1px solid rgba(83,226,198,.26);
+  color: var(--teal);
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: .12em;
+}
+.feature h3 { font-size: 15px; font-weight: 600; }
+.feature p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.75; }
+.feature small { display: block; margin-top: 13px; color: var(--dim); font-family: var(--mono); font-size: 8px; letter-spacing: .08em; }
+.feature.accent .feature-code { border-color: rgba(255,195,107,.4); color: var(--amber); }
+
+/* ---------- watch ---------- */
+.watch { background: #06100d; }
+.watch-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(280px, .98fr);
+  gap: clamp(36px, 7vw, 92px);
+  align-items: start;
+}
+.watch-media { position: sticky; top: 98px; }
+.watch-media .media-frame {
+  position: relative;
+  margin: 0;
+  border: 1px solid var(--line-strong);
+  overflow: hidden;
+}
+.watch-media .media-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 35%, rgba(3,9,7,.78) 100%);
+  pointer-events: none;
+}
+.watch-media img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.media-label {
+  position: absolute;
+  z-index: 2;
+  left: 22px; bottom: 19px;
+  padding: 8px 10px;
+  border: 1px solid rgba(255,195,107,.32);
+  background: rgba(12,11,6,.62);
+  color: var(--amber);
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .12em;
+}
+.media-label small { display: block; margin-top: 4px; color: rgba(255,227,184,.72); font-size: 8px; letter-spacing: .04em; }
+.watch-copy > p { max-width: 470px; margin-bottom: 34px; color: var(--muted); font-size: 14px; line-height: 1.9; }
+.watch-list { border-top: 1px solid var(--line); }
+.watch-item {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: start;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  transition: padding-left .25s ease, background .25s ease;
+}
+.watch-item:hover { padding-left: 8px; background: rgba(83,226,198,.035); }
+.watch-no { color: var(--teal); font-family: var(--mono); font-size: 9px; letter-spacing: .08em; }
+.watch-item h3 { margin: 0 0 4px; font-size: 16px; font-weight: 600; }
+.watch-item p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.72; }
+.watch-tag {
+  margin-top: 2px;
+  padding: 3px 5px;
+  border: 1px solid rgba(83,226,198,.22);
+  color: var(--teal);
+  font-family: var(--mono);
+  font-size: 7px;
+  letter-spacing: .1em;
+  white-space: nowrap;
+}
+.watch-item.is-approval .watch-no, .watch-item.is-approval h3 { color: var(--amber); }
+.watch-item.is-approval .watch-tag { border-color: rgba(255,195,107,.32); color: var(--amber); }
+.watch-callout {
+  margin-top: 28px;
+  padding: 18px 20px;
+  border-left: 2px solid var(--amber);
+  background: rgba(255,195,107,.06);
+  color: #ddc18f;
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.8;
+}
+.watch-callout b { color: var(--amber); font-weight: 500; }
+
+/* ---------- memory band ---------- */
+.memory-band {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 760px;
+  overflow: hidden;
+  background: #07110e;
+}
+.memory-bg {
+  position: absolute;
+  inset: 0;
+  background: url("assets/aoshio-memory.webp") center / cover no-repeat;
+  filter: saturate(.9) contrast(1.03);
+}
+.memory-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(3,9,7,.08) 0%, rgba(3,9,7,.62) 48%, rgba(3,9,7,.95) 100%),
+    linear-gradient(180deg, rgba(3,9,7,.48) 0%, transparent 30%, rgba(3,9,7,.62) 100%);
+}
+.memory-inner { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(330px, .78fr); gap: 30px; align-items: end; }
+.memory-quote { max-width: 560px; padding-bottom: 12px; }
+.memory-quote h2 { margin-bottom: 24px; }
+.memory-quote p { max-width: 430px; color: #bacbc1; font-size: 14px; line-height: 1.9; }
+.memory-card {
+  position: relative;
+  padding: 28px 26px 23px;
+  border: 1px solid rgba(188,239,220,.2);
+  background: rgba(4,12,9,.56);
+  backdrop-filter: blur(18px);
+}
+.memory-card::before {
+  content: "MEMORY / 5 SECTIONS";
+  display: block;
+  margin-bottom: 19px;
+  color: var(--teal);
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: .15em;
+}
+.memory-row {
+  display: grid;
+  grid-template-columns: 26px 1fr auto;
+  gap: 10px;
+  align-items: baseline;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.memory-row b { color: var(--teal); font-family: var(--mono); font-size: 8px; font-weight: 400; }
+.memory-row strong { font-size: 13px; font-weight: 500; }
+.memory-row span { color: var(--dim); font-family: var(--mono); font-size: 8px; letter-spacing: .06em; text-align: right; }
+.memory-card .memory-note { margin: 18px 0 0; color: var(--muted); font-size: 10px; line-height: 1.8; }
+
+/* ---------- demo ---------- */
+.demo-section { background: #07120f; }
+.demo-frame {
+  position: relative;
+  margin: 0;
+  border: 1px solid var(--line-strong);
+  background: #091712;
+  box-shadow: 0 30px 90px rgba(0,0,0,.28);
+}
+.demo-media { position: relative; background: #020605 url("assets/demo-outcome-poster.webp") center / cover no-repeat; }
+.demo-play {
+  position: absolute;
+  top: 50%; left: 50%;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 46px;
+  padding: 0 17px 0 8px;
+  border: 1px solid rgba(83,226,198,.48);
+  background: rgba(4,14,10,.74);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .06em;
+  cursor: pointer;
+  backdrop-filter: blur(14px);
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+.demo-play:hover { border-color: var(--teal); background: rgba(8,30,23,.86); transform: translate(-50%, -50%) translateY(-2px); }
+.demo-play-icon {
+  width: 31px; height: 31px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #04110c;
+  font-family: var(--sans);
+  font-size: 13px;
+}
+.demo-play small { display: block; margin-top: 2px; color: var(--muted); font-family: var(--sans); font-size: 8px; font-weight: 400; letter-spacing: .04em; }
+.demo-play.is-hidden { display: none; }
+.demo-chrome {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(7,16,13,.88);
+}
+.demo-dots { display: flex; gap: 5px; }
+.demo-dots i { display: block; width: 5px; height: 5px; border-radius: 50%; background: var(--dim); }
+.demo-dots i:first-child { background: var(--teal); }
+.demo-path { color: var(--muted); font-family: var(--mono); font-size: 9px; letter-spacing: .1em; }
+.demo-live { margin-left: auto; color: var(--teal); font-family: var(--mono); font-size: 8px; letter-spacing: .12em; }
+.demo-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; background: #020605; }
+.demo-frame + .demo-frame { margin-top: 24px; }
+.demo-media.tour .demo-video { aspect-ratio: 16 / 9; object-fit: cover; }
+.demo-caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 17px 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+.demo-caption b { color: var(--ink); font-weight: 500; }
+.demo-caption nav { display: flex; gap: 14px; font-family: var(--mono); font-size: 9px; }
+.demo-caption a { color: var(--teal); }
+.demo-badges { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 15px; }
+.demo-badges span { padding: 5px 8px; border: 1px solid var(--line); color: var(--muted); font-family: var(--mono); font-size: 8px; letter-spacing: .08em; }
+
+/* ---------- stage ---------- */
+.stage-section {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 780px;
+  overflow: hidden;
+  background: #06100d;
+}
+.stage-bg { position: absolute; inset: 0; background: url("assets/aoshio-stage.webp") center / cover no-repeat; filter: saturate(.85) brightness(.88); }
+.stage-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(3,9,7,.94) 0%, rgba(3,9,7,.82) 27%, rgba(3,9,7,.30) 60%, rgba(3,9,7,.82) 100%),
+    linear-gradient(180deg, rgba(3,9,7,.86) 0%, rgba(3,9,7,.24) 30%, rgba(3,9,7,.88) 100%);
+}
+.stage-inner { position: relative; z-index: 1; }
+.stage-section .section-head { margin-bottom: 48px; }
+.stage-section .section-intro { color: #b7c9bf; }
+.flow {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 47px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(188,239,220,.14);
+}
+.flow-step {
+  position: relative;
+  min-height: 122px;
+  padding: 15px 14px 13px;
+  border: 1px solid rgba(188,239,220,.19);
+  background: rgba(4,13,10,.88);
+  box-shadow: 0 12px 30px rgba(0,0,0,.18);
+  backdrop-filter: blur(12px);
+  transition: border-color .25s ease, background .25s ease, transform .25s ease;
+}
+.flow-step:hover { border-color: rgba(83,226,198,.52); background: rgba(12,42,34,.54); transform: translateY(-3px); }
+.flow-index { display: block; margin-bottom: 14px; color: var(--teal); font-family: var(--mono); font-size: 8px; letter-spacing: .12em; }
+.flow-step b { display: block; font-size: 14px; font-weight: 600; letter-spacing: -.02em; }
+.flow-step small { display: block; margin-top: 5px; color: var(--muted); font-family: var(--mono); font-size: 7px; line-height: 1.6; letter-spacing: .03em; }
+.flow-note {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 20px 0 0;
+  color: rgba(180,207,195,.72);
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .05em;
+}
+.flow-note::before { content: ""; width: 6px; height: 6px; border: 1px solid var(--teal); border-radius: 50%; }
+
+/* ---------- pillars ---------- */
+.pillars { background: #07120f; }
+.pillar-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; border: 1px solid var(--line); background: var(--line); }
+.pillar {
+  position: relative;
+  min-height: 214px;
+  padding: 24px 21px 20px;
+  overflow: hidden;
+  background: #081611;
+  transition: background .25s ease, transform .25s ease;
+}
+.pillar::after {
+  content: "";
+  position: absolute;
+  right: -38px; bottom: -56px;
+  width: 140px; height: 140px;
+  border: 1px solid rgba(83,226,198,.08);
+  border-radius: 50%;
+  transition: border-color .25s ease;
+}
+.pillar:hover { background: #0b2119; transform: translateY(-2px); }
+.pillar:hover::after { border-color: rgba(83,226,198,.25); }
+.pillar-index { display: block; margin-bottom: 27px; color: var(--teal); font-family: var(--mono); font-size: 8px; letter-spacing: .12em; }
+.pillar h3 { max-width: 12ch; font-size: 18px; font-weight: 600; }
+.pillar p { margin: 0; color: var(--muted); font-size: 11.5px; line-height: 1.75; }
+.pillar-meta { display: block; margin-top: 19px; color: var(--dim); font-family: var(--mono); font-size: 7px; letter-spacing: .08em; }
+.pillar.is-feature { background: linear-gradient(135deg, rgba(83,226,198,.11), rgba(8,22,17,.86) 55%); }
+.pillar.is-feature .pillar-index, .pillar.is-feature h3 { color: #b7fff0; }
+
+/* ---------- stack ---------- */
+.stack { background: #06100d; }
+.stack-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr); gap: clamp(34px, 7vw, 88px); align-items: end; }
+.stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 44px; border: 1px solid var(--line); background: var(--line); }
+.stat { padding: 17px 16px 15px; background: #081611; }
+.stat-number { display: block; color: var(--teal); font-family: var(--mono); font-size: 28px; font-weight: 400; line-height: 1.1; }
+.stat-label { display: block; margin-top: 6px; color: var(--muted); font-family: var(--mono); font-size: 8px; letter-spacing: .11em; text-transform: uppercase; }
+.scope-note { margin: 13px 0 0; color: var(--dim); font-family: var(--mono); font-size: 8px; line-height: 1.7; letter-spacing: .04em; }
+.tech-rows { margin-top: 26px; border-top: 1px solid var(--line); }
+.tech-row { display: grid; grid-template-columns: 86px 1fr; gap: 13px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.tech-row span { color: var(--teal); font-family: var(--mono); font-size: 8px; letter-spacing: .11em; }
+.tech-row p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.6; }
+
+.terminal {
+  position: relative;
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  background: #04100c;
+  box-shadow: 0 24px 80px rgba(0,0,0,.3);
+}
+.terminal-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 0 13px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(9,25,19,.8);
+}
+.terminal-bar i { width: 5px; height: 5px; border-radius: 50%; background: #28483d; }
+.terminal-bar i:first-child { background: var(--teal); }
+.terminal-bar b { margin-left: 7px; color: var(--muted); font-family: var(--mono); font-size: 8px; font-weight: 400; letter-spacing: .1em; }
+.terminal pre { margin: 0; padding: 20px 18px 23px; overflow-x: auto; color: #b4c9bd; font-family: var(--mono); font-size: 10px; line-height: 1.9; }
+.terminal .p { color: var(--teal); }
+.terminal .ok { color: #8bf1d9; }
+.terminal .dimtext { color: #5c776b; }
+.terminal .amber { color: var(--amber); }
+.terminal .cursor { display: inline-block; width: 6px; height: 11px; margin-left: 2px; background: var(--teal); vertical-align: -2px; animation: blink 1.1s steps(2, jump-none) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* ---------- end ---------- */
+.end-section {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 740px;
+  overflow: hidden;
+  text-align: center;
+  background: #050b09;
+}
+.end-bg { position: absolute; inset: 0; background: url("assets/aoshio-finale.webp") center / cover no-repeat; filter: saturate(.86) brightness(.88); }
+.end-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(3,9,7,.72) 0%, rgba(3,9,7,.38) 36%, rgba(3,9,7,.92) 100%),
+    linear-gradient(90deg, rgba(3,9,7,.56), transparent 48%, rgba(3,9,7,.62));
+}
+.end-inner { position: relative; z-index: 1; padding: 100px 0 76px; }
+.end-ghost {
+  position: absolute;
+  inset: auto 0 12% 0;
+  z-index: 0;
+  color: rgba(83,226,198,.06);
+  font-family: var(--mono);
+  font-size: clamp(4rem, 13vw, 12rem);
+  font-weight: 600;
+  letter-spacing: .2em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.end-quote {
+  max-width: 1180px;
+  margin: 0 auto 16px;
+  font-size: clamp(2.2rem, 5.2vw, 5.2rem);
+  line-height: 1.06;
+  letter-spacing: -.055em;
+}
+.end-quote span { color: var(--teal); }
+.end-zh { max-width: 600px; margin: 0 auto 30px; color: #c1d2c8; font-size: 14px; line-height: 1.9; }
+.end-sub { max-width: 560px; margin: 0 auto 29px; color: #8ea79b; font-family: var(--mono); font-size: 10px; letter-spacing: .04em; }
+.end-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 11px; }
+.credit { margin: 52px auto 0; color: rgba(186,209,198,.55); font-family: var(--mono); font-size: 8px; letter-spacing: .13em; }
+
+.footer { border-top: 1px solid var(--line); background: #050b09; }
+.footer-inner { display: flex; justify-content: space-between; gap: 18px; padding: 18px 0 20px; color: var(--dim); font-family: var(--mono); font-size: 8px; letter-spacing: .1em; }
+.footer a { color: var(--muted); }
+.footer a:hover { color: var(--teal); }
+
+/* ---------- reveal ---------- */
+/* Content stays visible even if an observer never fires. Motion is decorative, not structural. */
+.js .reveal { opacity: 1; transform: none; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+
+@media (max-width: 1080px) {
+  .nav { gap: 16px; }
+  .hero-copy { max-width: 620px; }
+  .steward-grid, .watch-grid, .stack-grid { gap: 44px; }
+  .pillar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 820px) {
+  .nav { display: none; }
+  .top-cta { margin-left: auto; }
+  .hero { padding-top: 112px; }
+  .hero-inner { min-height: calc(100svh - 146px); }
+  .hero-bg img { object-position: 70% center; }
+  .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-stat:nth-child(2n) { border-right: 0; }
+  .hero-stat:last-child { grid-column: span 2; border-top: 1px solid var(--line); }
+  .hero-side, .scroll-cue { display: none; }
+  .section-head { grid-template-columns: 1fr; gap: 24px; align-items: start; }
+  .section-intro { max-width: 560px; }
+  .steward-grid, .watch-grid, .memory-inner, .stack-grid { grid-template-columns: 1fr; }
+  .portrait-wrap, .watch-media { position: relative; top: auto; }
+  .portrait { max-width: 560px; }
+  .memory-band { min-height: 0; padding: 86px 0; }
+  .memory-bg::after { background: linear-gradient(180deg, rgba(3,9,7,.34), rgba(3,9,7,.93) 56%, rgba(3,9,7,.98)); }
+  .memory-inner { align-items: start; }
+  .memory-quote { padding: 0; }
+  .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stage-section { min-height: 0; padding: 92px 0; }
+  .stack-grid { align-items: start; }
+  .terminal { margin-top: 12px; }
+  .end-section { min-height: 0; }
+  .end-inner { padding: 92px 0 70px; }
+}
+
+@media (max-width: 560px) {
+  .wrap { width: min(calc(100% - 32px), var(--max)); }
+  .topbar-inner { width: min(calc(100% - 32px), var(--max)); }
+  h1 { font-size: clamp(2.2rem, 10.2vw, 3rem); line-height: 1.02; }
+  h2 { max-width: none; font-size: clamp(1.95rem, 10vw, 3rem); }
+  .hero-copy .lede { font-size: 13.5px; }
+  .hero-actions .btn { flex: 1 1 auto; }
+  .feature-grid { grid-template-columns: 1fr; }
+  .watch-item { grid-template-columns: 27px minmax(0, 1fr); }
+  .watch-tag { display: none; }
+  .pillar-grid, .stat-grid { grid-template-columns: 1fr; }
+  .pillar { min-height: 0; }
+  .demo-caption { display: block; }
+  .demo-caption nav { margin-top: 10px; }
+  .flow { grid-template-columns: 1fr; }
+  .flow-step { min-height: 0; }
+  .footer-inner { display: block; line-height: 2; }
+  .footer-inner span { display: block; }
+  .memory-row { grid-template-columns: 24px 1fr; }
+  .memory-row span { grid-column: 2; text-align: left; margin-top: -3px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="L-Port 首页">
+      <span class="brand-mark" aria-hidden="true">L</span>
+      <span>
+        <span class="brand-name">L-PORT</span>
+        <span class="brand-sub">AOSHIO / STEWARD 001</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="章节导航">
+      <a href="#steward" data-nav="steward">青汐</a>
+      <a href="#watch" data-nav="watch">值班</a>
+      <a href="#memory" data-nav="memory">记忆</a>
+      <a href="#demo" data-nav="demo">试演</a>
+      <a href="#stage" data-nav="stage">舞台</a>
+      <a href="#stack" data-nav="stack">谱系</a>
+    </nav>
+    <a class="top-cta" href="https://github.com/math89423-star/lport-studio" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="assets/aoshio-hero.webp" alt="" fetchpriority="high" decoding="async" />
+    </div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-top">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            STEWARD 001 <span class="eyebrow-sep">/</span> <span class="name">AOSHIO</span>
+            <span class="eyebrow-sep">/</span> TIDAL DEPOT
+          </p>
+          <h1 id="hero-title">把创作流程，<br /><em>编排成一场演出。</em></h1>
+          <p class="lede">也让青汐，替你守住整座港口。ComfyUI、云端 API 与模型资产在同一张画布汇合；巡检、记忆与审批，交给值班管家。</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#steward">认识青汐 <span>↓</span></a>
+            <a class="btn ghost" href="https://github.com/math89423-star/lport-studio" target="_blank" rel="noreferrer">进入仓库 <span>↗</span></a>
+          </div>
+          <div class="hero-ident">
+            <img src="assets/aoshio-avatar.webp" alt="青汐头像" />
+            <span>
+              <b>青汐 / Aoshio</b>
+              <small><i class="status-dot"></i>值班中 · 环境 / 模型 / 队列 / 记忆</small>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-stats" aria-label="项目规模">
+          <div class="hero-stat"><b data-count="39">39</b><span>API blueprints</span></div>
+          <div class="hero-stat"><b data-count="24">24</b><span>MySQL tables</span></div>
+          <div class="hero-stat"><b data-count="7">7</b><span>compose services</span></div>
+          <div class="hero-stat"><b data-count="27">27</b><span>steward tools</span></div>
+          <div class="hero-stat"><b data-count="5">5</b><span>memory sections</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-side" aria-hidden="true"><b>AOSHIO</b> / RESOURCE KEEPER · 001</div>
+    <a class="scroll-cue" href="#steward" aria-label="滚动到青汐"><span>SCROLL TO MEET</span><i aria-hidden="true"></i></a>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>STEWARD 001 · AOSHIO <b>/</b> TIDAL DEPOT <b>/</b> MEMORY · 5 SECTIONS <b>/</b> APPROVAL GATEWAY <b>/</b> 27 TOOLS <b>/</b> 8 RUNTIME SKILLS <b>/</b> DSH RUNTIME <b>/</b> LOCAL GPU × CLOUD API <b>/</b> </span>
+      <span>STEWARD 001 · AOSHIO <b>/</b> TIDAL DEPOT <b>/</b> MEMORY · 5 SECTIONS <b>/</b> APPROVAL GATEWAY <b>/</b> 27 TOOLS <b>/</b> 8 RUNTIME SKILLS <b>/</b> DSH RUNTIME <b>/</b> LOCAL GPU × CLOUD API <b>/</b> </span>
+    </div>
+  </div>
+
+  <!-- ===== STEWARD ===== -->
+  <section class="section steward" id="steward" aria-labelledby="steward-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">01 / 看板娘</p>
+          <h2 id="steward-title">她不是海报。<br /><span>她是值班管家。</span></h2>
+        </div>
+        <p class="section-intro">青汐不是装饰。她接入 DSH 运行时，能读环境、盘模型、查队列、诊断工作流，也会在写操作前递上一张审批卡。</p>
+      </div>
+
+      <div class="steward-grid">
+        <div class="portrait-wrap reveal">
+          <figure class="portrait">
+            <img src="assets/aoshio-steward.webp" alt="青汐坐在潮汐机库的全息控制台前，周围漂浮着记忆卡" loading="lazy" decoding="async" />
+            <figcaption>
+              <span>AOSHIO / STEWARD 001</span>
+              <b>青汐</b>
+              <small>资源管家 · 来自「潮汐机库 · TIDAL DEPOT」</small>
+            </figcaption>
+          </figure>
+          <div class="portrait-note"><span>“</span>货舱清点完毕，主人。<span>”</span><br />AOSHIO / 值班记录</div>
+        </div>
+
+        <div class="steward-copy reveal" style="--delay: 120ms">
+          <p class="lead">她记得五个基本板块：<strong>身份、性格、回复风格、与主人的关系、专业与边界</strong>。身份置顶，跨会话自动注入；人格提示词按文件注册，工具权限与写操作边界不因亲近而松动。</p>
+          <div class="feature-grid">
+            <article class="feature">
+              <span class="feature-code">DSH</span>
+              <h3>独立运行时</h3>
+              <p>会话、工具循环与 SSE 轨迹；任务可跨页继续，浮窗保留进度。</p>
+              <small>RUNTIME / SESSION / HEARTBEAT</small>
+            </article>
+            <article class="feature">
+              <span class="feature-code">MEM</span>
+              <h3>长期记忆</h3>
+              <p>五块基本人设写入记忆库；搜索、编辑、置顶、删除，跨会话召回。</p>
+              <small>5 SECTIONS / PINNED IDENTITY</small>
+            </article>
+            <article class="feature accent">
+              <span class="feature-code">GATE</span>
+              <h3>审批闸门</h3>
+              <p>下载、删除、注册、服务控制，先落审批卡；确认后才进入 job 与审计。</p>
+              <small>APPROVAL / ZERO SIDE EFFECT ON REJECT</small>
+            </article>
+            <article class="feature">
+              <span class="feature-code">SKL</span>
+              <h3>技能与插件</h3>
+              <p>8 个运行时技能；第三方插件可安装、启停、删除，能力边界可审计。</p>
+              <small>SKILLS / PLUGINS / PROFILE</small>
+            </article>
+            <article class="feature">
+              <span class="feature-code">OPS</span>
+              <h3>全域巡检</h3>
+              <p>环境、模型目录、工作流、队列、日志；只读工具先给结论，再给证据。</p>
+              <small>READ / EVIDENCE / ARTIFACT</small>
+            </article>
+            <article class="feature">
+              <span class="feature-code">PRM</span>
+              <h3>人格注册表</h3>
+              <p>persona / system / runtime / permissions 分文件管理，占位符统一渲染。</p>
+              <small>PROMPT REGISTRY / PERSONA PREFIX</small>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WATCH ===== -->
+  <section class="section watch" id="watch" aria-labelledby="watch-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">02 / 值班清单</p>
+          <h2 id="watch-title">五件事，<br /><span>替你看住港口。</span></h2>
+        </div>
+        <p class="section-intro">她只读的时候很快；要动写操作时，会先停下来递一张审批卡。每一次执行都留下证据。</p>
+      </div>
+
+      <div class="watch-grid">
+        <div class="watch-media reveal">
+          <figure class="media-frame">
+            <img src="assets/aoshio-approval.webp" alt="青汐站在审批中枢的全息闸门前，手持琥珀色审批令牌" loading="lazy" decoding="async" />
+            <div class="media-label">APPROVAL GATEWAY<small>写操作在这里停下 / 拒绝路径零副作用</small></div>
+          </figure>
+        </div>
+
+        <div class="watch-copy reveal" style="--delay: 120ms">
+          <p>从环境体检到记忆归档，青汐把资源管家的日常拆成可验证的动作。读取直接给结论；写入先给审批。</p>
+          <div class="watch-list">
+            <article class="watch-item">
+              <span class="watch-no">01</span>
+              <div><h3>环境体检</h3><p>数据库、ComfyUI、模型目录、显存与宿主服务；只读探针汇总成一张状态表。</p></div>
+              <span class="watch-tag">READ</span>
+            </article>
+            <article class="watch-item">
+              <span class="watch-no">02</span>
+              <div><h3>模型盘点</h3><p>本地模型、LoRA、插件与云端额度；缺失封面、垃圾文件与未登记资产单独标注。</p></div>
+              <span class="watch-tag">READ</span>
+            </article>
+            <article class="watch-item">
+              <span class="watch-no">03</span>
+              <div><h3>工作流诊断</h3><p>模板参数、节点契约、队列状态与失败证据链；先定位，再给可执行的下一步。</p></div>
+              <span class="watch-tag">READ</span>
+            </article>
+            <article class="watch-item is-approval">
+              <span class="watch-no">04</span>
+              <div><h3>审批执行</h3><p>模型下载 / 删除、工作流注册、节点配置、服务启停、插件与技能管理；批准后才落 job。</p></div>
+              <span class="watch-tag">APPROVAL</span>
+            </article>
+            <article class="watch-item">
+              <span class="watch-no">05</span>
+              <div><h3>记忆归档</h3><p>身份、性格、回复、关系、边界五块基本板块；新会话直接召回，不靠临时上下文。</p></div>
+              <span class="watch-tag">MEMORY</span>
+            </article>
+          </div>
+          <div class="watch-callout"><b>审批不是装饰。</b> 写操作默认只落 <span>steward_approvals(pending)</span>；批准后按审批快照复核，再进入下载、注册或服务控制。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MEMORY ===== -->
+  <section class="memory-band" id="memory" aria-labelledby="memory-title">
+    <div class="memory-bg" aria-hidden="true"></div>
+    <div class="wrap memory-inner">
+      <div class="memory-quote reveal">
+        <p class="kicker light">03 / 记忆回廊</p>
+        <h2 id="memory-title">她记得的，<br /><span>不只是上下文。</span></h2>
+        <p>长期记忆不是聊天记录，是稳定的人设与边界。五块基本板块写入记忆库，身份条置顶；新会话不需要重新自我介绍。</p>
+      </div>
+      <div class="memory-card reveal" style="--delay: 130ms">
+        <div class="memory-row"><b>01</b><strong>身份与外观</strong><span>STEWARD 001 / TIDAL DEPOT</span></div>
+        <div class="memory-row"><b>02</b><strong>性格</strong><span>冷静 · 可靠 · 轻微腹黑</span></div>
+        <div class="memory-row"><b>03</b><strong>回复风格</strong><span>短句 · 先结论 · 称主人</span></div>
+        <div class="memory-row"><b>04</b><strong>与主人的关系</strong><span>直属上级 · 替主人把关</span></div>
+        <div class="memory-row"><b>05</b><strong>专业与边界</strong><span>权限 · 审批 · 不编造</span></div>
+        <p class="memory-note">当前记忆库：5 条 · 1 条置顶。面板支持搜索、新建、编辑、置顶与删除。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DEMO ===== -->
+  <section class="section demo-section" id="demo" aria-labelledby="demo-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">04 / 试演</p>
+          <h2 id="demo-title">一句话，<br /><span>长成一张画布。</span></h2>
+        </div>
+        <p class="section-intro">两段真实录屏：37 秒全站漫游，外加成果编排的 17 秒过程实录。不是概念稿。</p>
+      </div>
+
+      <figure class="demo-frame reveal">
+        <div class="demo-chrome">
+          <span class="demo-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="demo-path">L-PORT / TOUR / 产品漫游</span>
+          <span class="demo-live">37 SEC</span>
+        </div>
+        <div class="demo-media tour">
+          <video class="demo-video" width="1600" height="900" playsinline preload="none"
+            poster="assets/lport-tour-poster.webp" aria-label="L-Port Studio 37 秒产品漫游：画布、队列、资产、参数单、成果编排">
+            <source src="assets/lport-tour.mp4" type="video/mp4" />
+            <img src="assets/lport-tour-poster.webp" alt="L-Port Studio 37 秒产品漫游封面" />
+          </video>
+          <button class="demo-play" type="button" aria-label="播放产品漫游">
+            <span class="demo-play-icon" aria-hidden="true">▶</span>
+            <span>播放产品漫游<small>37 秒 · 五站 · 真实 UI</small></span>
+          </button>
+        </div>
+        <figcaption class="demo-caption">
+          <span><b>全程漫游</b> · 节点化管线 → 运行队列 → 资源台账 → 参数单 → 成果编排；真实数据，中文字幕，无解说不配音。</span>
+          <nav aria-label="漫游下载">
+            <a href="assets/lport-tour.mp4">MP4 ↗</a>
+          </nav>
+        </figcaption>
+      </figure>
+      <figure class="demo-frame reveal">
+        <div class="demo-chrome">
+          <span class="demo-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="demo-path">L-PORT / OUTCOME / 成果编排</span>
+          <span class="demo-live">REAL UI</span>
+        </div>
+        <div class="demo-media">
+          <video class="demo-video" width="1440" height="900" playsinline preload="none"
+            poster="assets/demo-outcome-poster.webp" aria-label="成果编排演示：一句话生成节点画布并跑完验收">
+            <source src="assets/demo-outcome.mp4" type="video/mp4" />
+            <img src="assets/demo-outcome.gif" alt="成果编排演示：一句话生成节点画布并跑完验收" />
+          </video>
+          <button class="demo-play" type="button" aria-label="播放成果编排演示">
+            <span class="demo-play-icon" aria-hidden="true">▶</span>
+            <span>播放真实录屏<small>17 秒 · 真实 UI · 点击开始</small></span>
+          </button>
+        </div>
+        <figcaption class="demo-caption">
+          <span><b>过程实录</b> · 点击播放：输入 → 节点生成 → 执行 → 论文 / PPT 预览。演示数据，真实 UI。</span>
+          <nav aria-label="演示下载">
+            <a href="assets/demo-outcome.gif">GIF 版 ↗</a>
+            <a href="assets/demo-outcome.mp4">MP4 ↗</a>
+          </nav>
+        </figcaption>
+      </figure>
+      <div class="demo-badges" aria-label="链路能力">
+        <span>SSE 工具轨迹</span><span>参数单 · 100:1</span><span>审批卡</span><span>持久队列</span><span>产物落盘</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STAGE ===== -->
+  <section class="stage-section" id="stage" aria-labelledby="stage-title">
+    <div class="stage-bg" aria-hidden="true"></div>
+    <div class="wrap stage-inner">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker light">05 / 舞台</p>
+          <h2 id="stage-title">一条管线的旅程。</h2>
+        </div>
+        <p class="section-intro">意图从文字或参考图出发，经过蓝图、转写、参数单，最后落到某个引擎。中间每一步都可被替换。</p>
+      </div>
+
+      <div class="flow" role="list" aria-label="从意图到执行的管线流程">
+        <div class="flow-step reveal" role="listitem" style="--delay: 0ms"><span class="flow-index">01</span><b>意图</b><small>文字 / 参考图</small></div>
+        <div class="flow-step reveal" role="listitem" style="--delay: 55ms"><span class="flow-index">02</span><b>Copilot</b><small>Intent → Plan</small></div>
+        <div class="flow-step reveal" role="listitem" style="--delay: 110ms"><span class="flow-index">03</span><b>Blueprint IR</b><small>Sanitizer 0 LLM · Critic 1 LLM</small></div>
+        <div class="flow-step reveal" role="listitem" style="--delay: 165ms"><span class="flow-index">04</span><b>Translator</b><small>9 族 · Cloud / Flux / SDXL</small></div>
+        <div class="flow-step reveal" role="listitem" style="--delay: 220ms"><span class="flow-index">05</span><b>参数单</b><small>100:1 · Agent 可读</small></div>
+        <div class="flow-step reveal" role="listitem" style="--delay: 275ms"><span class="flow-index">06</span><b>执行面</b><small>ComfyUI · Cloud · Local</small></div>
+      </div>
+      <p class="flow-note">编排层不关心节点内部是什么，只关心端口契约。</p>
+    </div>
+  </section>
+
+  <!-- ===== PILLARS ===== -->
+  <section class="section pillars" id="pillars" aria-labelledby="pillars-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">06 / 支点</p>
+          <h2 id="pillars-title">八个支点，<br /><span>撑起一场演出。</span></h2>
+        </div>
+        <p class="section-intro">不堆功能。让创作链路能编排、复用、被 Agent 读懂，也能被工程验证。</p>
+      </div>
+
+      <div class="pillar-grid">
+        <article class="pillar is-feature">
+          <span class="pillar-index">01 / STEWARD</span>
+          <h3>青汐 · 资源管家</h3>
+          <p>27 个工具、8 个运行时技能、长期记忆与审批闸门；从巡检到写操作，都在同一套边界内。</p>
+          <span class="pillar-meta">DSH RUNTIME / MEMORY / APPROVAL</span>
+        </article>
+        <article class="pillar" style="--delay: 55ms">
+          <span class="pillar-index">02 / CANVAS</span>
+          <h3>VueFlow 多标签画布</h3>
+          <p>拖拽连线、队列执行、草稿持久化、自动布局；27 个视图组件 + 20 个 composable。</p>
+          <span class="pillar-meta">DRAG / WIRE / QUEUE</span>
+        </article>
+        <article class="pillar" style="--delay: 110ms">
+          <span class="pillar-index">03 / PARAM SHEET</span>
+          <h3>Agent 只读参数，不读 JSON</h3>
+          <p>Workflow JSON 折叠成参数单，100:1 有损压缩；按 engine_type 分派，不暴露 class_type。</p>
+          <span class="pillar-meta">100:1 · TOKEN FRIENDLY</span>
+        </article>
+        <article class="pillar" style="--delay: 165ms">
+          <span class="pillar-index">04 / ENGINES</span>
+          <h3>本地 GPU × 云端 API</h3>
+          <p>AdapterFactory 按 engine_type 路由；ComfyUI / GPT-Image / Flux / NovelAI / Tsubaki 共用任务面。</p>
+          <span class="pillar-meta">5 PROVIDERS · 1 CONTRACT</span>
+        </article>
+        <article class="pillar">
+          <span class="pillar-index">05 / BLUEPRINT</span>
+          <h3>Visual Blueprint System</h3>
+          <p>Intent / Vision / 检索审查 / 组装；9 族转写器，Sanitizer 0 LLM，Critic 1 LLM。</p>
+          <span class="pillar-meta">IR · 9 TRANSLATOR FAMILIES</span>
+        </article>
+        <article class="pillar" style="--delay: 55ms">
+          <span class="pillar-index">06 / EXECUTION</span>
+          <h3>持久队列，不糊弄</h3>
+          <p>提交只入队，queue-worker 独立消费；串行、多输入等齐，上游异常下游直接 SKIPPED。</p>
+          <span class="pillar-meta">SERIAL · ALL READY · NO PARTIAL</span>
+        </article>
+        <article class="pillar" style="--delay: 110ms">
+          <span class="pillar-index">07 / APPROVAL</span>
+          <h3>审批与安全边界</h3>
+          <p>读操作直接执行，写操作先落审批；模型、工作流、配置、服务、插件与技能都在闸门之内。</p>
+          <span class="pillar-meta">PROPOSE · CONFIRM · AUDIT</span>
+        </article>
+        <article class="pillar" style="--delay: 165ms">
+          <span class="pillar-index">08 / SCALE</span>
+          <h3>39 蓝图 · 24 表 · 7 服务</h3>
+          <p>前端 17 个 features / 11 个 store；40 次 API 注册；12 + 8 + 1 插件。</p>
+          <span class="pillar-meta">SCOPE AS A FEATURE</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STACK ===== -->
+  <section class="section stack" id="stack" aria-labelledby="stack-title">
+    <div class="wrap stack-grid">
+      <div class="reveal">
+        <p class="kicker">07 / 谱系</p>
+        <h2 id="stack-title">不是功能清单，<br /><span>是一套能跑的系统。</span></h2>
+        <p class="section-intro" style="margin-top: 24px;">数字不是装饰，是边界。39 个 API 蓝图、24 张表、7 个 Compose 服务；青汐的 27 个工具与 8 个运行时技能也在其中。</p>
+
+        <div class="stat-grid">
+          <div class="stat"><b class="stat-number" data-count="39">39</b><span class="stat-label">API blueprints</span></div>
+          <div class="stat"><b class="stat-number" data-count="24">24</b><span class="stat-label">MySQL tables</span></div>
+          <div class="stat"><b class="stat-number" data-count="7">7</b><span class="stat-label">compose services</span></div>
+          <div class="stat"><b class="stat-number" data-count="40">40</b><span class="stat-label">API registrations</span></div>
+          <div class="stat"><b class="stat-number" data-count="27">27</b><span class="stat-label">steward tools</span></div>
+          <div class="stat"><b class="stat-number" data-count="8">8</b><span class="stat-label">runtime skills</span></div>
+        </div>
+        <p class="scope-note">数字口径：README / ARCHITECTURE / 当前 DSH 运行时日志（Steward 27 tools）。</p>
+
+        <div class="tech-rows">
+          <div class="tech-row"><span>FRONTEND</span><p>Vue 3.5 · TypeScript 5.9 · Vite 8 · Pinia 3 · VueFlow · Naive UI · Tailwind 4</p></div>
+          <div class="tech-row"><span>BACKEND</span><p>Python 3.13 · Flask 3 · Gunicorn · SQLAlchemy 2 · Pydantic v2</p></div>
+          <div class="tech-row"><span>AGENT</span><p>DSH 运行时 · 27 tools · 8 runtime skills · SSE 轨迹 · 长期记忆 · 审批网关</p></div>
+          <div class="tech-row"><span>DATA</span><p>MySQL 8.4（lport-mysql）· Redis 8 · 24 tables · 持久队列</p></div>
+          <div class="tech-row"><span>ENGINES</span><p>ComfyUI · GPT-Image · Flux · NovelAI · Tsubaki · 本地 llama</p></div>
+        </div>
+      </div>
+
+      <aside class="terminal reveal" style="--delay: 120ms" aria-label="L-Port 服务状态终端">
+        <div class="terminal-bar" aria-hidden="true"><i></i><i></i><i></i><b>lport / status</b></div>
+        <pre><span class="p">$</span> lport status
+<span class="dimtext"># compose · 7 services</span>
+frontend      <span class="ok">:8080</span>   <span class="ok">healthy</span>
+backend       <span class="ok">:5000</span>   <span class="ok">healthy</span>
+queue-worker          <span class="ok">healthy</span>
+som           <span class="ok">:8001</span>   <span class="ok">healthy</span>
+mysql         <span class="ok">:3306</span>   <span class="ok">healthy</span>
+redis         <span class="ok">:6379</span>   <span class="ok">healthy</span>
+cloudflared   <span class="dimtext">:tunnel</span> <span class="ok">up</span>
+
+<span class="p">$</span> lport steward
+runtime       <span class="ok">dsh</span>
+tools         <span class="ok">27</span>
+memory        <span class="ok">5</span>  <span class="dimtext">/ pinned 1</span>
+approval      <span class="amber">pending 0</span>
+<span class="cursor" aria-hidden="true"></span></pre>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== END ===== -->
+  <section class="end-section" id="end" aria-labelledby="end-title">
+    <div class="end-bg" aria-hidden="true"></div>
+    <div class="end-ghost" aria-hidden="true">AOSHIO</div>
+    <div class="wrap end-inner">
+      <p class="kicker light" style="justify-content: center;">08 / 落幕</p>
+      <h2 class="end-quote" id="end-title">We don't generate images.<br /><span>We orchestrate the pipelines</span><br />that generate images.</h2>
+      <p class="end-zh">我们不生成图片。我们编排生成图片的管线。</p>
+      <p class="end-sub">青汐不抢方向盘。她只替你看住整座港口。</p>
+      <div class="end-actions">
+        <a class="btn primary" href="https://github.com/math89423-star/lport-studio" target="_blank" rel="noreferrer">进入仓库 <span>↗</span></a>
+        <a class="btn ghost" href="https://github.com/math89423-star/lport-studio/blob/main/README.md" target="_blank" rel="noreferrer">阅读 README <span>↗</span></a>
+      </div>
+      <p class="credit">VISUALS · SEEDREAM 5.5　/　BUILD · HTML / CSS / JS　/　NO HEAVY LIBRARIES</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>L-PORT / AOSHIO · STEWARD 001</span>
+    <span><a href="https://github.com/math89423-star/lport-studio" target="_blank" rel="noreferrer">GITHUB</a>　·　2026</span>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const qs = (sel, root = document) => root.querySelector(sel);
+  const qsa = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const topbar = qs('#topbar');
+  const onScroll = () => topbar?.classList.toggle('is-scrolled', window.scrollY > 20);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  const progress = qs('.progress span');
+  const updateProgress = () => {
+    if (!progress) return;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.transform = `scaleX(${max > 0 ? Math.min(1, window.scrollY / max) : 0})`;
+  };
+  updateProgress();
+  window.addEventListener('scroll', updateProgress, { passive: true });
+
+  const glow = qs('.cursor-glow');
+  if (glow && !reduce) {
+    window.addEventListener('pointermove', (event) => {
+      glow.style.setProperty('--mx', `${event.clientX}px`);
+      glow.style.setProperty('--my', `${event.clientY}px`);
+    }, { passive: true });
+  }
+
+  const sections = qsa('main section[id]');
+  const navLinks = qsa('.nav a[data-nav]');
+  if ('IntersectionObserver' in window && navLinks.length) {
+    const navObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach((a) => a.classList.toggle('is-active', a.dataset.nav === entry.target.id));
+      });
+    }, { rootMargin: '-38% 0px -52% 0px', threshold: 0 });
+    sections.forEach((section) => navObserver.observe(section));
+  }
+
+  qsa('.demo-frame').forEach((frame) => {
+    const demoVideo = frame.querySelector('.demo-video');
+    const demoPlay = frame.querySelector('.demo-play');
+    if (!demoVideo || !demoPlay) return;
+    const startDemo = async () => {
+      demoVideo.controls = true;
+      demoPlay.classList.add('is-hidden');
+      try {
+        await demoVideo.play();
+      } catch (error) {
+        demoVideo.controls = false;
+        demoPlay.classList.remove('is-hidden');
+      }
+    };
+    demoPlay.addEventListener('click', startDemo);
+    demoVideo.addEventListener('ended', () => {
+      demoVideo.controls = false;
+      demoPlay.classList.remove('is-hidden');
+    });
+  });
+})();
+</script>
+</body>
+</html>

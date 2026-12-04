@@ -1,0 +1,5843 @@
+{
+  "_description": "Anima artist recognition profiles v0.1.1 — 全量 210 位画师。",
+  "_policy": "所有字段使用中文，目标用户为中文母语者。此数据不进 final prompt，仅用于前端展示/用户召回/人工审核。",
+  "artist.kantoku": {
+    "representative_works": [
+      "《变态王子与不笑猫》",
+      "《如果有妹妹就好了》",
+      "《佐佐木与文鸟小哔》",
+      "《玻璃之花与崩坏的世界》",
+      "《One Room》",
+      "《魔法少女大战 Prism Nana》"
+    ],
+    "associated_franchises": [
+      "22/7"
+    ],
+    "notable_character_designs": [
+      "Sakura Fujima（22/7）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师",
+      "动画角色设计师"
+    ],
+    "user_recognition_cues": [
+      "《变态王子与不笑猫》画师",
+      "轻小说封面插画师",
+      "5年目の放課後 社团主笔",
+      "监督老师"
+    ],
+    "recognition_notes": "A 级。轻小说/VN/动画角色设计识别度高，多部知名作品覆盖。用户通过作品名即可定位。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.mika_pikazo": {
+    "representative_works": [
+      "《火焰纹章 Engage》"
+    ],
+    "associated_franchises": [
+      "火焰纹章",
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [
+      "《火焰纹章 Engage》主角团角色设计",
+      "Kaguya Luna（VTuber）",
+      "Hakos Baelz（hololive EN）"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "VTuber 画师"
+    ],
+    "user_recognition_cues": [
+      "《火焰纹章 Engage》角色设计师",
+      "hololive Hakos Baelz 画师",
+      "Kaguya Luna 设计师"
+    ],
+    "recognition_notes": "A 级。前端用户极可能通过《FE Engage》或 VTuber 关系识别。色彩鲜明、流行风格强烈。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.redjuice": {
+    "representative_works": [
+      "《罪恶王冠》",
+      "《虐杀器官》",
+      "《Harmony》",
+      "《尸者的帝国》"
+    ],
+    "associated_franchises": [
+      "罪恶王冠",
+      "Project Itoh",
+      "supercell"
+    ],
+    "notable_character_designs": [
+      "《罪恶王冠》原案角色设计",
+      "Project Itoh 电影视觉/角色设计"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师",
+      "supercell 成员"
+    ],
+    "user_recognition_cues": [
+      "《罪恶王冠》角色原案",
+      "supercell 插画师",
+      "科幻动画视觉设计师"
+    ],
+    "recognition_notes": "A 级。适合作科幻/锐利数字风格的识别锚。supercell 成员身份增加辨识度。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.rurudo": {
+    "representative_works": [],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "常暗永远 / Tokoyami Towa（hololive）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "VTuber 角色设计师"
+    ],
+    "user_recognition_cues": [
+      "常暗永远的官方画师",
+      "hololive 角色设计师"
+    ],
+    "recognition_notes": "A 级。VTuber 角色设计——通过 hololive 粉丝群体实现强识别。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.rella": {
+    "representative_works": [
+      "初音未来 Symphony",
+      "初音未来 NT 官方视觉"
+    ],
+    "associated_franchises": [
+      "Vocaloid",
+      "初音未来",
+      "Project SEKAI 彩色舞台"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "官方视觉艺术家"
+    ],
+    "user_recognition_cues": [
+      "初音未来 Symphony 画师",
+      "Project SEKAI 插画师",
+      "Vocaloid 官方画师"
+    ],
+    "recognition_notes": "A 级。Vocaloid / 初音未来系用户识别价值极高。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.huke": {
+    "representative_works": [
+      "《Black Rock Shooter》",
+      "《Steins;Gate 命运石之门》"
+    ],
+    "associated_franchises": [
+      "Black Rock Shooter",
+      "命运石之门"
+    ],
+    "notable_character_designs": [
+      "Black Rock Shooter 原始创作者",
+      "《命运石之门》VN 角色设计/插画"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "原创作者"
+    ],
+    "user_recognition_cues": [
+      "Black Rock Shooter 创作者",
+      "《命运石之门》画师"
+    ],
+    "recognition_notes": "A 级。BRS 与石头门均为极强 IP 锚点。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.hidari": {
+    "representative_works": [
+      "《火焰纹章 Echoes：另一位英雄王》",
+      "《Atelier Dusk》系列",
+      "《讨鬼传》"
+    ],
+    "associated_franchises": [
+      "火焰纹章",
+      "Atelier",
+      "讨鬼传"
+    ],
+    "notable_character_designs": [
+      "《火焰纹章 Echoes》角色设计",
+      "《Atelier Dusk》角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《火焰纹章 Echoes》角色设计师",
+      "《Atelier Dusk》画师"
+    ],
+    "recognition_notes": "A 级。偏游戏角色设计识别。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.shigure_ui": {
+    "representative_works": [
+      "《青梅竹马绝对不会输的恋爱喜剧》",
+      "《WIXOSS DIVA(A)LIVE》"
+    ],
+    "associated_franchises": [
+      "hololive",
+      "青梅竹马绝对不会输的恋爱喜剧",
+      "WIXOSS"
+    ],
+    "notable_character_designs": [
+      "大空昴 / Oozora Subaru（hololive）外观设计"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师",
+      "VTuber 角色设计师"
+    ],
+    "user_recognition_cues": [
+      "大空昴角色设计师",
+      "《青梅竹马绝对不会输的恋爱喜剧》插画师",
+      "时雨羽"
+    ],
+    "recognition_notes": "A 级。VTuber 与轻小说双入口识别。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.wada_arco": {
+    "representative_works": [
+      "《Fate/EXTRA》系列"
+    ],
+    "associated_franchises": [
+      "Fate",
+      "Fate/Grand Order",
+      "Fate/Arcade"
+    ],
+    "notable_character_designs": [
+      "《Fate/EXTRA》角色设计",
+      "FGO / Fate Arcade 插画"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《Fate/EXTRA》角色设计师",
+      "Fate 系列画师",
+      "Wada Arco"
+    ],
+    "recognition_notes": "A 级。Fate 系强绑定，建议前端显示「Fate/EXTRA 系」。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.abec": {
+    "representative_works": [
+      "《刀剑神域》",
+      "《刀剑神域 Progressive》"
+    ],
+    "associated_franchises": [
+      "刀剑神域"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《刀剑神域》插画师",
+      "SAO 轻小说画师",
+      "abec"
+    ],
+    "recognition_notes": "A 级。SAO 是用户识别度极高的锚点。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.saitom": {
+    "representative_works": [
+      "《异度神剑 2》",
+      "《异度神剑 3》"
+    ],
+    "associated_franchises": [
+      "异度神剑"
+    ],
+    "notable_character_designs": [
+      "《异度神剑 2》主角团角色设计",
+      "《异度神剑 3》主角团角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《异度神剑 2》角色设计师",
+      "《异度神剑 3》角色设计师",
+      "斋藤将嗣 / Masatsugu Saito"
+    ],
+    "recognition_notes": "A 级。又名斋藤将嗣。异度神剑是强识别锚。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.lack": {
+    "representative_works": [],
+    "associated_franchises": [
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [
+      "冈田以藏（FGO）",
+      "Sétanta（FGO）",
+      "Andromeda（FGO）",
+      "藤堂平助（FGO）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色画师"
+    ],
+    "user_recognition_cues": [
+      "FGO 英灵画师",
+      "Fate/Grand Order 角色设计师"
+    ],
+    "recognition_notes": "A 级。FGO 多名英灵的画师——Fate 社群内强锚。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.tiv": {
+    "representative_works": [
+      "《政宗君的复仇》",
+      "《神的记事本》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "漫画家",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《政宗君的复仇》漫画作画",
+      "韩籍在日商业漫画/插画家"
+    ],
+    "recognition_notes": "A 级。韩籍、活跃于日本商业漫画/轻小说线。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.morikura_en": {
+    "representative_works": [],
+    "associated_franchises": [
+      "Kizuna AI"
+    ],
+    "notable_character_designs": [
+      "绊爱 / Kizuna AI——官方角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "绊爱官方角色设计师",
+      "VTuber 先驱级角色设计师",
+      "Morikura En"
+    ],
+    "recognition_notes": "A 级。绊爱是 VTuber 历史上里程碑式的角色，识别度极高。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.toridamono": {
+    "representative_works": [
+      "《莱莎的炼金工房》系列"
+    ],
+    "associated_franchises": [
+      "Atelier",
+      "炼金工房"
+    ],
+    "notable_character_designs": [
+      "莱莎 / Reisalin Stout 角色设计",
+      "《莱莎的炼金工房》系列美术"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "美术监督"
+    ],
+    "user_recognition_cues": [
+      "《莱莎的炼金工房》角色设计师",
+      "莱莎的画师",
+      "Toridamono"
+    ],
+    "recognition_notes": "A 级。莱莎是现象级游戏角色，识别锚极强。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.tsunako": {
+    "representative_works": [
+      "《超次元游戏 海王星》系列",
+      "《约会大作战》"
+    ],
+    "associated_franchises": [
+      "超次元游戏 海王星",
+      "约会大作战"
+    ],
+    "notable_character_designs": [
+      "《海王星》系列角色设计",
+      "《约会大作战》轻小说插画"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《海王星》角色设计师",
+      "《约会大作战》画师",
+      "Tsunako"
+    ],
+    "recognition_notes": "A 级。游戏 + 轻小说双强锚。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.pako": {
+    "representative_works": [],
+    "associated_franchises": [
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [
+      "Arjuna Alter（FGO）",
+      "Ashvatthaman（FGO）",
+      "魔王信长（FGO）",
+      "坂本龙马（FGO）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色画师"
+    ],
+    "user_recognition_cues": [
+      "FGO 多名英灵画师",
+      "Fate/Grand Order 角色设计师",
+      "Pako"
+    ],
+    "recognition_notes": "A 级。FGO 多名英灵画师——Fate 社群内强锚。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.tony_taka": {
+    "representative_works": [
+      "《Shining》系列"
+    ],
+    "associated_franchises": [
+      "Shining",
+      "光明系列"
+    ],
+    "notable_character_designs": [
+      "《Shining》系列主美/角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "主美"
+    ],
+    "user_recognition_cues": [
+      "《Shining》系列主美",
+      "SEGA 光明系列角色设计师",
+      "Tony Taka / Tony"
+    ],
+    "recognition_notes": "A 级。SEGA《Shining》系列——RPG 玩家识别度极高。长期活跃于美少女游戏/商业插画。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kobuichi": {
+    "representative_works": [
+      "《サノバウィッチ》",
+      "《千恋＊万花》",
+      "《RIDDLE JOKER》"
+    ],
+    "associated_franchises": [
+      "Yuzusoft / 柚子社",
+      "《绯弹的亚里亚》"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "角色设计师",
+      "原画师",
+      "Galgame 画师"
+    ],
+    "user_recognition_cues": [
+      "柚子社主笔",
+      "《千恋＊万花》角色设计",
+      "《サノバウィッチ》画师",
+      "Kobuichi"
+    ],
+    "recognition_notes": "A 级。柚子社强锚——Galgame 来源需内容安全标记。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.misaki_kurehito": {
+    "representative_works": [
+      "《路人女主的养成方法》"
+    ],
+    "associated_franchises": [
+      "路人女主的养成方法"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《路人女主的养成方法》轻小说画师",
+      "深崎暮人"
+    ],
+    "recognition_notes": "A 级。《路人女主》用户识别极强。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.noizi_ito": {
+    "representative_works": [
+      "《灼眼的夏娜》",
+      "《凉宫春日》系列",
+      "《Another》"
+    ],
+    "associated_franchises": [
+      "灼眼的夏娜",
+      "凉宫春日",
+      "Another"
+    ],
+    "notable_character_designs": [
+      "VTuber 天神子兔音 角色设计"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师",
+      "角色设计师"
+    ],
+    "user_recognition_cues": [
+      "《灼眼的夏娜》画师",
+      "《凉宫春日》画师",
+      "伊东杂音 / 伊东ライフ"
+    ],
+    "recognition_notes": "A 级。轻小说时代代表性强锚，跨代际识别。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.nanao_naru": {
+    "representative_works": [
+      "《D.C. ～Da Capo～》",
+      "《ef - a fairy tale of the two》",
+      "《Canvas2》",
+      "《Sola》"
+    ],
+    "associated_franchises": [
+      "D.C. ～Da Capo～",
+      "ef"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师",
+      "Galgame 画师"
+    ],
+    "user_recognition_cues": [
+      "《Da Capo》画师",
+      "《ef》系列画师",
+      "早期萌系 Galgame 代表画师",
+      "七尾奈留"
+    ],
+    "recognition_notes": "A 级。Galgame/早期萌系识别。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.na_ga": {
+    "representative_works": [
+      "《Little Busters!》",
+      "《Angel Beats!》",
+      "《Kud Wafter》",
+      "《Charlotte》"
+    ],
+    "associated_franchises": [
+      "Key",
+      "Little Busters!",
+      "Angel Beats!",
+      "Charlotte"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "Key/Visual Art's 所属画师"
+    ],
+    "user_recognition_cues": [
+      "Key 社画师",
+      "《Little Busters!》角色设计",
+      "《Angel Beats!》画师",
+      "Na-Ga"
+    ],
+    "recognition_notes": "A 级。Key/Visual Art's——极强识别锚。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.aoi_nishimata": {
+    "representative_works": [
+      "《SHUFFLE!》",
+      "《Really? Really!》",
+      "《我们没有翅膀》"
+    ],
+    "associated_franchises": [
+      "Navel"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "角色设计师",
+      "原画师",
+      "Galgame 画师"
+    ],
+    "user_recognition_cues": [
+      "Navel 画师",
+      "《SHUFFLE!》角色设计",
+      "《我们没有翅膀》画师",
+      "西又葵"
+    ],
+    "recognition_notes": "A 级。Navel 强锚。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.sayori": {
+    "representative_works": [
+      "《NEKOPARA》系列"
+    ],
+    "associated_franchises": [
+      "NEKOPARA",
+      "NEKO WORKs"
+    ],
+    "notable_character_designs": [
+      "《NEKOPARA》角色创作者/设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "创作者/社长"
+    ],
+    "user_recognition_cues": [
+      "《NEKOPARA》创作者",
+      "NEKO WORKs 社长",
+      "Sayori / さより"
+    ],
+    "recognition_notes": "A 级。IP 绑定非常清晰——NEKOPARA 是标志性作品。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.hinoue_itaru": {
+    "representative_works": [
+      "《Kanon》",
+      "《AIR》",
+      "《CLANNAD》",
+      "《Little Busters!》",
+      "《Rewrite》"
+    ],
+    "associated_franchises": [
+      "Key",
+      "Kanon",
+      "AIR",
+      "CLANNAD",
+      "Little Busters!",
+      "Rewrite"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "Key 社创始成员"
+    ],
+    "user_recognition_cues": [
+      "Key 社创始画师",
+      "《CLANNAD》角色设计",
+      "《Kanon》画师",
+      "樋上至 / 樋上いたる"
+    ],
+    "recognition_notes": "A 级。Key 社创始成员——历史地位极高，跨代际强识别。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.poyoyon_rock": {
+    "representative_works": [
+      "《物语》系列",
+      "《Popotan》",
+      "《Akiba's Trip》"
+    ],
+    "associated_franchises": [
+      "物语系列"
+    ],
+    "notable_character_designs": [
+      "《物语》系列动画角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "动画师"
+    ],
+    "user_recognition_cues": [
+      "《物语》系列角色设计师",
+      "Poyoyon Rock / 渡边明夫 / Akio Watanabe"
+    ],
+    "recognition_notes": "A 级。又名渡边明夫（Akio Watanabe）。物语系列识别极强。使用 @poyoyon rock token 时保留别名 Akio Watanabe。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.ask": {
+    "representative_works": [],
+    "associated_franchises": [
+      "碧蓝航线"
+    ],
+    "notable_character_designs": [
+      "Jean Bart（碧蓝航线）",
+      "Richelieu（碧蓝航线）",
+      "Vanguard（碧蓝航线）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "游戏插画师"
+    ],
+    "user_recognition_cues": [
+      "《碧蓝航线》画师",
+      "Jean Bart / Richelieu 画师",
+      "可能关联明日方舟同人图（待确认）"
+    ],
+    "recognition_notes": "B/C 级。碧蓝航线已确认可入库。明日方舟关联需更多官方/维基证据后再强绑定。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.yoneyama_mai": {
+    "representative_works": [
+      "《Kiznaiver》",
+      "《Kill la Kill》",
+      "《Promare》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "动画师",
+      "作画监督",
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《Kiznaiver》动画人员",
+      "《Kill la Kill》动画人员",
+      "《Promare》动画人员",
+      "米山舞"
+    ],
+    "recognition_notes": "A/B 级。更偏动画人/插画家，不是单一 IP 画师。以作画监督/角色设计职能著称。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.lam": {
+    "representative_works": [
+      "《takt op. 宿命回响》"
+    ],
+    "associated_franchises": [
+      "takt op."
+    ],
+    "notable_character_designs": [
+      "《takt op.》原案角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《takt op.》角色设计师",
+      "《宿命回响》原案",
+      "Lam"
+    ],
+    "recognition_notes": "A 级（窄锚）。当前以 takt op. 做强识别锚。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.toi8": {
+    "representative_works": [
+      "《.hack//The Movie》",
+      "《魔王勇者》",
+      "《Tokyo Mirage Sessions #FE》",
+      "《I Am Setsuna》",
+      "《Chain Chronicle》"
+    ],
+    "associated_franchises": [
+      ".hack",
+      "Tokyo Mirage Sessions",
+      "Chain Chronicle"
+    ],
+    "notable_character_designs": [
+      "《Chain Chronicle》Hero、Phoena、Pirika 等主角设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《.hack》电影角色设计",
+      "《Tokyo Mirage Sessions》画师",
+      "《I Am Setsuna》画师",
+      "Toi8"
+    ],
+    "recognition_notes": "A/B 级。可记为多项目角色设计型。作品多但单部覆盖面偏窄。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.noco": {
+    "representative_works": [
+      "《Atelier Sophie》",
+      "《Atelier Mysterious》系列"
+    ],
+    "associated_franchises": [
+      "Atelier",
+      "舰队Collection"
+    ],
+    "notable_character_designs": [
+      "《Atelier Sophie》角色设计",
+      "《Atelier Mysterious》系列角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《Atelier Sophie》角色设计",
+      "《Atelier Mysterious》系列画师",
+      "Noco"
+    ],
+    "recognition_notes": "A 级。Atelier 系识别价值高。另有《舰队Collection》小说插画线索。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.fuzichoco": {
+    "representative_works": [],
+    "associated_franchises": [
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "幻想系插画家"
+    ],
+    "user_recognition_cues": [
+      "FGO Craft Essence 画师",
+      "高饱和幻想风插画家",
+      "藤原 / Fuzichoco"
+    ],
+    "recognition_notes": "B 级。确认参与 FGO 插画——写「FGO 插画/Craft Essence 参与」，不写「角色设计强绑定」更稳妥。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.hiten": {
+    "representative_works": [
+      "《三角的距离是无限趋近零》",
+      "《义妹生活》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《三角的距离是无限趋近零》画师",
+      "《义妹生活》画师",
+      "Hiten"
+    ],
+    "recognition_notes": "B 级。轻小说锚可用，但建议后续补出版社页面证据。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.bekkankou": {
+    "representative_works": [
+      "《夜明前的琉璃色》",
+      "《FORTUNE ARTERIAL》"
+    ],
+    "associated_franchises": [
+      "AUGUST"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "角色设计师",
+      "原画师",
+      "Galgame 画师"
+    ],
+    "user_recognition_cues": [
+      "AUGUST 系画师",
+      "《夜明前的琉璃色》角色设计",
+      "Bekkankou / べっかんこう"
+    ],
+    "recognition_notes": "A/B 级。Galgame 线——AUGUST 系列。需标注 R18/全年龄版本差异。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.muririn": {
+    "representative_works": [
+      "《サノバウィッチ》",
+      "《千恋＊万花》",
+      "《RIDDLE JOKER》"
+    ],
+    "associated_franchises": [
+      "Yuzusoft / 柚子社"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "角色设计师",
+      "原画师",
+      "Galgame 画师"
+    ],
+    "user_recognition_cues": [
+      "柚子社画师",
+      "《千恋＊万花》画师",
+      "Muririn / むりりん"
+    ],
+    "recognition_notes": "A/B 级。柚子社双人组之一。建议和 Kobuichi 分别记录角色/构图倾向。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.suzuhira_hiro": {
+    "representative_works": [
+      "《SHUFFLE!》",
+      "《Soul Link》",
+      "《Tick! Tack!》"
+    ],
+    "associated_franchises": [
+      "Navel"
+    ],
+    "notable_character_designs": [
+      "《SHUFFLE!》角色设计——与西又葵共同署名"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "原画师",
+      "Galgame 画师"
+    ],
+    "user_recognition_cues": [
+      "Navel 画师",
+      "《SHUFFLE!》角色设计",
+      "铃平广 / 鈴平ひろ"
+    ],
+    "recognition_notes": "A 级。早期 Galgame / Navel 强识别。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.karory": {
+    "representative_works": [
+      "《美好的每一天 / 素晴らしき日々》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [
+      "《美好的每一天》角色设计"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "Galgame 画师",
+      "杂志插画师"
+    ],
+    "user_recognition_cues": [
+      "《美好的每一天》角色设计",
+      "电击萌王封面画师",
+      "轻小说封面画师",
+      "Karory"
+    ],
+    "recognition_notes": "B 级。可入库，但《素晴らしき日々》来源需标成人/争议内容风险。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.coffee_kizoku": {
+    "representative_works": [
+      "《FuriFuru》",
+      "《Cure Girl》"
+    ],
+    "associated_franchises": [
+      "Innocent Grey",
+      "Noesis"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "Galgame 画师",
+      "游戏插画师"
+    ],
+    "user_recognition_cues": [
+      "Innocent Grey / Noesis 画师",
+      "美少女游戏/原创角色画师",
+      "Coffee Kizoku / 珈琲貴族"
+    ],
+    "recognition_notes": "B 级。更适合作为「美少女游戏/原创角色画师」识别，不强行绑定单一 IP。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.cura": {
+    "representative_works": [
+      "《公女殿下的家庭教师》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《公女殿下的家庭教师》画师",
+      "动画化轻小说画师",
+      "Cura"
+    ],
+    "recognition_notes": "A 级。轻小说/动画化作品识别锚。该系列已有动画化。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.izumi_tsubasu": {
+    "representative_works": [
+      "《Mashiroiro Symphony》",
+      "《恋がさくころ桜どき》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [
+      "《Mashiroiro Symphony》女性角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "原画师",
+      "Galgame 画师"
+    ],
+    "user_recognition_cues": [
+      "《Mashiroiro Symphony》角色设计",
+      "和泉つばす"
+    ],
+    "recognition_notes": "A/B 级。Galgame 原画线——可入库。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.dsmile": {
+    "representative_works": [],
+    "associated_franchises": [
+      "碧蓝航线",
+      "少女前线",
+      "原神"
+    ],
+    "notable_character_designs": [
+      "初音未来 Magical Mirai 副视觉",
+      "Cecilia Immergreen（VTuber）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "游戏插画师"
+    ],
+    "user_recognition_cues": [
+      "《碧蓝航线》/《少女前线》画师",
+      "《原神》插画参与",
+      "韩国插画师",
+      "DSmile"
+    ],
+    "recognition_notes": "B 级。韩国插画师。信息来源偏画廊/资料站，建议后续补官方项目页确认。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.mitsumi_misato": {
+    "representative_works": [
+      "《To Heart 2》"
+    ],
+    "associated_franchises": [
+      "AQUAPLUS",
+      "Leaf",
+      "To Heart"
+    ],
+    "notable_character_designs": [
+      "《To Heart 2》Konomi、Yuma 等角色设计/插画"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "Galgame/游戏画师"
+    ],
+    "user_recognition_cues": [
+      "《To Heart 2》角色设计",
+      "AQUAPLUS / Leaf 画师",
+      "みつみ美里"
+    ],
+    "recognition_notes": "A/B 级。Leaf/AQUAPLUS 识别锚。后续可补《Comic Party》《传颂之物》官方证据。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.amaduyu_tatsuki": {
+    "representative_works": [
+      "《To Heart 2》"
+    ],
+    "associated_franchises": [
+      "AQUAPLUS",
+      "Leaf",
+      "To Heart"
+    ],
+    "notable_character_designs": [
+      "《To Heart 2》Tamaki、Manaka 等角色设计/插画"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "Galgame/游戏画师"
+    ],
+    "user_recognition_cues": [
+      "《To Heart 2》角色设计",
+      "甘露树"
+    ],
+    "recognition_notes": "A/B 级。可与 Mitsumi Misato 作为 AQUAPLUS 双锚。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.korie_riko": {
+    "representative_works": [
+      "《Tsuki Tsuki!》",
+      "《Unlimited Fafnir》",
+      "《只有我能进入的隐藏地下城》",
+      "《Alice or Alice》",
+      "《冰剑的魔术师将要统一世界》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师",
+      "漫画插画师"
+    ],
+    "user_recognition_cues": [
+      "《Tsuki Tsuki!》画师",
+      "《隐藏地下城》轻小说画师",
+      "Korie Riko / 梱枝りこ"
+    ],
+    "recognition_notes": "A/B 级。轻小说作品较多，适合作前端召回。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.carnelian": {
+    "representative_works": [
+      "《Moonlight Lady》",
+      "《暗与帽子与书之旅人》"
+    ],
+    "associated_franchises": [
+      "Root"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "角色设计师",
+      "原画师",
+      "Galgame 画师",
+      "CG 画师"
+    ],
+    "user_recognition_cues": [
+      "Root 系画师",
+      "《Moonlight Lady》角色设计",
+      "早期 Galgame 代表画师",
+      "Carnelian"
+    ],
+    "recognition_notes": "B 级。早期 Galgame 线——Root 相关。需标成人向来源风险。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.ayuma_sayu": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《世界征服系妹》插画关联线索",
+      "轻小说/原创角色画师",
+      "Ayuma Sayu"
+    ],
+    "recognition_notes": "C 级。资料较薄——先作为弱识别线索。不要硬绑单一 IP。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.fuumi": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "商业插画师",
+      "轻小说封面画师"
+    ],
+    "user_recognition_cues": [
+      "平台热门插画师",
+      "商业插画/轻小说封面画师",
+      "Fuumi / ふーみ"
+    ],
+    "recognition_notes": "B/C 级。以原创插画、轻小说封面、商业插画为主。未找到强单一 IP 绑定——写「平台/商业插画热门画师」，不编造代表 IP。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.mikeou": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "游戏插画师",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "美少女游戏/轻小说多项目画师",
+      "原创角色画师",
+      "Mikeou"
+    ],
+    "recognition_notes": "C 级。现有可靠资料显示长期为游戏与轻小说创作角色，但本轮未找到足够强的单一官方 IP 证据。记载为「美少女游戏/轻小说多项目原画、原创角色画师」。不要硬绑 Princess Evangile——后续再查 VNDB/官网。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.mataro": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "原创角色设计师"
+    ],
+    "user_recognition_cues": [
+      "原创角色画师",
+      "手办/看板娘系列画师",
+      "同人/商品化插画",
+      "Mataro"
+    ],
+    "recognition_notes": "C 级。未找到强官方 IP 绑定。记载为「原创角色/平台热门画师」。不编造 IP。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.shiratama": {
+    "representative_works": [],
+    "associated_franchises": [
+      "碧蓝航线"
+    ],
+    "notable_character_designs": [
+      "文月（碧蓝航线）",
+      "长月（碧蓝航线）"
+    ],
+    "commercial_roles": [
+      "自由插画师",
+      "游戏原画家",
+      "VTuber 画师"
+    ],
+    "user_recognition_cues": [
+      "《碧蓝航线》画师",
+      "原创萌系画师",
+      "游戏原画/角色设计",
+      "Shiratama / しらたま"
+    ],
+    "recognition_notes": "B 级。可写碧蓝航线弱绑定；更适合「原创萌系/游戏原画/VTuber 角色设计线索」。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.komowata_haruka": {
+    "representative_works": [],
+    "associated_franchises": [
+      "Yuzusoft / 柚子社"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "SD 原画师",
+      "Q版 画师",
+      "Galgame 画师"
+    ],
+    "user_recognition_cues": [
+      "柚子社 SD 原画",
+      "美少女游戏 Q版/表情画师",
+      "Komowata Haruka / こもわた遥華"
+    ],
+    "recognition_notes": "B 级。不建议写主视觉原画；写「Yuzusoft SD / chibi art recognition cue」。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.miyasaka_miyu": {
+    "representative_works": [
+      "《Areas 空に映すキミとのセカイ》"
+    ],
+    "associated_franchises": [
+      "Lapis lazuli",
+      "CANVAS+GARDEN"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "原画家",
+      "插画家",
+      "社团主创"
+    ],
+    "user_recognition_cues": [
+      "Lapis lazuli 原画",
+      "CANVAS+GARDEN 主创",
+      "原创萌系/PC游戏原画",
+      "Miyasaka Miyu / 美弥坂みゆ"
+    ],
+    "recognition_notes": "B 级。无单一超强 IP；适合「原创萌系/PC game original art」。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.necomi": {
+    "representative_works": [],
+    "associated_franchises": [
+      "初音未来",
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "社交游戏画师",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "初音未来相关插画",
+      "FGO 相关插画",
+      "VTuber/社交游戏角色设计",
+      "Necomi / ねこみ"
+    ],
+    "recognition_notes": "B 级。可写 Hatsune Miku / FGO / VTuber / social game art cues，但不要强写具体角色设计归属。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.tam_u": {
+    "representative_works": [],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "紫咲诗音 / Murasaki Shion（hololive）官方 illustrator"
+    ],
+    "commercial_roles": [
+      "VTuber 角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "紫咲诗音官方画师",
+      "hololive 角色设计师",
+      "Tam-U"
+    ],
+    "recognition_notes": "A 级。VTuber 强识别锚——紫咲诗音是 hololive 知名成员。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.moekibara_fumitake": {
+    "representative_works": [
+      "《Tayutama -Kiss on my Deity-》"
+    ],
+    "associated_franchises": [
+      "Lump of Sugar"
+    ],
+    "notable_character_designs": [
+      "《Tayutama》角色设计/插画"
+    ],
+    "commercial_roles": [
+      "代表原画师",
+      "角色设计师",
+      "Galgame 画师"
+    ],
+    "user_recognition_cues": [
+      "Lump of Sugar 代表原画",
+      "《Tayutama》画师",
+      "萌木原文武"
+    ],
+    "recognition_notes": "A/B 级。Galgame 原画强线索——需标成人向来源风险。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.mitha": {
+    "representative_works": [
+      "《Gift》",
+      "《ALIA's CARNIVAL!》",
+      "《春音アリス＊グラム》"
+    ],
+    "associated_franchises": [
+      "MF 文库 J"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "原画家",
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《Gift》原画",
+      "《ALIA's CARNIVAL!》画师",
+      "MF 文库 J 插画",
+      "Mitha"
+    ],
+    "recognition_notes": "B 级。美少女游戏原画线——可入库但标 VN / adult-origin risk。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.ikegami_akane": {
+    "representative_works": [],
+    "associated_franchises": [
+      "HULOTTE"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "原画家",
+      "商业插画师",
+      "杂志封面画师"
+    ],
+    "user_recognition_cues": [
+      "HULOTTE 原画",
+      "K-BOOKS 秋叶原店 mascot 设计",
+      "轻小说/杂志封面商插",
+      "池上茜"
+    ],
+    "recognition_notes": "B/C 级。近期争议信息不写入风格资产，只记录作品事实；IP 绑定保守。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.u35": {
+    "representative_works": [
+      "《Lapis Re:LiGHTs》"
+    ],
+    "associated_franchises": [
+      "Lapis Re:LiGHTs"
+    ],
+    "notable_character_designs": [
+      "《Lapis Re:LiGHTs》角色设计/插画"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《Lapis Re:LiGHTs》角色设计",
+      "偶像企划画师",
+      "U35 / うみこ"
+    ],
+    "recognition_notes": "A/B 级。可作为偶像企划/多媒体项目识别锚。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.piromizu": {
+    "representative_works": [
+      "《はにかみ彼女》",
+      "《アマカノ》相关版画/插画"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "同人创作者",
+      "原画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《はにかみ彼女》同人企划",
+      "游戏原画/轻小说插画",
+      "Piromizu / ぴろ水"
+    ],
+    "recognition_notes": "B 级。原创企划强——VN 来源需做内容风险标记。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.mutsumi_sasaki": {
+    "representative_works": [
+      "《Memories Off》",
+      "《Memories Off 2nd》",
+      "《Happy Lesson》",
+      "《Futakoi》",
+      "《Myself; Yourself》",
+      "《Chaos;Head》",
+      "《Chaos;Child》"
+    ],
+    "associated_franchises": [
+      "Memories Off",
+      "Chaos;Head",
+      "Chaos;Child"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "角色设计师",
+      "原画家",
+      "Galgame/ADV 画师"
+    ],
+    "user_recognition_cues": [
+      "《Memories Off》系列画师",
+      "《Chaos;Head》原画",
+      "早期 VN/美少女游戏代表画师",
+      "Mutsumi Sasaki / ささきむつみ"
+    ],
+    "recognition_notes": "A 级。早期 VN/ADV/美少女游戏识别锚。作品线横跨多个经典系列。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.eiji_usatsuka": {
+    "representative_works": [
+      "《零之使魔》",
+      "《带着智慧型手机闯荡异世界》"
+    ],
+    "associated_franchises": [
+      "零之使魔"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《零之使魔》轻小说画师",
+      "《带着智慧型手机闯荡异世界》画师",
+      "兔塚英志 / Eiji Usatsuka"
+    ],
+    "recognition_notes": "A 级。轻小说强锚——《零之使魔》识别价值极高。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.yomu": {
+    "representative_works": [
+      "《みるタイツ / Miru Tights》",
+      "《がんばれ同期ちゃん / Ganbare Douki-chan》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "作者",
+      "原案画师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《みるタイツ》作者",
+      "《がんばれ同期ちゃん》原案",
+      "Yomu / よむ"
+    ],
+    "recognition_notes": "A 级。但风格有明显 tights / office lady / 微成人向倾向——需标 safety note。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.miyama_zero": {
+    "representative_works": [
+      "《High School DxD》"
+    ],
+    "associated_franchises": [
+      "High School DxD"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《High School DxD》原插画",
+      "美山零 / Miyama Zero"
+    ],
+    "recognition_notes": "A 级。成人向/擦边风险较高——适合 exact-only。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.takehito_harada": {
+    "representative_works": [
+      "《魔界战记 / Disgaea》系列"
+    ],
+    "associated_franchises": [
+      "魔界战记",
+      "日本一软件 / Nippon Ichi"
+    ],
+    "notable_character_designs": [
+      "《魔界战记》系列角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "代表画师"
+    ],
+    "user_recognition_cues": [
+      "《魔界战记》角色设计",
+      "日本一软件代表画师",
+      "原田雄一郎 / Takehito Harada"
+    ],
+    "recognition_notes": "A 级。游戏角色设计强锚——日本一/Nippon Ichi 代表画师。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kazuki_yone": {
+    "representative_works": [
+      "《薄樱鬼》",
+      "《绯色的欠片》",
+      "《神々の悪戯》",
+      "《Nobunaga the Fool》"
+    ],
+    "associated_franchises": [
+      "薄樱鬼",
+      "绯色的欠片",
+      "Otomate",
+      "Idea Factory"
+    ],
+    "notable_character_designs": [
+      "《薄樱鬼》角色设计/原画",
+      "《绯色的欠片》角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "原画家"
+    ],
+    "user_recognition_cues": [
+      "《薄樱鬼》画师",
+      "Otomate/Idea Factory 系画师",
+      "乙女游戏代表画师",
+      "Kazuki Yone / カズキヨネ"
+    ],
+    "recognition_notes": "A 级。乙女游戏/女性向 IP 强识别。薄樱鬼是乙女游戏里程碑作品。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.hanekoto": {
+    "representative_works": [
+      "《关于邻家的天使大人不知不觉把我惯成了废人》"
+    ],
+    "associated_franchises": [
+      "Fire Emblem Heroes"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《邻家天使》轻小说画师",
+      "FEH 绘制参与",
+      "Hanekoto / はねこと"
+    ],
+    "recognition_notes": "A/B 级。轻小说强锚——《邻家天使》识别度高；FEH 作补充线索。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.akasa_ai": {
+    "representative_works": [],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "宝钟玛琳 / Houshou Marine（hololive）官方 illustrator"
+    ],
+    "commercial_roles": [
+      "VTuber 角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "宝钟玛琳官方画师",
+      "hololive 角色设计师",
+      "Akasa Ai / 赤坂あい"
+    ],
+    "recognition_notes": "A 级。VTuber 超强识别锚——宝钟玛琳是 hololive 极高人气成员。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.qp_flapper": {
+    "representative_works": [
+      "《IDOLY PRIDE》",
+      "《Regalia》",
+      "《Celestial Method》",
+      "《Etotama》",
+      "《Girl Friend Beta》"
+    ],
+    "associated_franchises": [
+      "IDOLY PRIDE",
+      "22/7"
+    ],
+    "notable_character_designs": [
+      "《IDOLY PRIDE》角色设计",
+      "《Regalia》角色原案",
+      "22/7 相关角色设计"
+    ],
+    "commercial_roles": [
+      "双人插画组合",
+      "角色设计师",
+      "动画角色原案"
+    ],
+    "user_recognition_cues": [
+      "《IDOLY PRIDE》角色原案",
+      "偶像企划角色设计师",
+      "QP:flapper"
+    ],
+    "recognition_notes": "A 级。偶像企划/动画角色原案强锚。双人组合身份需要标注。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.sumeragi_kohaku": {
+    "representative_works": [
+      "《BUSTAFELLOWS》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [
+      "《BUSTAFELLOWS》角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "VTuber 企画画师"
+    ],
+    "user_recognition_cues": [
+      "《BUSTAFELLOWS》角色设计",
+      "FIRST STAGE / VTuber 企划画师",
+      "皇琥珀 / Sumeragi Kohaku"
+    ],
+    "recognition_notes": "B 级。可入库——建议后续补官方作品页面确认。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.momoco": {
+    "representative_works": [
+      "《时不时用俄语小声说真心话的邻桌艾莉同学》"
+    ],
+    "associated_franchises": [
+      "Roshidere"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《邻桌艾莉同学》轻小说画师",
+      "《Roshidere》官方画集",
+      "Momoco / ももこ"
+    ],
+    "recognition_notes": "A 级。当前热门轻小说/动画强识别锚。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.ponkan8": {
+    "representative_works": [
+      "《我的青春恋爱物语果然有问题》",
+      "《SHIROBAKO》"
+    ],
+    "associated_franchises": [
+      "我的青春恋爱物语果然有问题",
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "Kobo Kanaeru（hololive ID）相关识别线索"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《我的青春恋爱物语果然有问题》官方画师",
+      "《Oregairu》插画",
+      "Ponkan8 / ぽんかん⑧"
+    ],
+    "recognition_notes": "A 级。《Oregairu》强锚——轻小说殿堂级作品识别。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.oyari_ashito": {
+    "representative_works": [
+      "《Eiyu＊Senki》"
+    ],
+    "associated_franchises": [
+      "Littlewitch"
+    ],
+    "notable_character_designs": [
+      "《Eiyu＊Senki》美少女历史人物设计"
+    ],
+    "commercial_roles": [
+      "原画家",
+      "角色设计师",
+      "Galgame 画师"
+    ],
+    "user_recognition_cues": [
+      "Littlewitch 原画",
+      "《Eiyu＊Senki》角色设计",
+      "Oyari Ashito / 大槍葦人"
+    ],
+    "recognition_notes": "A/B 级。Galgame / adult-origin 风险需标注。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.raita_honjou": {
+    "representative_works": [
+      "《战场女武神 / Valkyria Chronicles》"
+    ],
+    "associated_franchises": [
+      "战场女武神",
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [
+      "《战场女武神》主角色设计",
+      "酒吞童子（FGO）",
+      "源赖光（FGO）",
+      "坂田金时（FGO）"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《战场女武神》角色设计",
+      "FGO 多名英灵画师",
+      "本庄雷太 / Raita Honjou"
+    ],
+    "recognition_notes": "A 级。游戏 + FGO 双强锚。战场女武神是 SEGA 经典 IP。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.suzuhito_yasuda": {
+    "representative_works": [
+      "《Durarara!!》",
+      "《在地下城寻求邂逅是否搞错了什么》",
+      "《夜樱四重奏》",
+      "《Devil Survivor》",
+      "《Digimon Story: Cyber Sleuth》"
+    ],
+    "associated_franchises": [
+      "Durarara!!",
+      "DanMachi",
+      "夜樱四重奏",
+      "Devil Survivor",
+      "Digimon Story"
+    ],
+    "notable_character_designs": [
+      "《Devil Survivor》角色设计",
+      "《Digimon Story: Cyber Sleuth》角色设计"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《Durarara!!》画师",
+      "《DanMachi》画师",
+      "安田典生 / ヤスダスズヒト"
+    ],
+    "recognition_notes": "A 级。轻小说/游戏强锚——横跨多个知名 IP。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.rosuuri": {
+    "representative_works": [],
+    "associated_franchises": [
+      "初音未来",
+      "hololive",
+      "碧蓝航线",
+      "明日方舟"
+    ],
+    "notable_character_designs": [
+      "Hatsune Miku Rosuuri Ver.",
+      "Ironmouse VTuber model"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "商业宣传画师"
+    ],
+    "user_recognition_cues": [
+      "初音未来 Rosuuri Ver. 画师",
+      "hololive x HYTE 合作画师",
+      "碧蓝航线/明日方舟宣传/游戏内插画",
+      "Rosuuri"
+    ],
+    "recognition_notes": "A/B 级。可入库——区分「角色设计」与「宣传/游戏内插画」。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.konomi": {
+    "representative_works": [
+      "《Liar Liar》",
+      "《Cross Connect》"
+    ],
+    "associated_franchises": [
+      "KADOKAWA"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《Liar Liar》轻小说画师",
+      "KADOKAWA 画集收录",
+      "Konomi / きのこのみ"
+    ],
+    "recognition_notes": "A/B 级。轻小说插画锚——注意与歌手 Konomi Suzuki 消歧。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.natsume_eri": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "商业插画师",
+      "轻小说插画师",
+      "卡牌画师",
+      "VTuber 画师"
+    ],
+    "user_recognition_cues": [
+      "原创/商插/画展型画师",
+      "轻小说插画/卡牌插画",
+      "VTuber 活动相关",
+      "Natsume Eri / なつめえり"
+    ],
+    "recognition_notes": "B/C 级。不硬绑单一 IP——写「原创/商插/画展型识别」。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.yuuki_hagure": {
+    "representative_works": [
+      "《Invincible Shovel》"
+    ],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "兔田佩克拉 / Usada Pekora（hololive）角色设计"
+    ],
+    "commercial_roles": [
+      "VTuber 角色设计师",
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "兔田佩克拉角色设计师",
+      "hololive 角色设计",
+      "Yuuki Hagure / 憂姫はぐれ"
+    ],
+    "recognition_notes": "A 级。VTuber 强锚——兔田佩克拉是 hololive 顶级人气成员。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.miwabe_sakura": {
+    "representative_works": [
+      "《I'm Giving the Disgraced Noble Lady I Rescued a Crash Course in Naughtiness》"
+    ],
+    "associated_franchises": [
+      "Fire Emblem Heroes"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "游戏插画师"
+    ],
+    "user_recognition_cues": [
+      "FEH 绘制参与",
+      "动画相关识别",
+      "Miwabe Sakura / みわべさくら"
+    ],
+    "recognition_notes": "B 级。FEH 可写作识别线索——不建议强绑单一作品。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.wlop": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [
+      "CloudInsect（原创系列）"
+    ],
+    "commercial_roles": [
+      "原创画师",
+      "DeviantArt/平台画师"
+    ],
+    "user_recognition_cues": [
+      "CloudInsect 系列原创画师",
+      "原创半厚涂/电影感画面",
+      "DeviantArt 热门画师",
+      "WLOP / 王凌"
+    ],
+    "recognition_notes": "B/C 级。不建议强写商业 IP——适合「平台热门原创画师」。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.tid": {
+    "representative_works": [],
+    "associated_franchises": [
+      "Vsinger"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "官方任命画师"
+    ],
+    "user_recognition_cues": [
+      "Vsinger cast key illustrator",
+      "VOCALOID 相关创作",
+      "TID（中国插画师）"
+    ],
+    "recognition_notes": "B 级。Vsinger 可作识别锚——其余 fanart 不入 associated_franchises。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.vofan": {
+    "representative_works": [
+      "《物语》系列",
+      "新海诚小说封面",
+      "《Time and Eternity》（PS3）"
+    ],
+    "associated_franchises": [
+      "物语系列"
+    ],
+    "notable_character_designs": [
+      "《Time and Eternity》角色设计"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师"
+    ],
+    "user_recognition_cues": [
+      "《物语》系列长期插画",
+      "新海诚小说封面画师",
+      "VOFAN（台湾插画家）"
+    ],
+    "recognition_notes": "A 级。物语系列强锚——台湾出身，物语系列长期合作画师。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.swd3e2": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "原创画师"
+    ],
+    "user_recognition_cues": [
+      "Pixiv Fantasia 参与",
+      "碧蓝航线/鸣潮社区标签关联",
+      "原创/社区热门画师",
+      "SWD3E2"
+    ],
+    "recognition_notes": "C 级。只写「Pixiv/原创/社区热门画师」——官方绑定不足，不硬绑 IP。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.star_shadow_magician": {
+    "representative_works": [],
+    "associated_franchises": [
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [
+      "Durga（FGO）",
+      "Kali（FGO）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师"
+    ],
+    "user_recognition_cues": [
+      "FGO 角色设计师",
+      "Durga / Kali 画师",
+      "Star Shadow Magician / 星影魔術師（中国插画师）"
+    ],
+    "recognition_notes": "A 级。FGO 强锚——Type-Moon Wiki/FGO 资料确认。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.krenz_cushart": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画教师",
+      "插画家",
+      "Artbook 作者"
+    ],
+    "user_recognition_cues": [
+      "台湾插画教学/训练体系",
+      "Schoolism/ArtStation 教学",
+      "半厚涂风格教学",
+      "Krenz Cushart / Krenz"
+    ],
+    "recognition_notes": "C 级。不硬绑 IP——写「台湾插画教学/半厚涂训练体系识别」。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.nardack": {
+    "representative_works": [
+      "《Isekai Cheat Magician》"
+    ],
+    "associated_franchises": [
+      "Cardfight!! Vanguard",
+      "Kadokomi"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师",
+      "卡牌画师"
+    ],
+    "user_recognition_cues": [
+      "《Isekai Cheat Magician》画师",
+      "《Cardfight!! Vanguard》卡牌插画",
+      "Nardack"
+    ],
+    "recognition_notes": "A/B 级。轻小说 + 卡牌识别——多领域覆盖。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kkuem": {
+    "representative_works": [
+      "《Destiny Child》"
+    ],
+    "associated_franchises": [
+      "Destiny Child"
+    ],
+    "notable_character_designs": [
+      "Ashtoreth（Destiny Child）",
+      "Dana（Destiny Child）",
+      "Syrinx（Destiny Child）",
+      "Meb（Destiny Child）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师",
+      "手游画师"
+    ],
+    "user_recognition_cues": [
+      "《Destiny Child》角色画师",
+      "韩系手游插画",
+      "Kkuem / Ji-yun Chae（韩国插画师）"
+    ],
+    "recognition_notes": "A/B 级。Destiny Child 强识别——也可写韩系手游插画。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.lm7": {
+    "representative_works": [],
+    "associated_franchises": [
+      "明日方舟"
+    ],
+    "notable_character_designs": [
+      "Angelina（明日方舟）",
+      "Ceobe（明日方舟）",
+      "Ho'olheyak（明日方舟）",
+      "Typhon（明日方舟）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师"
+    ],
+    "user_recognition_cues": [
+      "《明日方舟》干员画师",
+      "Angelina / Ceobe 画师",
+      "LM7"
+    ],
+    "recognition_notes": "A 级。明日方舟强锚——Arknights Terra Wiki 确认多名干员及皮肤。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.nagu": {
+    "representative_works": [
+      "《Takopi's Original Sin》",
+      "《Do It Yourself!!》"
+    ],
+    "associated_franchises": [
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "动画相关工作"
+    ],
+    "user_recognition_cues": [
+      "FGO / Fate-Grail League 绘制参与",
+      "《Takopi's Original Sin》相关",
+      "Nagu"
+    ],
+    "recognition_notes": "B 级。Fate 线可写——建议区分「主 FGO 角色设计」与活动/企划图。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.liduke": {
+    "representative_works": [],
+    "associated_franchises": [
+      "明日方舟"
+    ],
+    "notable_character_designs": [
+      "W（明日方舟）",
+      "Schwarz（明日方舟）",
+      "Hellagur（明日方舟）",
+      "Eunectes（明日方舟）",
+      "Blitz（明日方舟）",
+      "Wiš'adel（明日方舟）",
+      "NPC Ines、Lin（明日方舟）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师"
+    ],
+    "user_recognition_cues": [
+      "《明日方舟》干员画师",
+      "W / Schwarz 画师",
+      "Liduke"
+    ],
+    "recognition_notes": "A 级。明日方舟强锚——Arknights Terra Wiki 确认多名干员。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.hyulla": {
+    "representative_works": [
+      "MIRESI: Invisible Future"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "美术监督",
+      "主视觉画师",
+      "角色设计师"
+    ],
+    "user_recognition_cues": [
+      "MIRESI: Invisible Future 美术监督",
+      "主视觉/角色设计风格",
+      "Hyulla / Hyung-seop Kim（韩国画师）"
+    ],
+    "recognition_notes": "B/C 级。当前项目认知价值可用——需补官方源；不硬绑老手游 IP。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kakage": {
+    "representative_works": [],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "高岭露 / Takane Lui（hololive）角色设计"
+    ],
+    "commercial_roles": [
+      "VTuber 角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "高岭露角色设计师",
+      "hololive 角色设计",
+      "Kakage / カカゲ"
+    ],
+    "recognition_notes": "A 级。VTuber 强锚——高岭露是 hololive 人气成员。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.shirow_miwa": {
+    "representative_works": [
+      "《DOGS / Bullets & Carnage》",
+      "《7th Dragon》"
+    ],
+    "associated_franchises": [
+      "DOGS",
+      "Fate/Grand Order",
+      "7th Dragon"
+    ],
+    "notable_character_designs": [
+      "Brynhildr（FGO）",
+      "Sigurd（FGO）",
+      "《7th Dragon》角色设计"
+    ],
+    "commercial_roles": [
+      "漫画家",
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《DOGS》作者",
+      "FGO Brynhildr / Sigurd 画师",
+      "《7th Dragon》角色设计",
+      "Shirow Miwa / 三輪士郎"
+    ],
+    "recognition_notes": "A 级。漫画 + Type-Moon/FGO 双识别——辨识度极高。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.dishwasher1910": {
+    "representative_works": [],
+    "associated_franchises": [
+      "gen:LOCK"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "概念艺术家",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "gen:LOCK 概念艺术",
+      "碧蓝航线/Blue Archive/NIKKE fanart",
+      "越南插画师",
+      "Dishwasher1910"
+    ],
+    "recognition_notes": "B/C 级。商业线索写 gen:LOCK——其余只作 fan/community cue。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.infukun": {
+    "representative_works": [],
+    "associated_franchises": [
+      "明日方舟"
+    ],
+    "notable_character_designs": [
+      "Aosta（明日方舟）",
+      "Broca（明日方舟）",
+      "Chiave（明日方舟）",
+      "Dagda（明日方舟）",
+      "Hoshiguma（明日方舟）",
+      "Indra（明日方舟）",
+      "Morgan（明日方舟）",
+      "Projekt Red（明日方舟）",
+      "Siege（明日方舟）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师"
+    ],
+    "user_recognition_cues": [
+      "《明日方舟》干员画师",
+      "Hoshiguma / Siege 画师",
+      "Infukun"
+    ],
+    "recognition_notes": "A 级。明日方舟强锚——Arknights Terra Wiki 确认多名干员/皮肤。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.mx2j": {
+    "representative_works": [],
+    "associated_franchises": [
+      "Blue Archive"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "角色画师"
+    ],
+    "user_recognition_cues": [
+      "《Blue Archive》相关插画",
+      "Kazusa figma/figure illustration",
+      "Mx2J"
+    ],
+    "recognition_notes": "B 级。可写 Blue Archive 识别线索——角色归属后续以官方 staff/画集校验。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.hxxg": {
+    "representative_works": [],
+    "associated_franchises": [
+      "明日方舟",
+      "Arknights Endfield"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "教学画师"
+    ],
+    "user_recognition_cues": [
+      "《明日方舟》全球活动图",
+      "《Arknights Endfield》插画制作",
+      "Coloso 教学",
+      "HxxG"
+    ],
+    "recognition_notes": "B 级。写「Arknights / Endfield 相关插画线索」——不要硬写干员主设。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.riichu": {
+    "representative_works": [
+      "《ひきこまり吸血姫の悶々》"
+    ],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《吸血姬》轻小说画师",
+      "Minato Aqua 游戏《AQUARIUM》OP jacket illustration",
+      "Riichu"
+    ],
+    "recognition_notes": "A/B 级。轻小说 + hololive 企划视觉线索。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.torino_aqua": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "同人画师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "东方 Project 同人创作",
+      "FGO 同人",
+      "Pixiv/同人识别",
+      "Torino Aqua"
+    ],
+    "recognition_notes": "C 级。不硬绑官方 IP——写「Touhou / FGO doujin、Pixiv / 同人识别」。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.redrop": {
+    "representative_works": [],
+    "associated_franchises": [
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [
+      "Kama（FGO）",
+      "Kama Avenger（FGO）",
+      "Kama/Mara（FGO）"
+    ],
+    "commercial_roles": [
+      "插画/漫画组合",
+      "角色设计师"
+    ],
+    "user_recognition_cues": [
+      "FGO Kama 画师",
+      "FGO 多张礼装绘制",
+      "ReDrop（日本插画/漫画组合）"
+    ],
+    "recognition_notes": "A 级。FGO 强锚——ReDrop 为双人组合，Kama 系列角色识别度极高。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.loundraw": {
+    "representative_works": [
+      "《我想吃掉你的胰脏》小说封面",
+      "《你在月夜里闪耀光辉》小说封面",
+      "《Summer Ghost》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "动画导演",
+      "作家",
+      "FLAT STUDIO 创始人"
+    ],
+    "user_recognition_cues": [
+      "《我想吃掉你的胰脏》封面画师",
+      "青春文学封面代表画师",
+      "动画导演/FLAT STUDIO",
+      "Loundraw"
+    ],
+    "recognition_notes": "A 级。青春文学封面/动画导演型识别——跨界创作者。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.so_bin": {
+    "representative_works": [
+      "《Overlord》"
+    ],
+    "associated_franchises": [
+      "Overlord"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《Overlord》轻小说画师",
+      "So-bin"
+    ],
+    "recognition_notes": "A 级。《Overlord》强锚——绑定性极强。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.choco": {
+    "representative_works": [
+      "《Xenoblade Chronicles 2》"
+    ],
+    "associated_franchises": [
+      "Xeno 系列",
+      "异度神剑"
+    ],
+    "notable_character_designs": [
+      "Theory（Xenoblade Chronicles 2）",
+      "Praxis（Xenoblade Chronicles 2）",
+      "T-elos（Xenoblade Chronicles 2）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "机甲/机器人方向插画师"
+    ],
+    "user_recognition_cues": [
+      "《异度神剑 2》画师",
+      "Xeno 系列机甲/机器人插画",
+      "CHOCO / Mugitani Koichi / 麦谷兴一"
+    ],
+    "recognition_notes": "A/B 级。Xeno/mecha 强识别——需与普通词「choco」消歧。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.haimura_kiyotaka": {
+    "representative_works": [
+      "《魔法禁书目录》",
+      "《Sword Oratoria》",
+      "《Qualidea Code》"
+    ],
+    "associated_franchises": [
+      "魔法禁书目录",
+      "Fire Emblem Heroes"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《魔法禁书目录》画师",
+      "《魔禁》系列官方插画",
+      "灰村清孝 / Haimura Kiyotaka"
+    ],
+    "recognition_notes": "A 级。轻小说强锚——《魔禁》是殿堂级轻小说 IP。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.gaou": {
+    "representative_works": [],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "湊阿库娅 / Minato Aqua（hololive）官方 illustrator"
+    ],
+    "commercial_roles": [
+      "VTuber 角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "湊阿库娅官方画师",
+      "hololive 角色设计师",
+      "Gaou / がおう"
+    ],
+    "recognition_notes": "A 级。VTuber 强锚——湊阿库娅是 hololive 标志性成员。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.fukahire": {
+    "representative_works": [],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "戌神沁音 / Inugami Korone（hololive）官方 illustrator"
+    ],
+    "commercial_roles": [
+      "VTuber 角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "戌神沁音官方画师",
+      "hololive 角色设计师",
+      "Fukahire / フカヒレ"
+    ],
+    "recognition_notes": "A 级。VTuber 强锚——戌神沁音是 hololive 极高人气成员。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.as109": {
+    "representative_works": [],
+    "associated_franchises": [
+      "少女前线"
+    ],
+    "notable_character_designs": [
+      "M1919A4（少女前线）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色画师"
+    ],
+    "user_recognition_cues": [
+      "《少女前线》角色画师",
+      "M1919A4 画师",
+      "AS109"
+    ],
+    "recognition_notes": "B/C 级。可写 GFL 单角色识别线索——不建议扩展到 Blue Archive 等 fanart。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.take": {
+    "representative_works": [
+      "《戯言》系列",
+      "《刀语》",
+      "《Pokémon Sun/Moon》"
+    ],
+    "associated_franchises": [
+      "戯言系列",
+      "刀语",
+      "Pokémon"
+    ],
+    "notable_character_designs": [
+      "《Pokémon Sun/Moon》角色设计"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师",
+      "封面画师"
+    ],
+    "user_recognition_cues": [
+      "《戯言》系列封面/插画",
+      "《刀语》画师",
+      "Pokémon 角色设计",
+      "竹 / Take"
+    ],
+    "recognition_notes": "A 级。西尾维新作品 + Pokémon 强识别——日本文学/游戏跨界。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.morii_shizuki": {
+    "representative_works": [
+      "《Fate/strange Fake》"
+    ],
+    "associated_franchises": [
+      "Fate/strange Fake"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "漫画家"
+    ],
+    "user_recognition_cues": [
+      "《Fate/strange Fake》原作插画/漫画化",
+      "Type-Moon 系列画师",
+      "森井しづき / Morii Shizuki"
+    ],
+    "recognition_notes": "A 级。Fate/strange Fake 强锚——KADOKAWA 资料确认其负责漫画化并是原作 illustrator。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.anmi": {
+    "representative_works": [],
+    "associated_franchises": [
+      "少女前线",
+      "Fate/Grand Order",
+      "明日方舟"
+    ],
+    "notable_character_designs": [
+      "Azumi-no-isora（FGO）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "漫画家",
+      "同人画师"
+    ],
+    "user_recognition_cues": [
+      "《少女前线》/《明日方舟》/FGO 画师",
+      "透明感少女插画代表",
+      "社团 メガネ少女",
+      "Anmi / アンミ / 안미"
+    ],
+    "recognition_notes": "P0 候选。韩国插画师。透明感、清澈高光、柔和少女风格突出。「anmi」搜索噪声极高，必须 exact resolver。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.namie": {
+    "representative_works": [],
+    "associated_franchises": [
+      "明日方舟",
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [
+      "Mizuki（明日方舟）",
+      "Pepe（明日方舟）",
+      "Goldenglow（明日方舟）"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《明日方舟》Mizuki/Goldenglow 角色设计",
+      "FGO 卡面/周年插画",
+      "Namie / nambarimasu"
+    ],
+    "recognition_notes": "P0 候选。Arknights 多名干员角色设计。需区分 @namie 与社媒 handle @nambarimasu；建议两者都作为 token variant 测试。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kuroboshi_kouhaku": {
+    "representative_works": [
+      "《奇诺之旅》",
+      "《SAO Alternative Gun Gale Online》"
+    ],
+    "associated_franchises": [
+      "奇诺之旅",
+      "刀剑神域 Alternative",
+      "Fate/Grand Order",
+      "明日方舟",
+      "碧蓝航线"
+    ],
+    "notable_character_designs": [
+      "Abigail Williams（FGO）",
+      "葛饰北斋（FGO）",
+      "杨贵妃（FGO）",
+      "Jacques de Molay（FGO）",
+      "Titi（明日方舟）",
+      "岛风（碧蓝航线）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师",
+      "轻小说插画师",
+      "同人 VTuber"
+    ],
+    "user_recognition_cues": [
+      "《奇诺之旅》插画师",
+      "FGO Abigail/北斋/杨贵妃 画师",
+      "黑星红白",
+      "Kuroboshi Kouhaku / 黒星紅白"
+    ],
+    "recognition_notes": "P0 候选。童话感、旅行感强烈。token 存在 @kuroboshi / @kuroboshi kouhaku / @kouhaku kuroboshi 变体；需测哪一个 Anima 最吃。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kishida_mel": {
+    "representative_works": [
+      "《Atelier》Arland 系列",
+      "《Blue Reflection》"
+    ],
+    "associated_franchises": [
+      "Atelier",
+      "Blue Reflection",
+      "花开伊吕波",
+      "神的记事本"
+    ],
+    "notable_character_designs": [
+      "《Atelier》Arland 系列角色设计",
+      "《Blue Reflection》原案/监督",
+      "《花开伊吕波》角色设计参与",
+      "《神的记事本》角色设计参与"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "原案/监督"
+    ],
+    "user_recognition_cues": [
+      "《炼金工房》Arland 系列画师",
+      "《Blue Reflection》原案",
+      "岸田梅尔 / Kishida Mel / 岸田メル"
+    ],
+    "recognition_notes": "P0 候选。柔和透明、浅色水彩感、轻小说/炼金工房系幻想日常。不要用 @mel 单独 token——和普通词冲突极大；必须用完整 @mel kishida。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kozaki_yusuke": {
+    "representative_works": [
+      "《火焰纹章 Awakening》",
+      "《火焰纹章 Fates》",
+      "《火焰纹章 Heroes》",
+      "《Pokémon GO》",
+      "《No More Heroes》"
+    ],
+    "associated_franchises": [
+      "火焰纹章",
+      "Pokémon",
+      "No More Heroes"
+    ],
+    "notable_character_designs": [
+      "《火焰纹章 Awakening》角色设计",
+      "《火焰纹章 Fates》角色设计",
+      "《火焰纹章 Heroes》角色设计",
+      "《Pokémon GO》角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "漫画家"
+    ],
+    "user_recognition_cues": [
+      "《火焰纹章》系列角色设计师",
+      "《Pokémon GO》角色设计",
+      "KYMG / コザキユースケ / Kozaki Yusuke"
+    ],
+    "recognition_notes": "P1 候选。现代游戏角色设计、利落轮廓、强角色辨识。美少女向收益可能不如前四位，但能扩充构图/服设/角色设计维度。建议测试 @yusuke kozaki 与 @kozaki yusuke。Danbooru tag 为 kozaki_yuusuke。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.shirabii": {
+    "representative_works": [
+      "《86 -Eighty Six-》",
+      "《龙王的工作！》",
+      "《无彩限的怪灵世界》"
+    ],
+    "associated_franchises": [
+      "86 -Eighty Six-",
+      "龙王的工作！",
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [
+      "Tomoe Gozen（FGO）",
+      "Saika Magoichi（FGO）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《86》轻小说画师",
+      "《龙王的工作！》画师",
+      "FGO Tomoe Gozen 画师",
+      "Shirabii / しらび"
+    ],
+    "recognition_notes": "P0。轻小说封面级美少女风格。Danbooru tag 为 shirabi。@shirabii 和 @shirabi 拼写都需测。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.enami_katsumi": {
+    "representative_works": [
+      "《Baccano!》",
+      "《Star Ocean: The Last Hope》",
+      "《英雄传说 轨迹》系列"
+    ],
+    "associated_franchises": [
+      "Baccano!",
+      "Star Ocean",
+      "英雄传说"
+    ],
+    "notable_character_designs": [
+      "《Baccano!》主插画/角色设计",
+      "《Star Ocean: The Last Hope》角色设计"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《Baccano!》画师",
+      "《Star Ocean》角色设计",
+      "轻小说群像剧风格",
+      "Enami Katsumi / エナミカツミ"
+    ],
+    "recognition_notes": "P0。都市幻想/复古/轻小说群像感。可能不如萌系适合美少女直出。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.akihiko_yoshida": {
+    "representative_works": [
+      "《Final Fantasy Tactics》",
+      "《Vagrant Story》",
+      "《Final Fantasy XII》",
+      "《Bravely Default》",
+      "《NieR: Automata》"
+    ],
+    "associated_franchises": [
+      "Final Fantasy",
+      "Vagrant Story",
+      "Bravely Default",
+      "NieR"
+    ],
+    "notable_character_designs": [
+      "《FF Tactics》角色设计",
+      "《FFXII》角色设计",
+      "《Bravely Default》角色设计",
+      "《NieR: Automata》角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "游戏美术",
+      "概念设计师"
+    ],
+    "user_recognition_cues": [
+      "《FF Tactics》画师",
+      "《NieR: Automata》角色设计",
+      "吉田明彦 / Akihiko Yoshida"
+    ],
+    "recognition_notes": "P0。高级JRPG幻想/半厚涂设定感。不是典型萌系anchor。Danbooru tag 为 yoshida_akihiko。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.yaegashi_nan": {
+    "representative_works": [
+      "《Senran Kagura / 闪乱神乐》系列"
+    ],
+    "associated_franchises": [
+      "闪乱神乐"
+    ],
+    "notable_character_designs": [
+      "《闪乱神乐》系列角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《闪乱神乐》角色设计师",
+      "八重樫南 / Nan Yaegashi"
+    ],
+    "recognition_notes": "P1。高饱和、肉感美少女。NSFW/体型夸张风险高。必须 exact-only。safety_risk: medium_high。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.tinkle": {
+    "representative_works": [
+      "《Ro-Kyu-Bu!》",
+      "《天使の3P!》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《Ro-Kyu-Bu!》轻小说画师",
+      "《天使の3P!》画师",
+      "Tinkle / てぃんくる / Tinkerbell"
+    ],
+    "recognition_notes": "P1。精致柔软、透明感、宝石感高光。低龄少女视觉风险。Danbooru 重定向到 tinker bell。禁用 @tinkerbell。safety_risk: medium_high。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.amashiro_natsuki": {
+    "representative_works": [],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "Gawr Gura（hololive EN）官方 illustrator"
+    ],
+    "commercial_roles": [
+      "VTuber 角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "Gawr Gura 官方画师",
+      "hololive EN 角色设计",
+      "甘城なつき / Nachoneko"
+    ],
+    "recognition_notes": "P0。hololive 官方确认。Gura 用户识别度极高。注意是否把角色幼化。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.nabi": {
+    "representative_works": [],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "Watson Amelia（hololive EN）官方 illustrator"
+    ],
+    "commercial_roles": [
+      "VTuber 角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "Watson Amelia 官方画师",
+      "hololive EN 角色设计",
+      "Aoi Nabi / Nabi / ナビ"
+    ],
+    "recognition_notes": "P0。hololive 官方确认。韩系柔和脸。nabi 短 token 可能有噪声；建议测 @nabi 与 @aoi nabi。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.yukisame": {
+    "representative_works": [],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "Mori Calliope（hololive EN）官方 illustrator"
+    ],
+    "commercial_roles": [
+      "VTuber 角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "Mori Calliope 官方画师",
+      "hololive EN Myth 角色设计",
+      "雪醒 / Yukisame"
+    ],
+    "recognition_notes": "P0。hololive 官方确认。暗色死神系。注意是否把角色拉向黑红死神系。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kagura_nana": {
+    "representative_works": [],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "Nakiri Ayame（hololive）官方 illustrator"
+    ],
+    "commercial_roles": [
+      "VTuber 角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "Nakiri Ayame 官方画师",
+      "hololive 角色设计",
+      "カグラナナ / 神楽七奈"
+    ],
+    "recognition_notes": "P0。hololive 官方确认。和风/鬼角/巫女感。测试时看是否污染非和风角色。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.imigimuru": {
+    "representative_works": [
+      "《Lycoris Recoil / 莉可丽丝》",
+      "《这个美术社大有问题！》"
+    ],
+    "associated_franchises": [
+      "Lycoris Recoil",
+      "这个美术社大有问题！"
+    ],
+    "notable_character_designs": [
+      "《Lycoris Recoil》角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "漫画家",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《Lycoris Recoil》角色设计师",
+      "《这个美术社大有问题！》作者",
+      "いみぎむる / Imigi Muru"
+    ],
+    "recognition_notes": "P0。Danbooru 确认。现代动画女主设计感强。看是否过度 LycoReco 化。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.tomari": {
+    "representative_works": [],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "Shishiro Botan（hololive）官方 illustrator"
+    ],
+    "commercial_roles": [
+      "VTuber 角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "Shishiro Botan 官方画师",
+      "hololive 角色设计",
+      "トマリ / Tomari"
+    ],
+    "recognition_notes": "P0。hololive 官方确认。白毛/冷感/枪械气质。tomari 是普通日文词，必须 exact-only。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.iida_pochi": {
+    "representative_works": [
+      "《姉なるもの / The Elder Sister-like One》"
+    ],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "Pavolia Reine（hololive）官方 illustrator"
+    ],
+    "commercial_roles": [
+      "漫画家",
+      "VTuber 角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "Pavolia Reine 官方画师",
+      "《姉なるもの》作者",
+      "飯田ぽち。 / Iida Pochi."
+    ],
+    "recognition_notes": "P0。hololive 官方确认。成熟女性/姐姐感。安全风险偏高（代表作成人来源背景）。测 @iida pochi / @pochi iida / @iida pochi.。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.ayamy": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [
+      "Yozora Mel（VTuber）",
+      "Hanamori Healty（VTuber）",
+      "Yaso（VTuber）"
+    ],
+    "commercial_roles": [
+      "VTuber 角色设计师",
+      "插画家",
+      "VTuber（自身）"
+    ],
+    "user_recognition_cues": [
+      "Yozora Mel 角色设计",
+      "韩国出身 VTuber 画师",
+      "あやみ / Ayamy"
+    ],
+    "recognition_notes": "P1。Danbooru 确认。甜系 VTuber 角色设计。资料源可用但不如 hololive 官方页强。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.fly": {
+    "representative_works": [
+      "《弱キャラ友崎くん / Bottom-tier Character Tomozaki》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《弱キャラ友崎くん》轻小说画师",
+      "青春校园/空气感画师",
+      "Fly / フライ"
+    ],
+    "recognition_notes": "P1。Danbooru 上 fly 标签是昆虫不是画师，歧义极高。必须 exact resolver。必要时测 @fly_(artist) 变体。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kimihiko_fujisaka": {
+    "representative_works": [
+      "《Voice of Cards》",
+      "《Drakengard》",
+      "《The Last Story》",
+      "《Terra Battle》"
+    ],
+    "associated_franchises": [
+      "Drakengard",
+      "Voice of Cards",
+      "The Last Story",
+      "Terra Battle"
+    ],
+    "notable_character_designs": [
+      "《Voice of Cards》角色设计",
+      "《Drakengard》角色与世界设计",
+      "《The Last Story》角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "概念设计师",
+      "游戏美术"
+    ],
+    "user_recognition_cues": [
+      "《Drakengard》角色设计",
+      "《Voice of Cards》character designer",
+      "藤坂公彦 / Kimihiko Fujisaka"
+    ],
+    "recognition_notes": "P1。Square Enix 官方文章+Anime Expo 资料确认。JRPG 暗黑幻想/设定稿感。非萌系补位。建议测完整 tag。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.shimazaki_mari": {
+    "representative_works": [
+      "《Bayonetta》系列"
+    ],
+    "associated_franchises": [
+      "Bayonetta",
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [
+      "《Bayonetta》系列主角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《Bayonetta》角色设计师",
+      "FGO 关联画师",
+      "島崎麻里 / Mari Shimazaki"
+    ],
+    "recognition_notes": "P0。Danbooru 确认。成熟系、时尚化、强轮廓女性角色设计。可能把角色拉向成熟御姐化。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.mishima_kurone": {
+    "representative_works": [
+      "《为美好的世界献上祝福！》",
+      "《不正经的魔术讲师与禁忌教典》"
+    ],
+    "associated_franchises": [
+      "为美好的世界献上祝福！",
+      "不正经的魔术讲师与禁忌教典"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《Konosuba》轻小说画师",
+      "《Rokudenashi》画师",
+      "三嶋くろね / Mishima Kurone"
+    ],
+    "recognition_notes": "P0。Danbooru 确认。轻小说王道萌系。看是否把角色脸型统一成 Konosuba 式轻小说女主脸。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.ume_aoki": {
+    "representative_works": [
+      "《魔法少女小圆》",
+      "《向阳素描》"
+    ],
+    "associated_franchises": [
+      "魔法少女小圆",
+      "向阳素描"
+    ],
+    "notable_character_designs": [
+      "《魔法少女小圆》原案角色设计",
+      "《向阳素描》角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "漫画家",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《魔法少女小圆》原案",
+      "《向阳素描》角色设计",
+      "蒼樹うめ / Ume Aoki / aokiume"
+    ],
+    "recognition_notes": "P0。Danbooru tag 存在（空页）。圆润可爱治愈系。风格非常强，容易幼态化/Q感化。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.murata_range": {
+    "representative_works": [
+      "《Last Exile》",
+      "《Blue Submarine No.6》"
+    ],
+    "associated_franchises": [
+      "Last Exile"
+    ],
+    "notable_character_designs": [
+      "《Last Exile》角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《Last Exile》角色设计",
+      "复古未来/柴油朋克风格",
+      "村田蓮爾 / Range Murata"
+    ],
+    "recognition_notes": "P1。Danbooru 确认。复古未来、柴油朋克、精细服装设定。非典型萌系但风格补位价值高。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.buriki": {
+    "representative_works": [
+      "《我的朋友很少》",
+      "《电波女与青春男》",
+      "《来自风平浪静的明天》"
+    ],
+    "associated_franchises": [
+      "我的朋友很少",
+      "电波女与青春男",
+      "来自风平浪静的明天"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师",
+      "角色设计师"
+    ],
+    "user_recognition_cues": [
+      "《我的朋友很少》画师",
+      "《电波女与青春男》画师",
+      "《来自风平浪静的明天》角色设计",
+      "ブリキ / Buriki"
+    ],
+    "recognition_notes": "P0。Danbooru 确认。轻小说美少女、青春系。token 较短需 exact-only。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.sakura_oriko": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说/漫画视觉画师"
+    ],
+    "user_recognition_cues": [
+      "甜系少女画风",
+      "柔软粉彩系",
+      "さくらおりこ / Sakura Oriko"
+    ],
+    "recognition_notes": "P1。Danbooru tag 存在（空页）。偏二次元萌系/轻小说视觉圈。名字与其他樱/Sakura类创作者易混淆。exploratory candidate。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.sune": {
+    "representative_works": [
+      "《侦探已经，死了。》"
+    ],
+    "associated_franchises": [
+      "侦探已经，死了。"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《侦探已经，死了。》画师",
+      "银发美少女/清冷系",
+      "すね / Sune"
+    ],
+    "recognition_notes": "P0。Danbooru tag 存在（空页）。轻小说封面感、清冷系与透明感。名字短需 exact-only。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.oohara_tometa": {
+    "representative_works": [
+      "《间谍教室》",
+      "《可爱过头大危机》",
+      "《可爱只是外表》"
+    ],
+    "associated_franchises": [
+      "间谍教室"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说插画师"
+    ],
+    "user_recognition_cues": [
+      "《间谍教室》画师",
+      "新世代轻小说插画",
+      "大原トメ太 / Tometa Ohara"
+    ],
+    "recognition_notes": "P0。Danbooru tag 存在（空页）。当代萌系、制服少女。适合补新世代轻小说插画方向。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kurogin": {
+    "representative_works": [
+      "《哥布林杀手外传：第一年》"
+    ],
+    "associated_franchises": [
+      "哥布林杀手"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "漫画家"
+    ],
+    "user_recognition_cues": [
+      "《哥布林杀手外传》画师",
+      "暗黑奇幻/装备感",
+      "黒銀 / Kurogin"
+    ],
+    "recognition_notes": "P1。Danbooru tag 存在（空页）。暗色奇幻、轻硬朗角色设定。非标准甜系，补 dark fantasy 方向。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.mebae": {
+    "representative_works": [],
+    "associated_franchises": [
+      "交响诗篇 Eureka Seven"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "动画视觉画师"
+    ],
+    "user_recognition_cues": [
+      "《Eureka Seven》审美圈层",
+      "Miku/音乐影像视觉",
+      "实验感/动画人气质的画师",
+      "めばえ / Mebae"
+    ],
+    "recognition_notes": "P1。Danbooru 确认。实验感、色块感、青春感。适合风格探索型 anchor。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.takeuchi_takashi": {
+    "representative_works": [
+      "《Fate/stay night》",
+      "《月姬 / Tsukihime》"
+    ],
+    "associated_franchises": [
+      "Fate",
+      "月姬",
+      "Type-Moon"
+    ],
+    "notable_character_designs": [
+      "Saber 系角色设计",
+      "Type-Moon 核心角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "Type-Moon 核心画师"
+    ],
+    "user_recognition_cues": [
+      "《Fate/stay night》画师",
+      "Saber 角色设计",
+      "Type-Moon 核心",
+      "武内崇 / Takeuchi Takashi"
+    ],
+    "recognition_notes": "P0。极强 IP 先验。经典 Type-Moon 系角色脸。重点看是否把角色 Fate 化。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.shizuma_yoshinori": {
+    "representative_works": [
+      "《舰队Collection》",
+      "《从零开始的魔法书》"
+    ],
+    "associated_franchises": [
+      "舰队Collection",
+      "从零开始的魔法书"
+    ],
+    "notable_character_designs": [
+      "岛风（舰队Collection）",
+      "雪风（舰队Collection）"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《舰Colle》岛风/雪风画师",
+      "《从零开始的魔法书》画师",
+      "しずまよしのり / Yoshinori Shizuma"
+    ],
+    "recognition_notes": "P0。高完成度、华丽光效、精致服装。可能拉高商业手游立绘感。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.namaniku_atk": {
+    "representative_works": [
+      "《棺姬嘉依卡》",
+      "《笑容的代价》"
+    ],
+    "associated_franchises": [
+      "Nitroplus"
+    ],
+    "notable_character_designs": [
+      "《棺姬嘉依卡》角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "Nitroplus 系画师",
+      "《棺姬嘉依卡》角色设计",
+      "なまにくATK / Namaniku ATK"
+    ],
+    "recognition_notes": "P0。冷艳、锐利、奇幻、机械幻想感。风格偏硬可能压低甜萌度。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.abe_yoshitoshi": {
+    "representative_works": [
+      "《Serial Experiments Lain》",
+      "《灰羽联盟》",
+      "《Texhnolyze》"
+    ],
+    "associated_franchises": [
+      "Serial Experiments Lain",
+      "灰羽联盟",
+      "Texhnolyze"
+    ],
+    "notable_character_designs": [
+      "《Lain》角色设计",
+      "《灰羽联盟》角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "漫画家"
+    ],
+    "user_recognition_cues": [
+      "《Lain》角色设计",
+      "灰羽联盟画师",
+      "安倍吉俊 / Yoshitoshi ABe"
+    ],
+    "recognition_notes": "P1。朦胧、安静、疏离感、实验性强。非主流萌系但气质独特，探索型 anchor。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.yamashita_shunya": {
+    "representative_works": [
+      "《Queen's Blade》"
+    ],
+    "associated_franchises": [
+      "Queen's Blade"
+    ],
+    "notable_character_designs": [
+      "《Queen's Blade》角色设计",
+      "大量 figure 设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "Figure 设计师"
+    ],
+    "user_recognition_cues": [
+      "《Queen's Blade》角色设计",
+      "美少女 figure 设计",
+      "山下しゅんや / Shunya Yamashita"
+    ],
+    "recognition_notes": "P1。强身体设计、时装感。安全风险偏高——safe/general 模式低权重。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.sadamoto_yoshiyuki": {
+    "representative_works": [
+      "《新世纪福音战士》",
+      "《时空之轮》"
+    ],
+    "associated_franchises": [
+      "新世纪福音战士",
+      "时空之轮"
+    ],
+    "notable_character_designs": [
+      "《EVA》角色设计",
+      "《时空之轮》视觉设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "漫画家",
+      "动画师"
+    ],
+    "user_recognition_cues": [
+      "《EVA》角色设计",
+      "《时空之轮》画师",
+      "貞本義行 / Yoshiyuki Sadamoto"
+    ],
+    "recognition_notes": "P1。清爽经典动画风。不一定走 Anima 默认甜系路线，历史级 style anchor。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.mikimoto_haruhiko": {
+    "representative_works": [
+      "《超时空要塞 Macross》"
+    ],
+    "associated_franchises": [
+      "超时空要塞",
+      "Macross"
+    ],
+    "notable_character_designs": [
+      "《Macross》系角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "漫画家"
+    ],
+    "user_recognition_cues": [
+      "《Macross》角色设计",
+      "老牌二次元美少女代表",
+      "美樹本晴彦 / Haruhiko Mikimoto"
+    ],
+    "recognition_notes": "P1。柔和、优雅、经典日式美少女。偏复古审美，适合风格资产库补位。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.inomata_mutsumi": {
+    "representative_works": [
+      "《Tales of Destiny》等 Tales 系列"
+    ],
+    "associated_franchises": [
+      "Tales of"
+    ],
+    "notable_character_designs": [
+      "《Tales of Destiny》角色设计",
+      "经典 JRPG 美少女设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《Tales of》系列角色设计",
+      "古典 JRPG 美少女画师",
+      "いのまたむつみ / Mutsumi Inomata"
+    ],
+    "recognition_notes": "P1。梦幻、柔美、细长轮廓、古典 JRPG 美少女感。经典流派补位。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.yuuki_nobuteru": {
+    "representative_works": [
+      "《天空之艾斯嘉科尼》",
+      "《罗德斯岛战记》",
+      "《Chrono Cross》"
+    ],
+    "associated_franchises": [
+      "天空之艾斯嘉科尼",
+      "罗德斯岛战记",
+      "Chrono Cross"
+    ],
+    "notable_character_designs": [
+      "《艾斯嘉科尼》角色设计",
+      "《罗德斯岛战记》角色设计",
+      "《Chrono Cross》视觉设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家",
+      "动画师"
+    ],
+    "user_recognition_cues": [
+      "《艾斯嘉科尼》角色设计",
+      "《罗德斯岛战记》画师",
+      "結城信輝 / Nobuteru Yuki"
+    ],
+    "recognition_notes": "P1。线条感强、奇幻角色设计。偏角色设定稿感。适合 fantasy 补位。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.ixy": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "原创角色画师"
+    ],
+    "user_recognition_cues": [
+      "现代网络可爱系代表",
+      "高亮眼睛/轻快配色",
+      "平台热门画师",
+      "Ixy / イクシー"
+    ],
+    "recognition_notes": "P0/P1。现代社区热门可爱系，用户点名率高。无强单一 IP 锚——适合现代可爱系实验候选。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.happoubi_jin": {
+    "representative_works": [
+      "《Bishoujo Mangekyou》",
+      "《Resort BOIN》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人向美少女游戏原画",
+      "商业插画师"
+    ],
+    "user_recognition_cues": [
+      "《Bishoujo Mangekyou》画师",
+      "高完成度美少女 CG",
+      "八宝備仁 / Happoubi Jin"
+    ],
+    "recognition_notes": "P0。成人向 VN 精细 CG。high safety risk。测试看是否破坏角色身份。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.hisasi": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "商业 R18 漫画",
+      "肉感清晰线条",
+      "Hisasi / ひさし"
+    ],
+    "recognition_notes": "P0。商业 R18 漫画感。token 短但相对独特。重点测是否推向成人漫画封面感。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.ishikei": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画封面画师",
+      "Figure 原画师"
+    ],
+    "user_recognition_cues": [
+      "ISHiKEi Style",
+      "商业 R18 封面",
+      "石恵 / ISHiKEi"
+    ],
+    "recognition_notes": "P0。强身体塑造、Figure 感。high risk——renderer 默认必须 gated。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.asanagi": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家",
+      "同人画师"
+    ],
+    "user_recognition_cues": [
+      "极强成人漫画识别度",
+      "强烈体型与表情先验",
+      "朝凪 / Asanagi"
+    ],
+    "recognition_notes": "P0。very_high risk。不得 safe 模式自动选择。测试看是否带来不受控极端化。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.shindol": {
+    "representative_works": [
+      "《Metamorphosis》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "《Metamorphosis》作者",
+      "成人漫画叙事感",
+      "Shindo L / 新堂エル"
+    ],
+    "recognition_notes": "P1。very_high risk。不建议默认入自动推荐池——仅用户点名 exact anchor。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.shiwasu_no_okina": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家",
+      "插画封面画师"
+    ],
+    "user_recognition_cues": [
+      "25年+资历成人漫画",
+      "传统 R18 漫画封面",
+      "師走の翁 / Shiwasu no Okina"
+    ],
+    "recognition_notes": "P1。high risk。建议测完整 token，避免 @okina 短别名。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.jun": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家",
+      "怪物角色设计师"
+    ],
+    "user_recognition_cues": [
+      "veteran h-manga artist",
+      "monster character design",
+      "Jun"
+    ],
+    "recognition_notes": "P1。very_high risk + token_collision_high。jun 极短，必须 resolver 确认。不建议 auto select。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.mibu_natsuki": {
+    "representative_works": [
+      "《Queen's Blade》"
+    ],
+    "associated_franchises": [
+      "Queen's Blade"
+    ],
+    "notable_character_designs": [
+      "Ymir / ユーミル（Queen's Blade）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师"
+    ],
+    "user_recognition_cues": [
+      "Queen's Blade Ymir 画师",
+      "Hobby Japan 系",
+      "みぶなつき / Natsuki Mibu"
+    ],
+    "recognition_notes": "P1。成人向边缘战斗美少女。比纯 R18 更适合进擦边 fantasy 候选池。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kantaka": {
+    "representative_works": [
+      "《Queen's Blade》"
+    ],
+    "associated_franchises": [
+      "Queen's Blade"
+    ],
+    "notable_character_designs": [
+      "Aldra（Queen's Blade）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师"
+    ],
+    "user_recognition_cues": [
+      "Queen's Blade Aldra 画师",
+      "女王系/暗黑奇幻",
+      "かんたか / Kantaka"
+    ],
+    "recognition_notes": "P1。Danbooru 确认。high risk。适合 dark fantasy/queen/demoness，不适合 safe 自动召回。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.urushihara_satoshi": {
+    "representative_works": [
+      "《Legend of Lemnear》",
+      "《Plastic Little》",
+      "《Growlanser》",
+      "《Langrisser》"
+    ],
+    "associated_franchises": [
+      "Growlanser",
+      "Langrisser"
+    ],
+    "notable_character_designs": [
+      "《Growlanser》角色设计",
+      "《Langrisser》角色设计",
+      "Adult-restricted OVA 角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "漫画家",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "经典高光皮肤风格",
+      "90s 美少女代表",
+      "Langrisser/Growlanser 画师",
+      "うるし原智志 / Satoshi Urushihara"
+    ],
+    "recognition_notes": "P1。Danbooru 确认。经典高光皮肤/90s 美少女。比现代 R18 更偏经典风格。medium_high risk。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.ryohka": {
+    "representative_works": [
+      "《あかね色に染まる坂》"
+    ],
+    "associated_franchises": [
+      "SAGA PLANETS"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "美少女游戏原画",
+      "萌系商插画师"
+    ],
+    "user_recognition_cues": [
+      "《あかね色に染まる坂》画师",
+      "SAGA PLANETS 系",
+      "涼香 / Ryohka"
+    ],
+    "recognition_notes": "P0。经典美少女游戏/萌系商插。adult-origin risk。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.inugami_kira": {
+    "representative_works": [
+      "《H2O: Footprints in the Sand》",
+      "《学生会的一存》"
+    ],
+    "associated_franchises": [
+      "学生会的一存"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "漫画家",
+      "插画家",
+      "VN画师"
+    ],
+    "user_recognition_cues": [
+      "《学生会的一存》画师",
+      "《H2O》插画",
+      "狗神煌 / Kira Inugami"
+    ],
+    "recognition_notes": "P0。Danbooru确认。高辨识萌系。H2O原作成人VN来源需标risk。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.nanaca_mai": {
+    "representative_works": [
+      "《Corona Blossom》",
+      "《灰色的果实》SD角色"
+    ],
+    "associated_franchises": [
+      "Frontwing"
+    ],
+    "notable_character_designs": [
+      "《Corona Blossom》character design/art"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "SD画师",
+      "VN画师"
+    ],
+    "user_recognition_cues": [
+      "《Corona Blossom》角色设计",
+      "《灰色的果实》SD美术",
+      "ななかまい / Nanaca Mai"
+    ],
+    "recognition_notes": "P0。轻软可爱Q感。成人风险相对可控。避免只用@nanaca。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.koucha": {
+    "representative_works": [
+      "《Welcome to Café Lumière!》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "美少女游戏原画",
+      "商业插画师"
+    ],
+    "user_recognition_cues": [
+      "veteran bishoujo game illustrator",
+      "明亮可爱VN CG",
+      "こうちゃ / Koucha"
+    ],
+    "recognition_notes": "P0。Danbooru tag暧昧重定向。测@koucha与@kocha variant。不与红茶语义混入。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.chikotam": {
+    "representative_works": [
+      "《11eyes》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "VN原画",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《11eyes》相关视觉小说",
+      "老派萌系galgame",
+      "ちこたむ / Chikotam"
+    ],
+    "recognition_notes": "P1。source_confidence B/C。测@chikotam和@chikotamu两个variant。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.eiwa": {
+    "representative_works": [
+      "《Queen's Blade》",
+      "《Queen's Blade Rebellion》"
+    ],
+    "associated_franchises": [
+      "Queen's Blade"
+    ],
+    "notable_character_designs": [
+      "Queen's Blade 多名角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "Queen's Blade角色设计",
+      "fanservice fantasy",
+      "えぃわ / Eiwa"
+    ],
+    "recognition_notes": "P1。Danbooru确认。high fanservice。safe/general禁止auto。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.rei_homare": {
+    "representative_works": [
+      "《Queen's Blade Grimoire》"
+    ],
+    "associated_franchises": [
+      "Queen's Blade"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "角色设计师"
+    ],
+    "user_recognition_cues": [
+      "Queen's Blade Grimoire画师",
+      "魔物娘/女王系",
+      "誉 / Homare Rei"
+    ],
+    "recognition_notes": "P1。source_confidence B/C。使用完整@rei homare不用@homare。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.matsuryu": {
+    "representative_works": [
+      "《Queen's Blade》",
+      "《Yumina the Ethereal》"
+    ],
+    "associated_franchises": [
+      "Queen's Blade"
+    ],
+    "notable_character_designs": [
+      "Allean（Queen's Blade）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "游戏美术"
+    ],
+    "user_recognition_cues": [
+      "Queen's Blade Allean画师",
+      "精致fantasy美少女",
+      "松竜 / Matsuryu"
+    ],
+    "recognition_notes": "P1。fantasy/fanservice方向。不建议safe/general自动召回。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.fujima_takuya": {
+    "representative_works": [
+      "《魔法少女奈叶ViVid》",
+      "《ViVid Strike!》",
+      "《R-15》"
+    ],
+    "associated_franchises": [
+      "魔法少女奈叶"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "漫画家",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《魔法少女奈叶ViVid》画师",
+      "《R-15》插画",
+      "藤真拓哉 / Fujima Takuya"
+    ],
+    "recognition_notes": "P1。Danbooru确认。魔法少女/明亮可爱。fanservice/低龄角色risk。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.miyase_mahiro": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "商业美少女画师"
+    ],
+    "user_recognition_cues": [
+      "可爱略带挑逗感美少女",
+      "商业插画/游戏角色",
+      "宮瀬まひろ / Mahiro Miyase"
+    ],
+    "recognition_notes": "P1。Danbooru确认。现代萌系轻擦边。作为suggestive commercial候选，非R18强锚。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.eretto": {
+    "representative_works": [
+      "《我们的重制人生》",
+      "《にょろーん ちゅるやさん》"
+    ],
+    "associated_franchises": [
+      "我们的重制人生"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "同人作家",
+      "漫画家",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "社团 うつらうららか",
+      "Comiket同人圈",
+      "えれっと / Eretto"
+    ],
+    "recognition_notes": "P0。老牌同人作家。Q版轻松萌系。不要直接用社团名。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.mignon": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "同人画师",
+      "商业美少女插画家"
+    ],
+    "user_recognition_cues": [
+      "MIGNON WORKS画集",
+      "个人展 mignonium",
+      "皮肤质感美少女",
+      "Mignon"
+    ],
+    "recognition_notes": "P0。safety high。强suggestive先验。safe/general禁止auto。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.40hara": {
+    "representative_works": [
+      "《嫌な顔されながらおパンツ見せてもらいたい》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "同人画师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "嫌な顔系列动画化",
+      "同人IP商业化",
+      "40原 / Shimahara"
+    ],
+    "recognition_notes": "P0。very_high risk。同人IP转动画化。只允许explicit opt-in。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.himura_kiseki": {
+    "representative_works": [
+      "《月曜日のたわわ》"
+    ],
+    "associated_franchises": [
+      "月曜日のたわわ"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "同人画师",
+      "漫画家",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《月曜日のたわわ》作者",
+      "C89/C90/C91发布",
+      "比村奇石 / 比村乳業"
+    ],
+    "recognition_notes": "P0。同人→动画化强锚。单色蓝调风格。体型放大风险。safety high。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.tsuji_santa": {
+    "representative_works": [
+      "Super Sonico"
+    ],
+    "associated_franchises": [
+      "Super Sonico",
+      "Nitroplus"
+    ],
+    "notable_character_designs": [
+      "Super Sonico 创作者/角色设计"
+    ],
+    "commercial_roles": [
+      "角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "Super Sonico创作者",
+      "Nitroplus角色设计",
+      "津路参汰 / Tsuji Santa"
+    ],
+    "recognition_notes": "P0。Sonico多媒体IP源头。肉感美少女。safety high。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kanzaki_hiro": {
+    "representative_works": [
+      "《我的妹妹哪有这么可爱！》",
+      "《Eromanga Sensei》"
+    ],
+    "associated_franchises": [
+      "我的妹妹哪有这么可爱！",
+      "Eromanga Sensei"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "轻小说插画师",
+      "动画人",
+      "Vocaloid作曲"
+    ],
+    "user_recognition_cues": [
+      "《Oreimo》画师",
+      "《Eromanga Sensei》画师",
+      "Dengeki轻小说代表",
+      "かんざきひろ / Hiro Kanzaki"
+    ],
+    "recognition_notes": "P0。Dengeki轻小说萌系强锚。妹妹系脸型先验强。exact-only。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.twinbox": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "双人插画组合",
+      "商业美少女画师"
+    ],
+    "user_recognition_cues": [
+      "Dengeki Moeoh/游戏/轻小说",
+      "高肤色比例美少女",
+      "TwinBox / 花花捲 / 草草饅"
+    ],
+    "recognition_notes": "P0。双人组合。华丽萌系。safety medium_high。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.parsley": {
+    "representative_works": [],
+    "associated_franchises": [
+      "hololive"
+    ],
+    "notable_character_designs": [
+      "沙花叉クロヱ / Sakamata Chloe（hololive）"
+    ],
+    "commercial_roles": [
+      "VTuber角色设计师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "沙花叉クロヱ官方画师",
+      "hololive角色设计",
+      "パセリ / Parsley"
+    ],
+    "recognition_notes": "P1。hololive官方确认。parsley普通英文词token_collision高。测@parsley与@パセリ。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kanzarin": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "轻小说插画师",
+      "手游画师",
+      "VTuber角色设计师",
+      "VTuber（自身）"
+    ],
+    "user_recognition_cues": [
+      "近年同人/商业/VTuber混合型",
+      "高饱和现代美少女",
+      "カンザリン / Kanzarin"
+    ],
+    "recognition_notes": "P1。VTuber自身+artist双重身份。不要把直播者本人和style anchor混一。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.saitou_naoki": {
+    "representative_works": [
+      "Pokémon TCG",
+      "Duel Masters",
+      "Dragalia Lost"
+    ],
+    "associated_franchises": [
+      "Pokémon",
+      "初音未来"
+    ],
+    "notable_character_designs": [
+      "Dragalia Lost主插画/角色设计",
+      "Hatsune Miku商品插画"
+    ],
+    "commercial_roles": [
+      "卡牌插画家",
+      "角色设计师",
+      "绘画教学创作者"
+    ],
+    "user_recognition_cues": [
+      "Pokémon TCG画师",
+      "Dragalia Lost插画",
+      "绘画教学YouTuber",
+      "さいとうなおき / Naoki Saito"
+    ],
+    "recognition_notes": "P1。商业卡牌完成度。非R18/同人壁摊型但用户点名高。测商业卡牌感影响。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.tamano_kedama": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "同人画师",
+      "R18漫画/插画"
+    ],
+    "user_recognition_cues": [
+      "社团 毛玉牛乳",
+      "人外少女/媚魔同人",
+      "C105/台湾FF参展",
+      "玉之けだま / Tamano Kedama"
+    ],
+    "recognition_notes": "P0。very_high risk。测@tamano kedama+@kedama gyuunyuu。不用中文进prompt。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.yamatogawa": {
+    "representative_works": [
+      "《Aqua Bless》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "FAKKU/Icarus/Project-H出版",
+      "干净线条R18漫画",
+      "大和川 / Yamatogawa"
+    ],
+    "recognition_notes": "P0。老牌成人漫画。safe/general禁用auto。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.michiking": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "bestselling hentai manga",
+      "AX2019 FAKKU Q&A",
+      "みちきんぐ / Michiking"
+    ],
+    "recognition_notes": "P0。very_high risk。只能exact/manual调用。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.napata": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家",
+      "writer/artist/cover artist"
+    ],
+    "user_recognition_cues": [
+      "FAKKU出版",
+      "柔和圆润R18",
+      "NaPaTa / ナパタ"
+    ],
+    "recognition_notes": "P0。大小写可能影响tokenizer。测@napata和@NaPaTa。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.bosshi": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "FAKKU出版",
+      "高能量夸张表情",
+      "ぼっしぃ / Bosshi"
+    ],
+    "recognition_notes": "P0。注意是否污染普通pose/expression。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.meme50": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "AX2026 FAKKU panel",
+      "FAKKU 6-in-1合集",
+      "MEME50 / めめ50"
+    ],
+    "recognition_notes": "P0。数字token需看Anima响应稳定性。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.kisaragi_gunma": {
+    "representative_works": [
+      "《Welcome to Tokoharu Apartments》",
+      "《It's a Straight Line Once You Fall in Love》"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "FAKKU出版",
+      "老牌h-manga",
+      "如月群真 / Gunma Kisaragi"
+    ],
+    "recognition_notes": "P1。用完整@kisaragi gunma不用@gunma（地名冲突）。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.butcha_u": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "AX2023 bestselling hentai Q&A",
+      "FAKKU box set",
+      "BUtcha-U / Butcha U"
+    ],
+    "recognition_notes": "P1。very_high。风格强烈——不适合普通美少女prompt。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.z_ton": {
+    "representative_works": [
+      "《Monster Girl Doctor》"
+    ],
+    "associated_franchises": [
+      "Monster Girl Doctor"
+    ],
+    "notable_character_designs": [
+      "《Monster Girl Doctor》轻小说creator/插画"
+    ],
+    "commercial_roles": [
+      "轻小说插画师",
+      "魔物娘画师"
+    ],
+    "user_recognition_cues": [
+      "《Monster Girl Doctor》插画",
+      "魔物娘/人外结构",
+      "Zトン / Z-Ton"
+    ],
+    "recognition_notes": "P1。比纯R18更适合monster girl/fantasy池。禁safe auto。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.tosh": {
+    "representative_works": [
+      "《食戟之灵》"
+    ],
+    "associated_franchises": [
+      "食戟之灵"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "漫画家",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "《食戟之灵》画师",
+      "Shun Saeki/Tosh双重身份",
+      "佐伯俊 / Tosh"
+    ],
+    "recognition_notes": "P1。@tosh太短，强烈建议同时测@shun saeki。成人→主流转型代表。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.homunculus": {
+    "representative_works": [
+      "Renai Sample",
+      "Bashful Break"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "FAKKU出版",
+      "Renai Sample",
+      "ホムンクルス / Homunculus"
+    ],
+    "recognition_notes": "P0。注意不与山本英夫《Homunculus》混淆。resolver必须锁artist。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.pyon_kti": {
+    "representative_works": [
+      "PuniKano"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "FAKKU出版",
+      "debut release畅销",
+      "Pyon-Kti / ぴょん吉"
+    ],
+    "recognition_notes": "P0。token带连字符。测@pyon-kti和@pyon_kti。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.oda_non": {
+    "representative_works": [
+      "Non Virgin"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人插画家",
+      "figure原画师"
+    ],
+    "user_recognition_cues": [
+      "FAKKU出版",
+      "丰满体型",
+      "織田non / Oda Non"
+    ],
+    "recognition_notes": "P0。very_high。身体比例先验强。safe/general禁止auto。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.naruko_hanaharu": {
+    "representative_works": [
+      "Shoujo Material",
+      "《翠星之加尔刚蒂亚》"
+    ],
+    "associated_franchises": [
+      "翠星之加尔刚蒂亚"
+    ],
+    "notable_character_designs": [
+      "《翠星之加尔刚蒂亚》原案角色设计"
+    ],
+    "commercial_roles": [
+      "成人漫画家",
+      "动画角色设计师"
+    ],
+    "user_recognition_cues": [
+      "FAKKU/成人漫画",
+      "翠星之加尔刚蒂亚",
+      "鳴子ハナハル / Naruko Hanaharu"
+    ],
+    "recognition_notes": "P0。成人→商业动画转化强。测@naruko hanaharu与名字顺序变体。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.takeda_hiromitsu": {
+    "representative_works": [
+      "Ima Real",
+      "《Maken-ki!》"
+    ],
+    "associated_franchises": [
+      "Maken-ki!"
+    ],
+    "notable_character_designs": [
+      "《Maken-ki!》作者/动画化原作"
+    ],
+    "commercial_roles": [
+      "漫画家",
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "《Maken-ki!》作者",
+      "FAKKU出版",
+      "武田弘光 / Hiromitsu Takeda"
+    ],
+    "recognition_notes": "P0。ecchi/action体型先验强。检查角色身份保持。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.hamao": {
+    "representative_works": [
+      "Kira Kira"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "FAKKU出版",
+      "Kira Kira",
+      "Hamao / はまお"
+    ],
+    "recognition_notes": "P1。短token需exact-only。比极端R18更容易控。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.hyocorou": {
+    "representative_works": [
+      "Melty Gaze"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "FAKKU出版",
+      "Melty Gaze",
+      "ひょころー / Hyocorou"
+    ],
+    "recognition_notes": "P1。软肉感圆润脸。测@hyocorou与日文/罗马变体。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.gujira": {
+    "representative_works": [
+      "Kogals, Sluts, and Whatever."
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "FAKKU出版",
+      "gyaru/kogal系",
+      "ぐじら / Gujira"
+    ],
+    "recognition_notes": "P1。very_high。不要让gyaru/kogal普通概念自动召回该画师。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.higenamuchi": {
+    "representative_works": [
+      "Misdirection"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家"
+    ],
+    "user_recognition_cues": [
+      "FAKKU出版",
+      "Misdirection",
+      "ヒゲナムチ / Higenamuchi"
+    ],
+    "recognition_notes": "P1。token长但较独特，适合exact测试。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.cuvie": {
+    "representative_works": [
+      "Alluring Woman"
+    ],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "成人漫画家",
+      "商业漫画家"
+    ],
+    "user_recognition_cues": [
+      "FAKKU出版",
+      "成人→商业漫画跨界",
+      "Cuvie / キュービー"
+    ],
+    "recognition_notes": "P1。成人向但不只靠夸张体型。测是否比纯R18更稳定可控。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.skp": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "R18插画家",
+      "R18漫画家"
+    ],
+    "user_recognition_cues": [
+      "FANBOX R18创作",
+      "韩系R18",
+      "SKP"
+    ],
+    "recognition_notes": "P0。very_high。skp极短token collision高。仅exact/manual。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.roich": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "漫画家"
+    ],
+    "user_recognition_cues": [
+      "FANBOX R18边缘",
+      "韩系插画",
+      "roich"
+    ],
+    "recognition_notes": "P0。high。R18边缘但可能比纯成人更可控。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.miv4t": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "Pixiv年鉴2017收录",
+      "高完成度/强光影",
+      "Miv4t"
+    ],
+    "recognition_notes": "P0。不硬标R18。suggestive_possible。Pixiv热门视觉系。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.bison_kuranezumi": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "轻小说插画师",
+      "插画家"
+    ],
+    "user_recognition_cues": [
+      "Bilibili/Pixiv/Twitter/Weibo",
+      "华语圈Pixiv高认知",
+      "Bison倉鼠 / Bison仓鼠"
+    ],
+    "recognition_notes": "P0。不硬标R18。中文名不进prompt。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.lpip": {
+    "representative_works": [],
+    "associated_franchises": [
+      "少女前线",
+      "云图计划"
+    ],
+    "notable_character_designs": [
+      "K5（少女前线）",
+      "Luna（云图计划）"
+    ],
+    "commercial_roles": [
+      "插画家",
+      "数字画师"
+    ],
+    "user_recognition_cues": [
+      "少女前线K5画师",
+      "韩系柔和",
+      "Lpip / 먀이 / myai"
+    ],
+    "recognition_notes": "P0。不标R18。suggestive medium。测@lpip和@myai。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.macciatto": {
+    "representative_works": [],
+    "associated_franchises": [
+      "Blue Archive",
+      "碧蓝航线",
+      "Manasis Refrain"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "自由插画师",
+      "游戏插画师",
+      "webtoon画师",
+      "VTuber画师"
+    ],
+    "user_recognition_cues": [
+      "Pixiv Ambassador",
+      "Blue Archive/Azur Lane参与",
+      "Macciatto"
+    ],
+    "recognition_notes": "P0。非R18。safety medium。韩系手游美少女。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.yuna": {
+    "representative_works": [],
+    "associated_franchises": [
+      "Epic Seven",
+      "NIKKE",
+      "Nijisanji"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "手游插画师"
+    ],
+    "user_recognition_cues": [
+      "Epic Seven比赛一等奖",
+      "NIKKE参与",
+      "YUNA"
+    ],
+    "recognition_notes": "P1。非R18但NIKKE锚带来身体曲线先验。medium_high。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.say_hana": {
+    "representative_works": [
+      "HATSUNE MIKU EXPO 2019 Taiwan & Hong Kong"
+    ],
+    "associated_franchises": [
+      "Arena of Valor",
+      "阴阳师"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "商业插画家"
+    ],
+    "user_recognition_cues": [
+      "Pixiv Ambassador",
+      "台湾商业插画代表",
+      "Say HANa"
+    ],
+    "recognition_notes": "P1。非R18。华语圈商业美少女/强色彩。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.sukja": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "小说封面画师"
+    ],
+    "user_recognition_cues": [
+      "Pixiv年鉴2017收录",
+      "韩系小说封面/otome-isekai",
+      "SUKJA"
+    ],
+    "recognition_notes": "P1。非R18。韩系封面/华丽角色肖像。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  },
+  "artist.dangmill": {
+    "representative_works": [],
+    "associated_franchises": [
+      "Fate/Grand Order"
+    ],
+    "notable_character_designs": [],
+    "commercial_roles": [
+      "插画家",
+      "轻小说/漫画插画师"
+    ],
+    "user_recognition_cues": [
+      "FGO Craft Essence illustrator",
+      "Pixiv年鉴收录",
+      "ダンミル / Dangmill"
+    ],
+    "recognition_notes": "P1。非R18。测@dangmill和@dangmill_11。",
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    }
+  }
+}

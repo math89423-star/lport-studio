@@ -1,0 +1,20 @@
+kc_001: 千灯启明的盛世夜空 | Night sky illuminated by thousands of lanterns, imperial night scene | dim=scene src=user_stated mc=True imp=core
+kc_002: 江面波光粼粼的画舫 | Riverboat on rippling water, water reflections | dim=scene src=user_stated mc=True imp=core
+kc_003: 红白相间油纸伞 | Red-and-white paper umbrellas | dim=object src=user_stated mc=True imp=core
+kc_004: 垂下的红丝带 | Hanging red ribbons | dim=object src=user_stated mc=True imp=core
+kc_005: 粉发琥珀眸少女 | Pink-haired amber-eyed girl | dim=character src=user_stated mc=True imp=core
+kc_006: 侧坐于画舫之缘 | Seated sideways on the boat's edge | dim=pose src=user_stated mc=True imp=core
+kc_007: 执一柄油纸伞 | Holding a paper umbrella | dim=pose src=user_stated mc=True imp=core
+kc_008: 蓦然回首 | Suddenly turning back | dim=expression src=user_stated mc=True imp=core
+kc_009: 指尖轻抵唇畔 | Fingertip touching lips | dim=pose src=user_stated mc=True imp=core
+kc_010: 温柔中带着一丝神秘 | Gentle yet mysterious | dim=expression src=user_stated mc=True imp=core
+kc_011: 宫灯暖光晕染 | Warm glow of palace lanterns | dim=lighting src=inferred mc=True imp=important
+kc_012: 中心构图 | Centered composition | dim=composition src=defaulted mc=True imp=important
+kc_013: 前景红丝带引导视线 | Foreground red ribbons guiding the eye | dim=composition src=inferred mc=True imp=important
+kc_014: 中景画舫与人物 | Mid-ground boat and girl | dim=composition src=inferred mc=True imp=important
+kc_015: 后景灯火与夜空形成层次 | Background lanterns and night sky creating layers | dim=composition src=inferred mc=True imp=important
+kc_016: 中调偏暖明暗结构 | Mid-tone with warm bias value structure | dim=lighting src=inferred mc=True imp=important
+kc_017: 暖色宫灯与冷色夜空冷暖对比 | Warm lanterns vs. cool night sky color contrast | dim=lighting src=inferred mc=True imp=important
+kc_018: 水面倒影增强梦幻感 | Water reflections enhancing dreaminess | dim=lighting src=inferred mc=True imp=important
+kc_019: 干净轮廓线、soft cel shading、低饱和色块、柔和渐变 | Clean outlines, soft cel shading, low-saturation color blocks, soft gradients | dim=style src=inferred mc=True imp=important
+kc_020: 克制裁剪：不添加无关路人或建筑 | Restraint: no irrelevant people or architecture | dim=quality src=user_stated mc=True imp=core

@@ -1,0 +1,75 @@
+{
+  "$schema": "../../schemas/anima_asset_registry_schema_v0_1.json",
+  "schema_version": "anima_asset_registry_v0.1",
+  "asset_id": "ip.genshin_impact",
+  "asset_type": "franchise_ip_anchor",
+  "created_at": "2026-06-02T00:00:00Z",
+  "updated_at": "2026-06-02T00:00:00Z",
+  "version": "1.0.0",
+  "review": {
+    "status": "candidate",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Initial candidate entry. Requires local A/B testing before activation."
+  },
+  "names": {
+    "display_zh": "原神",
+    "display_en": "Genshin Impact",
+    "display_jp": "原神",
+    "romanized": "Genshin Impact"
+  },
+  "aliases": {
+    "zh": ["原神", "元神"],
+    "en": ["Genshin Impact", "Genshin"],
+    "jp": ["原神", "げんしん"],
+    "romanized": ["Genshin Impact", "Genshin"],
+    "historical": [],
+    "nicknames": []
+  },
+  "prompt_tokens": {
+    "anima_preferred": "genshin_impact",
+    "anima_candidates": ["genshin_impact"],
+    "danbooru_current": "genshin_impact",
+    "danbooru_historical": [],
+    "gelbooru_preferred": "genshin_impact",
+    "comfy_escaped": "genshin_impact",
+    "token_status": "current_danbooru",
+    "token_notes": "Danbooru tag uses underscores. Not just 'genshin'."
+  },
+  "token_policy": {
+    "exact_match_only": true,
+    "semantic_recall_allowed": false,
+    "renderer_slot": "series",
+    "use_with_character": true,
+    "avoid_bare_franchise_prompt": true,
+    "default_position": "after_character_before_artist"
+  },
+  "ip_profile": {
+    "category": "gacha_game",
+    "region": "cn_global",
+    "release_status": "active",
+    "popularity_tier": "S",
+    "priority_for_collection": true,
+    "evidence_basis": ["danbooru tag count >100k", "community gallery prevalence"]
+  },
+  "character_links": {
+    "character_asset_ids": [],
+    "priority_characters": ["Raiden Shogun", "Hu Tao", "Ganyu", "Furina", "Nahida"]
+  },
+  "anima_knowledge": {
+    "anima_recognizes_franchise": null,
+    "anima_recognizes_characters": null,
+    "notes": "Pending local testing to determine what Anima knows about this IP."
+  },
+  "risks": {
+    "character_leakage": "high — characters may appear without explicit character token",
+    "style_leakage": "medium — art style may bleed into non-Genshin prompts"
+  },
+  "evidence": {
+    "source_ids": [],
+    "local_test_ids": [],
+    "example_image_paths": [],
+    "example_prompt_paths": [],
+    "evidence_level": "candidate"
+  }
+}

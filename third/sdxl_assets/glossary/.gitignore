@@ -1,0 +1,37 @@
+# =========================
+# Backup files (auto-generated)
+# =========================
+tags_backup_*.json
+tags_archive_*.json
+tags.json.bak_*
+
+# =========================
+# Temp / eval outputs (regeneratable)
+# =========================
+_audit_output.json
+_removed_pseudo_tags.json
+_eval_*.txt
+
+# =========================
+# FAISS vector index cache (auto-built on first use)
+# =========================
+cache/faiss_*.bin
+cache/faiss_*_meta.json
+!cache/.gitkeep
+
+# =========================
+# Downloaded reference data (large parquet files from HuggingFace)
+# =========================
+raw_sources/
+
+# =========================
+# Cross-validation generated output
+# =========================
+cross_validate/out/
+cross_validate/attribution_report_20260*.csv
+!cross_validate/attribution_report_20260526_170520.csv
+
+# =========================
+# Python cache
+# =========================
+__pycache__/

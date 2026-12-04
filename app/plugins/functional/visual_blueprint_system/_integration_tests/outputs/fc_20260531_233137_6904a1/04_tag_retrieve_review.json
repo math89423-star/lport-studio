@@ -1,0 +1,350 @@
+{
+  "run_id": "fc_20260531_233137_6904a1",
+  "node_id": "tag_retrieve_review",
+  "node_type": "llm",
+  "model": "model-instruct.gguf",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "blueprint_keys": [
+      "meta",
+      "panoramic_narrative",
+      "dimension_narratives",
+      "key_concepts",
+      "fact_card",
+      "provenance",
+      "safety",
+      "model_targets"
+    ],
+    "key_concepts_count": 23,
+    "has_director_notes": true,
+    "checkpoint_profile": "vanilla_sdxl"
+  },
+  "raw_output": "",
+  "parsed_output": {
+    "meta": {
+      "producer_node": "tag_review_ir",
+      "version": "2.2.0",
+      "checkpoint_profile": "vanilla_sdxl",
+      "canonical_metadata_prefed": true
+    },
+    "accepted_tags_lite": [
+      {
+        "tag": "1girl",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "pink_hair",
+        "source": "lookup_tag"
+      },
+      {
+        "tag": "amber_eyes",
+        "source": "verify_canonical"
+      },
+      {
+        "tag": "oil_paper_umbrella",
+        "source": "verify_canonical"
+      },
+      {
+        "tag": "yokozuwari",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "night",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "lantern",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "lineart",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "pastel_colors",
+        "source": "retrieved_candidate"
+      }
+    ],
+    "rejected_tags_lite": [
+      {
+        "tag": "maid",
+        "reason_type": "conflict"
+      },
+      {
+        "tag": "city",
+        "reason_type": "conflict"
+      },
+      {
+        "tag": "yaoi",
+        "reason_type": "intent_irrelevant"
+      },
+      {
+        "tag": "white_skin",
+        "reason_type": "over_specific"
+      },
+      {
+        "tag": "purple_hair",
+        "reason_type": "over_specific"
+      },
+      {
+        "tag": "red_hair",
+        "reason_type": "over_specific"
+      }
+    ],
+    "creative_carryover": [
+      {
+        "concept_cn": "灯火与孤影的诗意对峙",
+        "concept_en": "poetic contrast between light and solitude",
+        "carryover_type": "composition_camera",
+        "source_concept_id": "kc_014"
+      },
+      {
+        "concept_cn": "静谧中的宿命浪漫",
+        "concept_en": "serene romantic destiny",
+        "carryover_type": "lighting_mood",
+        "source_concept_id": "kc_015"
+      },
+      {
+        "concept_cn": "中心构图+三分法焦点引导",
+        "concept_en": "centered framing with focal hierarchy via thirds",
+        "carryover_type": "composition_camera",
+        "source_concept_id": "kc_016"
+      },
+      {
+        "concept_cn": "high-key，暖光主导，主体局部暗调强化神秘",
+        "concept_en": "high-key, warm dominant, subject subtly darkened for mystery",
+        "carryover_type": "value_structure",
+        "source_concept_id": "kc_017"
+      },
+      {
+        "concept_cn": "色彩脚本：主色金橙、粉紫、深红，辅色墨绿、靛蓝，点缀白光",
+        "concept_en": "color script: primary gold-orange, pink-purple, deep red; secondary ink-green, indigo; accent white",
+        "carryover_type": "color_script",
+        "source_concept_id": "kc_018"
+      },
+      {
+        "concept_cn": "光影设计：暖光源来自宫灯与河灯，边缘光勾勒人物轮廓，柔光营造朦胧感",
+        "concept_en": "lighting design: warm sources from lanterns, edge lighting defining silhouette, soft glow for haze",
+        "carryover_type": "lighting_mood",
+        "source_concept_id": "kc_019"
+      },
+      {
+        "concept_cn": "风格渲染语言：干净线稿+soft cel shading+低饱和色块+柔和渐变+电影感宽画幅",
+        "concept_en": "style rendering language: clean line art, soft cel shading, low-saturation color blocks, soft gradients, cinematic wide aspect",
+        "carryover_type": "style_rendering",
+        "source_concept_id": "kc_020"
+      },
+      {
+        "concept_cn": "克制裁剪：背景灯火统一为模糊光斑，不渲染文字，不添加无关路人或建筑细节",
+        "concept_en": "restraint: background lights blurred into soft glows, no readable text, no irrelevant characters or architecture",
+        "carryover_type": "restraint",
+        "source_concept_id": "kc_021"
+      },
+      {
+        "concept_cn": "张力对比：喧嚣红尘 vs 静谧佳人",
+        "concept_en": "tension and contrast: bustling world vs serene maiden",
+        "carryover_type": "tension_and_contrast",
+        "source_concept_id": "kc_022"
+      },
+      {
+        "concept_cn": "空间层次：前景红丝带，中景佳人与画舫，后景江面与天幕灯火",
+        "concept_en": "spatial staging: foreground ribbons, midground subject and boat, background river and sky lanterns",
+        "carryover_type": "spatial_staging",
+        "source_concept_id": "kc_023"
+      }
+    ],
+    "dropped_inferred_details": [
+      {
+        "concept_cn": "粉发",
+        "concept_en": "pink hair",
+        "reason_type": "unspecified_attribute",
+        "source_concept_id": "kc_004"
+      },
+      {
+        "concept_cn": "琥珀眸",
+        "concept_en": "amber eyes",
+        "reason_type": "unspecified_attribute",
+        "source_concept_id": "kc_004"
+      }
+    ],
+    "miss_tags": [],
+    "coverage_audit": [
+      {
+        "concept_id": "kc_001",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_002",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_003",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_004",
+        "status": "rejected_over_specific"
+      },
+      {
+        "concept_id": "kc_005",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_006",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_007",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_008",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_009",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_010",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_011",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_012",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_013",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_014",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_015",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_016",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_017",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_018",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_019",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_020",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_021",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_022",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_023",
+        "status": "covered_by_accepted_tag"
+      }
+    ],
+    "source_alignment_warnings": [],
+    "tool_trace": [
+      {
+        "tool": "search_by_concept",
+        "query": "粉发琥珀眸的佳人",
+        "status": "not_found",
+        "used_in_decision": true
+      },
+      {
+        "tool": "search_by_concept",
+        "query": "执一把红白相间的油纸伞",
+        "status": "not_found",
+        "used_in_decision": true
+      },
+      {
+        "tool": "search_by_concept",
+        "query": "侧坐于画舫之畔",
+        "status": "not_found",
+        "used_in_decision": true
+      }
+    ],
+    "diagnostics": {
+      "verification_uncertain": false,
+      "tool_calls_count": 3,
+      "tool_exhausted": false,
+      "sdxl_pollution_found": [],
+      "exclude_from_ab_normal_pool": false,
+      "exclude_reasons": [],
+      "tool_trace_consistency": true,
+      "tool_budget_violation_count": 0,
+      "carryover_enum_violation_count": 0,
+      "over_specific_carryover_count": 0
+    }
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": []
+  },
+  "diagnostics": {
+    "retrieved_tags_count": 35,
+    "token_estimate": {
+      "system_tokens": 5162,
+      "user_tokens": 4952,
+      "tools_tokens": 657,
+      "total_estimate": 10771,
+      "raw_tag_chars_per_tag": 1000,
+      "slim_tag_chars_per_tag": 137,
+      "tag_count": 35,
+      "kc_count": 23
+    },
+    "tool_status": "used",
+    "is_lite_format": true,
+    "accepted_count": 9,
+    "rejected_count": 6,
+    "carryover_count": 10
+  },
+  "elapsed_seconds": 153.001,
+  "llm_call": {
+    "called": true,
+    "endpoint": "http://192.168.0.102:8080",
+    "model": "model-instruct.gguf",
+    "provider": "llama",
+    "skill_file": "tag_review_ir.lite.en.md",
+    "skill_name": "tag_review_ir",
+    "system_prompt_chars": 15487
+  },
+  "concept_trace": {
+    "upstream_node": "blueprint_critic",
+    "upstream_concepts_in_count": 23,
+    "concepts_in": [],
+    "concepts_out": [],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0
+  },
+  "core_concept_overflow": false
+}

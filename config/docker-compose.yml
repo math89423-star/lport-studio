@@ -1,0 +1,5 @@
+# docker-compose.yml — 开发环境中间件
+#
+# 公共基础设施由外部统一管理，本项目不单独配置启停。
+# 项目旧容器已摘除 (容器已删, 数据卷 lport_mysql_data / lport_rabbitmq_data 保留待处置)。
+# 本文件保留为占位存根, 防止文档/脚本引用失效。基础设施 rebuild 方案另行出蓝图。

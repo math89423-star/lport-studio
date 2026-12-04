@@ -1,0 +1,59 @@
+{
+  "run_id": "fc_20260531_233137_6904a1",
+  "node_id": "renderer",
+  "node_type": "renderer",
+  "model": "",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "concept_units_count": 19,
+    "checkpoint_profile": "vanilla_sdxl"
+  },
+  "raw_output": "",
+  "parsed_output": {
+    "positive_text_g": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, romantic atmosphere, soft lighting, dreamy mood, contrast between chaos and calm, serene maiden, bustling background, centered composition, rule of thirds, layered depth BREAK foreground ribbons, midground subject, background river and lanterns, high-key lighting, warm dominant, subtle shadowing, lantern backlight, water reflection, rim lighting, dramatic lighting, solitary figure, contrast, warm orange and gold, cool indigo blue BREAK color contrast, clean line art, soft cel shading, cinematic wide aspect, minimalist composition, negative space, restrained elegance",
+    "positive_text_l": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, 1girl, pink_hair, amber_eyes, yokozuwari, night, lantern, lineart, pastel_colors, clean line art, soft cel shading, cinematic wide aspect, oil_paper_umbrella",
+    "negative_text_g": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text",
+    "negative_text_l": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text"
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": []
+  },
+  "diagnostics": {
+    "positive_g_chars": 653,
+    "positive_l_chars": 238,
+    "negative_g_chars": 287,
+    "renderer_blocks": 7,
+    "trimmed_units": 0,
+    "core_overflow": false
+  },
+  "elapsed_seconds": 0.008,
+  "llm_call": {
+    "called": false,
+    "endpoint": "",
+    "model": "",
+    "provider": "",
+    "skill_file": "",
+    "skill_name": "",
+    "system_prompt_chars": 0
+  },
+  "concept_trace": {
+    "upstream_node": "",
+    "upstream_concepts_in_count": 0,
+    "concepts_in": [],
+    "concepts_out": [],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0
+  },
+  "core_concept_overflow": false
+}

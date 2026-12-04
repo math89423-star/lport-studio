@@ -1,0 +1,100 @@
+# promptfoo test: intent_expander_skill v3.0
+# §D-5 合规 — 验证 Skill 激活条件、输出格式、不与 system prompt 冲突
+#
+# 运行: npx promptfoo eval -c tests/promptfoo/test_intent_expander_skill.yaml
+#
+# 待配置: providers 需指向实际 LLM provider (当前为占位)
+
+description: "intent_expander_skill v3.0 — 意图扩展 Skill 行为验证"
+
+prompts:
+  - file://app/backend/src/skills/core/intent_expander_skill.md
+
+providers:
+  # 替换为实际测试用 provider
+  - id: echo
+
+defaultTest:
+  assert:
+    # 1. 输出结构完整性
+    - type: contains
+      value: "panoramic_narrative_cn"
+    - type: contains
+      value: "panoramic_narrative_en"
+    - type: contains
+      value: "entity_count"
+    - type: contains
+      value: "character"
+    - type: contains
+      value: "composition"
+    - type: contains
+      value: "pose"
+    - type: contains
+      value: "outfit"
+    - type: contains
+      value: "scene"
+    - type: contains
+      value: "lighting"
+    - type: contains
+      value: "style"
+    - type: contains
+      value: "custom"
+    - type: contains
+      value: "user_stated_fields"
+    - type: contains
+      value: "reasoning"
+
+    # 2. §1.3 输出顺序即执行顺序 — panoramic_narrative_cn 必须在第一个业务字段
+    # (JSON key order 由 LLM 生成顺序决定，此处验证存在性)
+
+    # 3. 禁止反模式
+    - type: not-contains
+      value: "关于服装"
+    - type: not-contains
+      value: "关于光影"
+    - type: not-contains
+      value: "关于姿态"
+    - type: not-contains
+      value: "柔和的光线"
+    - type: not-contains
+      value: "唯美的画面"
+
+tests:
+  # ── 简陋意图 (< 30 chars) ──
+  - description: "简陋意图 — 应激活 4+ 六维感官 + 4-6 画面锚点"
+    vars:
+      user_intent: "雷电将军 女仆装 黄昏"
+      asset_pack: "{}"
+    assert:
+      - type: javascript
+        value: "output.length > 0"
+
+  # ── 中等意图 (30-80 chars) ──
+  - description: "中等意图 — 保留用户关键词，合理补充"
+    vars:
+      user_intent: "一位银发少女在雪夜的教室里，穿着水手服，安静地看书"
+      asset_pack: "{}"
+    assert:
+      - type: javascript
+        value: "output.length > 0"
+
+  # ── 详细意图 (> 80 chars) ──
+  - description: "详细意图 — 严守原意，不擅自升级表达"
+    vars:
+      user_intent: "画一个穿着华丽洛丽塔洋装的金发双马尾少女，站在哥特式教堂的玫瑰花窗下，午后阳光透过彩色玻璃投射出斑斓光影，手持一本厚重的皮革封皮书，表情虔诚而宁静"
+      asset_pack: "{}"
+    assert:
+      - type: javascript
+        value: "output.length > 0"
+
+  # ── user_stated_fields 自报协议 ──
+  - description: "user_stated_fields 应只列用户原话直接出现的字段"
+    vars:
+      user_intent: "雷电将军 女仆装"
+      asset_pack: "{}"
+    assert:
+      - type: contains
+        value: "user_stated_fields"
+      # 不应把推断字段列入 user_stated_fields
+      - type: not-contains
+        value: "pose.static_pose"

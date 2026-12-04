@@ -1,0 +1,691 @@
+SDXL v2 E2E Test — 20260530_233910
+Intent: 画一个二次元风格的女孩，在下雨的街道，打着伞行走。
+Checkpoint: vanilla_sdxl
+Total elapsed: 145.9269027709961s
+
+========================================================================
+STAGE 1: VisualBlueprintIR (intent_blueprint)
+========================================================================
+{
+  "meta": {
+    "source_type": "intent",
+    "task_mode": "general",
+    "language": "zh",
+    "version": "1.1.0",
+    "created_at": "2026-05-30T15:37:15Z",
+    "producer_node": "intent_blueprint_node"
+  },
+  "panoramic_narrative": {
+    "cn": "一位二次元风格的少女在雨中的城市街道上撑伞行走，她身着浅色系长裙与短外套，发丝被雨滴轻拂，眼神温柔望向前方，背景是朦胧的街灯与湿漉漉的柏油路面，远处建筑轮廓在雨雾中若隐若现，整体画面采用柔和的暖色逆光，营造出静谧而略带忧郁的氛围，构图采用中景横幅视角，主体位于画面中央偏左，视线引导线自然延伸至远方，风格为日系二次元插画，线条干净，阴影柔和，细节丰富，画质高精度，抗锯齿处理细腻。",
+    "en": "A girl in a 2D anime style walks under an umbrella on a rainy city street. She wears a light-colored long skirt and short coat, her hair gently brushed by raindrops, her gaze soft and directed forward. The background features blurred street lamps and wet asphalt, with distant building silhouettes fading into mist. The scene is lit with soft warm backlighting, creating a quiet and slightly melancholic atmosphere. The composition uses a medium horizontal frame, placing the subject slightly left of center, with natural visual flow leading toward the horizon. The style is Japanese anime illustration, with clean lines, soft cel shading, rich details, and high-quality rendering with anti-aliasing."
+  },
+  "dimension_narratives": {
+    "character": {
+      "cn": "少女为主体，位于画面中央偏左，无其他角色",
+      "en": "The girl is the main subject, positioned slightly left of center, with no other characters present."
+    },
+    "body": {
+      "cn": "纤细身材，肤色白皙，浅粉白短发，蓝色眼眸，发丝被雨滴轻拂",
+      "en": "Slender build, fair skin, light pink-white short hair, blue eyes, hair gently brushed by raindrops."
+    },
+    "clothing": {
+      "cn": "米色短外套，白色层叠长裙，脚穿浅色雨靴，无明显配饰",
+      "en": "Light beige short coat, white layered long skirt, light-colored rain boots, no prominent accessories."
+    },
+    "pose": {
+      "cn": "侧身行走姿态，一手持伞，一手自然垂落，身体重心前倾，步伐轻盈",
+      "en": "Sideways walking posture, one hand holding an umbrella, the other naturally hanging, slight forward body lean, light steps."
+    },
+    "expression": {
+      "cn": "温柔微笑，眼神望向远方，情绪平静略带沉思",
+      "en": "Gentle smile, gaze directed toward the distance, calm and slightly contemplative expression."
+    },
+    "composition": {
+      "cn": "横构图，中景视角，主体位于画面中央偏左，视线路径引导至远方地平线",
+      "en": "Horizontal composition, medium shot perspective, subject slightly left of center, visual path leading toward distant horizon."
+    },
+    "scene": {
+      "cn": "雨中城市街道，前中后景层次分明，地面湿滑反光，远处建筑轮廓模糊，时间设定为黄昏或傍晚",
+      "en": "Rainy urban street, distinct foreground, midground, and background layers, wet ground with reflective surfaces, distant buildings blurred, set during dusk or evening."
+    },
+    "lighting": {
+      "cn": "夕阳逆光，暖金色调，发丝边缘光，地面反射柔和光斑",
+      "en": "Sunset backlighting, warm golden tones, rim lighting on hair, soft reflective glares on wet ground."
+    },
+    "object": {
+      "cn": "手中撑开的黑色雨伞，背景中模糊的街灯与建筑轮廓，无其他显著道具",
+      "en": "Black open umbrella held in hand, blurred street lamps and building silhouettes in background, no other prominent props."
+    },
+    "style": {
+      "cn": "日系二次元插画风格，柔和 cel 阴影，干净线稿，高饱和度色彩，细腻笔触",
+      "en": "Japanese anime illustration style, soft cel shading, clean line art, high saturation colors, detailed brushwork."
+    },
+    "quality": {
+      "cn": "高品质，精细背景，抗锯齿线稿，高分辨率细节",
+      "en": "High quality, detailed background, anti-aliased line art, high-resolution details."
+    },
+    "custom": {
+      "cn": "",
+      "en": ""
+    }
+  },
+  "fact_card": null,
+  "provenance": {
+    "user_stated_fields": [
+      "character.subject",
+      "scene.type",
+      "scene.weather",
+      "style.medium"
+    ],
+    "visual_observed_fields": [],
+    "inferred_fields": [
+      "body.eye_color",
+      "body.hair_color",
+      "clothing.bottom",
+      "clothing.shoes",
+      "clothing.top",
+      "composition.subject_position",
+      "expression.mood",
+      "lighting.color_palette",
+      "lighting.mood",
+      "pose.hand_strategy",
+      "quality.detail_density",
+      "scene.background_elements",
+      "scene.time_of_day",
+      "style.color_saturation",
+      "style.rendering"
+    ],
+    "defaulted_fields": [],
+    "low_confidence_fields": [
+      "pose.hand_strategy"
+    ]
+  },
+  "safety": {
+    "face_guard": {
+      "status": "pass",
+      "issues": []
+    },
+    "blur_scope_guard": {
+      "status": "pass",
+      "issues": []
+    },
+    "story_risk": {
+      "status": "pass",
+      "terms": []
+    },
+    "sdxl_pollution_risk": {
+      "status": "fail",
+      "terms": [
+        "panoramic_narrative.en 命中 \\bblurred\\b",
+        "dimension_narratives.scene.en 命中 \\bblurred\\b",
+        "dimension_narratives.object.en 命中 \\bblurred\\b"
+      ]
+    }
+  },
+  "model_targets": {
+    "cloud": null,
+    "flux": null,
+    "sdxl": null
+  }
+}
+
+========================================================================
+STAGE 2: Sanitizer Report
+========================================================================
+{
+  "rules_run": [
+    "sdxl_pollution"
+  ],
+  "total_actions": 3,
+  "actions": [
+    {
+      "rule": "sdxl_pollution",
+      "target": "panoramic_narrative.en",
+      "removed": [
+        "blur"
+      ],
+      "reason": "SDXL 污染词：提示词可能产出低质量结果"
+    },
+    {
+      "rule": "sdxl_pollution",
+      "target": "dimension_narratives.scene.en",
+      "removed": [
+        "blur"
+      ],
+      "reason": "SDXL 污染词：提示词可能产出低质量结果"
+    },
+    {
+      "rule": "sdxl_pollution",
+      "target": "dimension_narratives.object.en",
+      "removed": [
+        "blur"
+      ],
+      "reason": "SDXL 污染词：提示词可能产出低质量结果"
+    }
+  ]
+}
+
+========================================================================
+STAGE 3: Critic Report (status=ok_with_schema_warnings)
+========================================================================
+{
+  "summary": {
+    "total_issues": 0,
+    "spatial_logic": 0,
+    "anatomy": 0,
+    "context": 0,
+    "vocab_elevation": 0
+  },
+  "issues": [],
+  "vocab_elevations": [],
+  "errors": [
+    "Pydantic schema 校验失败: 1 validation error for VisualBlueprintIR\nmeta.version\n  Input should be '1.0.0' [type=literal_error, input_value='1.1.0', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/literal_error"
+  ]
+}
+
+========================================================================
+STAGE 4: TagReviewIR (status=llm_failed, accept=44, wrong=0, unknown=0, miss=0)
+========================================================================
+Accept tags:
+  [pose/action] walking (zh: 行走, dim=pose, conf=raw)
+  [pose/body_pose] sideways (zh: 侧身, dim=pose, conf=raw)
+  [expression/mouth] smile (zh: 微笑, dim=expression, conf=raw)
+  [object/prop] umbrella (zh: 雨伞, dim=object, conf=raw)
+  [expression/emotion] :> (zh: 得意微笑, dim=expression, conf=raw)
+  [body/hair_length] short_hair (zh: 短发, dim=body, conf=raw)
+  [clothing/outerwear] coat (zh: 外套, dim=clothing, conf=raw)
+  [clothing/lower_body] long_skirt (zh: 长裙, dim=clothing, conf=raw)
+  [scene/location] city (zh: 城市, dim=scene, conf=raw)
+  [scene/setting_detail] building (zh: 建筑, dim=scene, conf=raw)
+  [scene/time_of_day] dusk (zh: 黄昏, dim=scene, conf=raw)
+  [scene/setting_detail] architecture (zh: 建筑, dim=scene, conf=raw)
+  [scene/time_of_day] twilight (zh: 暮色, dim=scene, conf=raw)
+  [clothing/dress] long_dress (zh: 长裙, dim=clothing, conf=raw)
+  [style/rendering] lineart (zh: 线稿, dim=style, conf=raw)
+  [object/nature_element] tree (zh: 树木, dim=object, conf=raw)
+  [object/prop] lamp (zh: 灯具, dim=object, conf=raw)
+  [clothing/lower_body] skirt (zh: 裙子, dim=clothing, conf=raw)
+  [character/subject_count] 1girl (zh: 1名女孩, dim=character, conf=raw)
+  [quality/quality_booster] highres (zh: 高分辨率, dim=quality, conf=raw)
+  [expression/mouth] seductive_smile (zh: 诱惑的微笑, dim=expression, conf=raw)
+  [pose/body_pose] leaning_to_the_side (zh: 身体侧倾, dim=pose, conf=raw)
+  [expression/emotion] light_smile (zh: 浅笑, dim=expression, conf=raw)
+  [body/skin] white_skin (zh: 白皮肤, dim=body, conf=raw)
+  [clothing/outerwear] black_coat (zh: 黑色外套, dim=clothing, conf=raw)
+  [quality/quality_booster] absurdres (zh: 超高分辨率, dim=quality, conf=raw)
+  [body/hair_style] low-tied_long_hair (zh: 低扎长发, dim=body, conf=raw)
+  [body/hair_length] very_short_hair (zh: 很短的头发, dim=body, conf=raw)
+  [pose/body_pose] leaning_forward (zh: 身体前倾, dim=pose, conf=raw)
+  [body/eye_color] green_eyes (zh: 绿色眼睛, dim=body, conf=raw)
+  [clothing/outerwear] long_coat (zh: 长外套, dim=clothing, conf=raw)
+  [lighting/light_quality] backlighting (zh: 背光, dim=lighting, conf=raw)
+  [body/skin] grey_skin (zh: 灰色皮肤, dim=body, conf=raw)
+  [lighting/light_quality] sunlight (zh: 阳光, dim=lighting, conf=raw)
+  [style/color_palette] pastel_colors (zh: 柔和的颜色, dim=style, conf=raw)
+  [body/skin] deep_skin (zh: 深肤色, dim=body, conf=raw)
+  [lighting/light_effect] dappled_sunlight (zh: 斑驳阳光, dim=lighting, conf=raw)
+  [character/subject_count] 1other (zh: 1名其他主体, dim=character, conf=raw)
+  [pose/action] eating (zh: 吃饭, dim=panoramic, conf=raw)
+  [style/art_style] style_parody (zh: 风格模仿, dim=style, conf=raw)
+  [character/subject_count] 2others (zh: 2名其他主体, dim=character, conf=raw)
+  [character/subject_count] multiple_girls (zh: 多个女孩, dim=character, conf=raw)
+  [character/role] magical_girl (zh: 魔法少女, dim=character, conf=raw)
+  [character/franchise] girls'_frontline (zh: 少女前线, dim=character, conf=raw)
+
+
+========================================================================
+STAGE 5: Final Prompts
+========================================================================
+Safety: {
+  "source": "PromptAssemble",
+  "status": "ok",
+  "checkpoint_profile": "illustrious_noobai",
+  "profile_selection_mode": "manual",
+  "profile_selection_warning": false,
+  "protected_noncanonical_tokens": [],
+  "profile_protected_tokens": [],
+  "profile_injected_tokens": [],
+  "user_supplied_profile_tokens": [],
+  "llm_supplied_profile_tokens": [],
+  "requires_explicit_intent_tokens": [],
+  "ambiguous_semantic_tokens": [],
+  "user_override_tokens": [],
+  "force_include_tokens": [],
+  "external_canonical_tokens": [
+    "melancholic",
+    "clean_lines"
+  ],
+  "verification_unavailable_tokens": [],
+  "canonical_blocks": [
+    "wet_asphalt",
+    "soft_backlight",
+    "japanese_anime_illustration",
+    "soft_cel_shading",
+    "rich_details",
+    "high_quality_rendering",
+    "anti_aliasing"
+  ],
+  "destructive_removed_tokens": [
+    "wet_asphalt",
+    "soft_backlight",
+    "japanese_anime_illustration",
+    "soft_cel_shading",
+    "rich_details",
+    "high_quality_rendering",
+    "anti_aliasing"
+  ],
+  "action": "block",
+  "message": "canonical redline: removed ['wet_asphalt', 'soft_backlight', 'japanese_anime_illustration', 'soft_cel_shading', 'rich_details', 'high_quality_rendering', 'anti_aliasing']",
+  "prompt_assemble_input_compaction": {
+    "sent_accept_tags": [
+      {
+        "tag": "1girl",
+        "category": "character",
+        "source_dimension": "character",
+        "confidence": "raw"
+      },
+      {
+        "tag": "1other",
+        "category": "character",
+        "source_dimension": "character",
+        "confidence": "raw"
+      },
+      {
+        "tag": "2others",
+        "category": "character",
+        "source_dimension": "character",
+        "confidence": "raw"
+      },
+      {
+        "tag": "multiple_girls",
+        "category": "character",
+        "source_dimension": "character",
+        "confidence": "raw"
+      },
+      {
+        "tag": "umbrella",
+        "category": "object",
+        "source_dimension": "object",
+        "confidence": "raw"
+      },
+      {
+        "tag": "short_hair",
+        "category": "body",
+        "source_dimension": "body",
+        "confidence": "raw"
+      },
+      {
+        "tag": "coat",
+        "category": "clothing",
+        "source_dimension": "clothing",
+        "confidence": "raw"
+      },
+      {
+        "tag": "long_skirt",
+        "category": "clothing",
+        "source_dimension": "clothing",
+        "confidence": "raw"
+      },
+      {
+        "tag": "long_dress",
+        "category": "clothing",
+        "source_dimension": "clothing",
+        "confidence": "raw"
+      },
+      {
+        "tag": "tree",
+        "category": "object",
+        "source_dimension": "object",
+        "confidence": "raw"
+      },
+      {
+        "tag": "lamp",
+        "category": "object",
+        "source_dimension": "object",
+        "confidence": "raw"
+      },
+      {
+        "tag": "skirt",
+        "category": "clothing",
+        "source_dimension": "clothing",
+        "confidence": "raw"
+      },
+      {
+        "tag": "white_skin",
+        "category": "body",
+        "source_dimension": "body",
+        "confidence": "raw"
+      },
+      {
+        "tag": "black_coat",
+        "category": "clothing",
+        "source_dimension": "clothing",
+        "confidence": "raw"
+      },
+      {
+        "tag": "low-tied_long_hair",
+        "category": "body",
+        "source_dimension": "body",
+        "confidence": "raw"
+      },
+      {
+        "tag": "very_short_hair",
+        "category": "body",
+        "source_dimension": "body",
+        "confidence": "raw"
+      },
+      {
+        "tag": "green_eyes",
+        "category": "body",
+        "source_dimension": "body",
+        "confidence": "raw"
+      },
+      {
+        "tag": "long_coat",
+        "category": "clothing",
+        "source_dimension": "clothing",
+        "confidence": "raw"
+      }
+    ],
+    "deferred_accept_tags": [
+      {
+        "tag": "grey_skin",
+        "category": "body",
+        "source_dimension": "body",
+        "confidence": "raw"
+      },
+      {
+        "tag": "deep_skin",
+        "category": "body",
+        "source_dimension": "body",
+        "confidence": "raw"
+      },
+      {
+        "tag": "magical_girl",
+        "category": "character",
+        "source_dimension": "character",
+        "confidence": "raw"
+      },
+      {
+        "tag": "girls'_frontline",
+        "category": "character",
+        "source_dimension": "character",
+        "confidence": "raw"
+      },
+      {
+        "tag": "walking",
+        "category": "pose",
+        "source_dimension": "pose",
+        "confidence": "raw"
+      },
+      {
+        "tag": "sideways",
+        "category": "pose",
+        "source_dimension": "pose",
+        "confidence": "raw"
+      },
+      {
+        "tag": "smile",
+        "category": "expression",
+        "source_dimension": "expression",
+        "confidence": "raw"
+      },
+      {
+        "tag": ":>",
+        "category": "expression",
+        "source_dimension": "expression",
+        "confidence": "raw"
+      },
+      {
+        "tag": "seductive_smile",
+        "category": "expression",
+        "source_dimension": "expression",
+        "confidence": "raw"
+      },
+      {
+        "tag": "leaning_to_the_side",
+        "category": "pose",
+        "source_dimension": "pose",
+        "confidence": "raw"
+      },
+      {
+        "tag": "light_smile",
+        "category": "expression",
+        "source_dimension": "expression",
+        "confidence": "raw"
+      },
+      {
+        "tag": "leaning_forward",
+        "category": "pose",
+        "source_dimension": "pose",
+        "confidence": "raw"
+      },
+      {
+        "tag": "eating",
+        "category": "pose",
+        "source_dimension": "panoramic",
+        "confidence": "raw"
+      },
+      {
+        "tag": "city",
+        "category": "scene",
+        "source_dimension": "scene",
+        "confidence": "raw"
+      },
+      {
+        "tag": "building",
+        "category": "scene",
+        "source_dimension": "scene",
+        "confidence": "raw"
+      },
+      {
+        "tag": "dusk",
+        "category": "scene",
+        "source_dimension": "scene",
+        "confidence": "raw"
+      },
+      {
+        "tag": "architecture",
+        "category": "scene",
+        "source_dimension": "scene",
+        "confidence": "raw"
+      },
+      {
+        "tag": "twilight",
+        "category": "scene",
+        "source_dimension": "scene",
+        "confidence": "raw"
+      },
+      {
+        "tag": "lineart",
+        "category": "style",
+        "source_dimension": "style",
+        "confidence": "raw"
+      },
+      {
+        "tag": "backlighting",
+        "category": "lighting",
+        "source_dimension": "lighting",
+        "confidence": "raw"
+      },
+      {
+        "tag": "sunlight",
+        "category": "lighting",
+        "source_dimension": "lighting",
+        "confidence": "raw"
+      },
+      {
+        "tag": "pastel_colors",
+        "category": "style",
+        "source_dimension": "style",
+        "confidence": "raw"
+      },
+      {
+        "tag": "dappled_sunlight",
+        "category": "lighting",
+        "source_dimension": "lighting",
+        "confidence": "raw"
+      },
+      {
+        "tag": "style_parody",
+        "category": "style",
+        "source_dimension": "style",
+        "confidence": "raw"
+      },
+      {
+        "tag": "highres",
+        "category": "quality",
+        "source_dimension": "quality",
+        "confidence": "raw"
+      },
+      {
+        "tag": "absurdres",
+        "category": "quality",
+        "source_dimension": "quality",
+        "confidence": "raw"
+      }
+    ],
+    "sent_miss_items": [],
+    "deferred_miss_items": [],
+    "original_accept_count": 44,
+    "sent_accept_count": 18,
+    "deferred_accept_count": 26,
+    "original_miss_count": 0,
+    "sent_miss_count": 0,
+    "deferred_miss_count": 0,
+    "estimated_prompt_tokens_before": 3549,
+    "estimated_prompt_tokens_after": 433
+  },
+  "tag_review_ir_status": "llm_failed",
+  "exclude_from_ab_normal_pool": true,
+  "_prompt_assemble_trace": {
+    "system_prompt_name": "prompt_assemble.lite.en.md",
+    "system_prompt_version": "phase2_5b_prompt_contract_v1",
+    "prompt_tier": "lite",
+    "prompt_language": "en",
+    "checkpoint_profile_in_prompt": true,
+    "profile_context_in_prompt": true,
+    "profile_token_policy_in_prompt": true,
+    "raw_json_prohibition_in_prompt": true,
+    "post_processing_notice_in_prompt": true
+  },
+  "constraint_violations": [],
+  "renderer_trace": {
+    "profile_quality_block": [
+      "masterpiece",
+      "best quality",
+      "amazing quality",
+      "very aesthetic"
+    ],
+    "profile_structure_block": [
+      "anatomically correct",
+      "correct anatomy",
+      "natural hands"
+    ],
+    "explicit_profile_control_block": [],
+    "subject_block": [
+      "1girl"
+    ],
+    "semantic_tag_block": [
+      "umbrella",
+      "coat",
+      "long_skirt",
+      "white_skin",
+      "low-tied_long_hair",
+      "green_eyes",
+      "lamp",
+      "melancholic",
+      "clean_lines"
+    ],
+    "composition_style_block": [],
+    "user_force_include_tail": [],
+    "resolution_quality_tail": [],
+    "deduplicated_tokens": []
+  },
+  "negative_renderer_trace": {
+    "anti_collapse_baseline": [
+      "lowres",
+      "bad quality",
+      "worst quality",
+      "bad anatomy",
+      "bad proportions",
+      "bad perspective",
+      "bad hands",
+      "bad fingers",
+      "missing fingers",
+      "extra fingers",
+      "extra digits",
+      "fewer digits",
+      "mutated hands",
+      "deformed hands",
+      "bad limbs",
+      "malformed limbs",
+      "extra limbs",
+      "missing limbs",
+      "blurry",
+      "jpeg artifacts",
+      "signature",
+      "watermark",
+      "artist name",
+      "username",
+      "logo",
+      "text"
+    ],
+    "llm_negative_tokens_raw": [],
+    "llm_negative_tokens_limited": [],
+    "user_negative_edits": [],
+    "embedding_negative_triggers": [],
+    "trimmed_llm_negative_tokens": [],
+    "trimmed_repetition_tokens": [],
+    "deduplicated_negative_tokens": [],
+    "repetition_guard_applied": false,
+    "baseline_exempt_from_short_cap": true,
+    "baseline_was_trimmed": false,
+    "baseline_token_count": 26,
+    "llm_negative_token_count": 0,
+    "embedding_negative_count": 0,
+    "final_negative_tokens": [
+      "lowres",
+      "bad quality",
+      "worst quality",
+      "bad anatomy",
+      "bad proportions",
+      "bad perspective",
+      "bad hands",
+      "bad fingers",
+      "missing fingers",
+      "extra fingers",
+      "extra digits",
+      "fewer digits",
+      "mutated hands",
+      "deformed hands",
+      "bad limbs",
+      "malformed limbs",
+      "extra limbs",
+      "missing limbs",
+      "blurry",
+      "jpeg artifacts",
+      "signature",
+      "watermark",
+      "artist name",
+      "username",
+      "logo",
+      "text"
+    ],
+    "final_negative_token_count": 26,
+    "final_negative_char_count": 333,
+    "max_llm_negative_tokens": 40,
+    "max_llm_negative_chars": 600,
+    "negative_profile": "illustrious_noobai",
+    "anti_collapse_baseline_applied": true
+  },
+  "subject_count_conflicts": [],
+  "resolved_count_tags": [],
+  "potential_count_conflicts": []
+}
+
+POSITIVE PROMPT:
+masterpiece, best quality, amazing quality, very aesthetic, anatomically correct, correct anatomy, natural hands, 1girl, umbrella, coat, long_skirt, white_skin, low-tied_long_hair, green_eyes, lamp, melancholic, clean_lines
+
+NEGATIVE PROMPT:
+lowres, bad quality, worst quality, bad anatomy, bad proportions, bad perspective, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, bad limbs, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, signature, watermark, artist name, username, logo, text

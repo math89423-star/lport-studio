@@ -1,0 +1,595 @@
+{
+  "run_id": "fc_20260601_131915_94382d",
+  "node_id": "tag_retrieve_review",
+  "node_type": "llm",
+  "model": "model-instruct.gguf",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "blueprint_keys": [
+      "meta",
+      "panoramic_narrative",
+      "dimension_narratives",
+      "key_concepts",
+      "fact_card",
+      "provenance",
+      "safety",
+      "model_targets"
+    ],
+    "key_concepts_count": 31,
+    "has_director_notes": true,
+    "checkpoint_profile": "vanilla_sdxl"
+  },
+  "raw_output": "",
+  "parsed_output": {
+    "meta": {
+      "producer_node": "tag_review_ir",
+      "version": "2.2.0",
+      "checkpoint_profile": "vanilla_sdxl",
+      "canonical_metadata_prefed": true
+    },
+    "accepted_tags_lite": [
+      {
+        "tag": "1girl",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "pink_hair",
+        "source": "lookup_tag"
+      },
+      {
+        "tag": "amber_eyes",
+        "source": "verify_canonical"
+      },
+      {
+        "tag": "oil_paper_umbrella",
+        "source": "verify_canonical"
+      },
+      {
+        "tag": "yokozuwari",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "looking_back",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "night_sky",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "lantern",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "pastel_colors",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "outline",
+        "source": "retrieved_candidate"
+      }
+    ],
+    "rejected_tags_lite": [
+      {
+        "tag": "smile",
+        "reason_type": "over_specific"
+      },
+      {
+        "tag": "seductive_smile",
+        "reason_type": "over_specific"
+      },
+      {
+        "tag": "light_smile",
+        "reason_type": "over_specific"
+      },
+      {
+        "tag": "fate_(series)",
+        "reason_type": "conflict"
+      },
+      {
+        "tag": "fate/extra",
+        "reason_type": "conflict"
+      },
+      {
+        "tag": "fate/stay_night",
+        "reason_type": "conflict"
+      }
+    ],
+    "creative_carryover": [
+      {
+        "concept_cn": "灯火与孤影在盛大夜空中的诗意对峙",
+        "concept_en": "poetic confrontation between lights and solitude in a grand night sky",
+        "carryover_type": "scene_atmosphere",
+        "source_concept_id": "kc_029"
+      },
+      {
+        "concept_cn": "宿命邂逅的惊艳与静谧孤独",
+        "concept_en": "astonishment of fate and quiet solitude",
+        "carryover_type": "scene_atmosphere",
+        "source_concept_id": "kc_030"
+      },
+      {
+        "concept_cn": "暖灯与冷夜、喧嚣与静谧、宏大与孤影的张力对比",
+        "concept_en": "tension and contrast: warm lights vs. cold night, bustle vs. quiet, grandeur vs. solitude",
+        "carryover_type": "scene_atmosphere",
+        "source_concept_id": "kc_031"
+      },
+      {
+        "concept_cn": "中心构图，主体位于画卷中心，远景灯海形成层次",
+        "concept_en": "central composition, subject at center of painting, distant lantern sea forming layers",
+        "carryover_type": "composition_hint",
+        "source_concept_id": "kc_015"
+      },
+      {
+        "concept_cn": "前景红丝带引导视线，留白适中",
+        "concept_en": "foreground red ribbon guiding gaze, moderate negative space",
+        "carryover_type": "composition_hint",
+        "source_concept_id": "kc_018"
+      },
+      {
+        "concept_cn": "low-key明暗结构，暖宫灯为主光源，边缘光勾勒轮廓，冷夜色为背景",
+        "concept_en": "low-key value structure, warm palace lanterns as main light source, rim light outlining silhouette, cold night as background",
+        "carryover_type": "lighting_hint",
+        "source_concept_id": "kc_020"
+      },
+      {
+        "concept_cn": "色彩脚本：主色金橙、辅色墨绿、点缀红白，暖冷对比",
+        "concept_en": "color script: main color gold-orange, secondary color ink-green, accent red-and-white, warm-cold contrast",
+        "carryover_type": "lighting_hint",
+        "source_concept_id": "kc_024"
+      },
+      {
+        "concept_cn": "干净轮廓线、soft cel shading、低饱和色块、柔和渐变、视觉小说CG质感",
+        "concept_en": "clean outlines, soft cel shading, low-saturation color blocks, soft gradients, visual novel CG texture",
+        "carryover_type": "style_hint",
+        "source_concept_id": "kc_025"
+      },
+      {
+        "concept_cn": "高精度、抗锯齿、细节密度适中、画面清晰",
+        "concept_en": "high precision, anti-aliasing, moderate detail density, clear image",
+        "carryover_type": "quality",
+        "source_concept_id": "kc_026"
+      },
+      {
+        "concept_cn": "红丝带作为前景动态元素",
+        "concept_en": "red ribbon as foreground dynamic element",
+        "carryover_type": "object_hint",
+        "source_concept_id": "kc_027"
+      },
+      {
+        "source_concept_id": "kc_004",
+        "concept_cn": "粉发琥珀眸的佳人",
+        "concept_en": "Maiden with pink hair and amber eyes",
+        "carryover_type": "descriptive_detail",
+        "notes": "[route_correction: user_stated core hard_visual rerouted from dropped to carryover per REPAIR_V1 Phase 1.2 guard]"
+      },
+      {
+        "source_concept_id": "kc_004",
+        "concept_cn": "粉发琥珀眸的佳人",
+        "concept_en": "Maiden with pink hair and amber eyes",
+        "carryover_type": "descriptive_detail",
+        "notes": "[route_correction: user_stated core hard_visual rerouted from dropped to carryover per REPAIR_V1 Phase 1.2 guard]"
+      },
+      {
+        "source_concept_id": "kc_001",
+        "concept_cn": "千灯启明的盛世夜空",
+        "concept_en": "Grand night sky lit by thousands of lanterns",
+        "carryover_type": "descriptive_detail",
+        "notes": "[route_correction: untraced user_stated core (hard_visual) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_002",
+        "concept_cn": "波光粼粼的江面落满了五彩斑斓的河灯",
+        "concept_en": "River surface covered with colorful river lanterns",
+        "carryover_type": "descriptive_detail",
+        "notes": "[route_correction: untraced user_stated core (hard_visual) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_003",
+        "concept_cn": "漫天翱翔的孔明灯",
+        "concept_en": "Drifting Kongming lanterns",
+        "carryover_type": "descriptive_detail",
+        "notes": "[route_correction: untraced user_stated core (hard_visual) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_005",
+        "concept_cn": "执一把红白相间的油纸伞",
+        "concept_en": "Holding a red-and-white paper umbrella",
+        "carryover_type": "descriptive_detail",
+        "notes": "[route_correction: untraced user_stated core (hard_visual) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_006",
+        "concept_cn": "侧坐于画舫之畔",
+        "concept_en": "Sitting sideways on river boat",
+        "carryover_type": "descriptive_detail",
+        "notes": "[route_correction: untraced user_stated core (hard_visual) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_007",
+        "concept_cn": "在融融宫灯的晕染下蓦然回首",
+        "concept_en": "Suddenly turning head under warm palace lantern glow",
+        "carryover_type": "descriptive_detail",
+        "notes": "[route_correction: untraced user_stated core (hard_visual) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_008",
+        "concept_cn": "指尖轻抵唇畔",
+        "concept_en": "Fingertip lightly touching lips",
+        "carryover_type": "descriptive_detail",
+        "notes": "[route_correction: untraced user_stated core (hard_visual) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_009",
+        "concept_cn": "眼神中带着一丝若有似无的温柔与神秘",
+        "concept_en": "Eyes carrying a hint of gentle mystery",
+        "carryover_type": "descriptive_detail",
+        "notes": "[route_correction: untraced user_stated core (hard_visual) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_010",
+        "concept_cn": "红丝带在空气中轻盈飘散",
+        "concept_en": "Red ribbon floating gracefully in air",
+        "carryover_type": "descriptive_detail",
+        "notes": "[route_correction: untraced user_stated core (hard_visual) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_011",
+        "concept_cn": "将满城的欢腾喧嚣悄然隔绝",
+        "concept_en": "Quietly isolating the bustling city's clamor",
+        "carryover_type": "descriptive_detail",
+        "notes": "[route_correction: untraced user_stated core (hard_visual) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_012",
+        "concept_cn": "宿命邂逅",
+        "concept_en": "Fateful encounter",
+        "carryover_type": "scene_atmosphere",
+        "notes": "[route_correction: untraced user_stated core (soft_director) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_013",
+        "concept_cn": "惊艳了整片时光",
+        "concept_en": "Stunning the entire moment",
+        "carryover_type": "scene_atmosphere",
+        "notes": "[route_correction: untraced user_stated core (soft_director) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_014",
+        "concept_cn": "宏大而唯美的东方梦境",
+        "concept_en": "Magnificent and beautiful Eastern dream",
+        "carryover_type": "scene_atmosphere",
+        "notes": "[route_correction: untraced user_stated core (soft_director) forced into carryover per concept_trace integrity guard]"
+      },
+      {
+        "source_concept_id": "kc_028",
+        "concept_cn": "不加路人、不展建筑、不写可读文字",
+        "concept_en": "No pedestrians, no buildings, no readable text",
+        "carryover_type": "composition_hint",
+        "notes": "[route_correction: untraced user_stated core (assembly_guidance) forced into carryover per concept_trace integrity guard]"
+      }
+    ],
+    "dropped_inferred_details": [],
+    "miss_tags": [],
+    "coverage_audit": [
+      {
+        "concept_id": "kc_001",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_002",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_003",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_004",
+        "status": "rejected_over_specific"
+      },
+      {
+        "concept_id": "kc_005",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_006",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_007",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_008",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_009",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_010",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_011",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_012",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_013",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_014",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_015",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_016",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_017",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_018",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_019",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_020",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_021",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_022",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_023",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_024",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_025",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_026",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_027",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_028",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_029",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_030",
+        "status": "deferred_to_prompt_assemble"
+      },
+      {
+        "concept_id": "kc_031",
+        "status": "deferred_to_prompt_assemble"
+      }
+    ],
+    "uncertain_tags": [],
+    "source_alignment_warnings": [
+      {
+        "concept_id": "kc_029",
+        "issue": "source_claim_too_strong",
+        "reason": "evidence says inferred, but source=user_stated"
+      },
+      {
+        "concept_id": "kc_030",
+        "issue": "source_claim_too_strong",
+        "reason": "evidence says inferred, but source=user_stated"
+      },
+      {
+        "concept_id": "kc_031",
+        "issue": "source_claim_too_strong",
+        "reason": "evidence says inferred, but source=user_stated"
+      }
+    ],
+    "tool_trace": [
+      {
+        "tool": "search_by_concept",
+        "query": "粉发琥珀眸的佳人",
+        "status": "not_found",
+        "used_in_decision": true
+      },
+      {
+        "tool": "search_by_concept",
+        "query": "执一把红白相间的油纸伞",
+        "status": "not_found",
+        "used_in_decision": true
+      },
+      {
+        "tool": "search_by_concept",
+        "query": "侧坐于画舫之畔",
+        "status": "not_found",
+        "used_in_decision": true
+      }
+    ],
+    "diagnostics": {
+      "verification_uncertain": false,
+      "tool_calls_count": 3,
+      "tool_exhausted": false,
+      "sdxl_pollution_found": [],
+      "exclude_from_ab_normal_pool": false,
+      "exclude_reasons": [],
+      "tool_trace_consistency": true,
+      "tool_budget_violation_count": 0,
+      "carryover_enum_violation_count": 0,
+      "over_specific_carryover_count": 0
+    }
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": [
+      {
+        "action": "guard_dropped_reroute",
+        "rule": "REPAIR_V1 Phase 1.2: user_stated+core+hard_visual must not be dropped",
+        "rerouted_concepts": [
+          "kc_004",
+          "kc_004"
+        ],
+        "rerouted_count": 2,
+        "destination": "creative_carryover (non-canonical descriptive)"
+      },
+      {
+        "action": "guard_untraced_reroute",
+        "rule": "concept_trace integrity: any user_stated+core concept must have a route",
+        "rerouted_concepts": [
+          {
+            "concept_id": "kc_001",
+            "text_cn": "千灯启明的盛世夜空",
+            "concept_layer": "hard_visual"
+          },
+          {
+            "concept_id": "kc_002",
+            "text_cn": "波光粼粼的江面落满了五彩斑斓的河灯",
+            "concept_layer": "hard_visual"
+          },
+          {
+            "concept_id": "kc_003",
+            "text_cn": "漫天翱翔的孔明灯",
+            "concept_layer": "hard_visual"
+          },
+          {
+            "concept_id": "kc_005",
+            "text_cn": "执一把红白相间的油纸伞",
+            "concept_layer": "hard_visual"
+          },
+          {
+            "concept_id": "kc_006",
+            "text_cn": "侧坐于画舫之畔",
+            "concept_layer": "hard_visual"
+          },
+          {
+            "concept_id": "kc_007",
+            "text_cn": "在融融宫灯的晕染下蓦然回首",
+            "concept_layer": "hard_visual"
+          },
+          {
+            "concept_id": "kc_008",
+            "text_cn": "指尖轻抵唇畔",
+            "concept_layer": "hard_visual"
+          },
+          {
+            "concept_id": "kc_009",
+            "text_cn": "眼神中带着一丝若有似无的温柔与神秘",
+            "concept_layer": "hard_visual"
+          },
+          {
+            "concept_id": "kc_010",
+            "text_cn": "红丝带在空气中轻盈飘散",
+            "concept_layer": "hard_visual"
+          },
+          {
+            "concept_id": "kc_011",
+            "text_cn": "将满城的欢腾喧嚣悄然隔绝",
+            "concept_layer": "hard_visual"
+          },
+          {
+            "concept_id": "kc_012",
+            "text_cn": "宿命邂逅",
+            "concept_layer": "soft_director"
+          },
+          {
+            "concept_id": "kc_013",
+            "text_cn": "惊艳了整片时光",
+            "concept_layer": "soft_director"
+          },
+          {
+            "concept_id": "kc_014",
+            "text_cn": "宏大而唯美的东方梦境",
+            "concept_layer": "soft_director"
+          },
+          {
+            "concept_id": "kc_028",
+            "text_cn": "不加路人、不展建筑、不写可读文字",
+            "concept_layer": "assembly_guidance"
+          }
+        ],
+        "rerouted_count": 14,
+        "destination": "creative_carryover (non-canonical descriptive)"
+      }
+    ]
+  },
+  "diagnostics": {
+    "retrieved_tags_count": 38,
+    "token_estimate": {
+      "system_tokens": 5162,
+      "user_tokens": 6294,
+      "tools_tokens": 657,
+      "total_estimate": 12113,
+      "raw_tag_chars_per_tag": 1267,
+      "slim_tag_chars_per_tag": 137,
+      "tag_count": 38,
+      "kc_count": 31
+    },
+    "tool_status": "used",
+    "is_lite_format": true,
+    "accepted_count": 10,
+    "rejected_count": 6,
+    "carryover_count": 26,
+    "guard_dropped_reroute_count": 2,
+    "guard_untraced_reroute_count": 14
+  },
+  "elapsed_seconds": 153.419,
+  "llm_call": {
+    "called": true,
+    "endpoint": "http://192.168.0.103:8080",
+    "model": "model-instruct.gguf",
+    "provider": "llama",
+    "skill_file": "tag_review_ir.lite.en.md",
+    "skill_name": "tag_review_ir",
+    "system_prompt_chars": 15487
+  },
+  "concept_trace": {
+    "upstream_node": "blueprint_critic",
+    "upstream_concepts_in_count": 31,
+    "concepts_in": [],
+    "concepts_out": [],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0,
+    "version": "v2",
+    "detailed_traces": []
+  },
+  "core_concept_overflow": false
+}

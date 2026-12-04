@@ -1,0 +1,64 @@
+# ==========================================
+# Docker build context ignore
+# 避免将运行时产物/测试/数据打入镜像
+# ==========================================
+
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 虚拟环境 (本地开发)
+venv/
+.venv/
+env/
+.env.py
+
+# 数据库文件 (桌面版 SQLite, 不应出现在 server 镜像)
+instance/
+*.db
+*.sqlite3
+
+# 运行时数据 (volume 挂载, 不入镜像)
+data/
+outputs/
+logs/
+uploads/
+temp/
+
+# 测试 (不入生产镜像)
+tests/
+.pytest_cache/
+htmlcov/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# 环境变量 (敏感信息, 通过 compose 注入)
+.env
+backend.env
+*.env.local
+
+# 脚本 (数据迁移/导入, 非运行时依赖)
+scripts/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+Dockerfile
+.dockerignore
+
+# 文档
+*.md
+# Steward 提示词是运行时资产，必须进入镜像
+!src/services/steward/prompts/**/*.md

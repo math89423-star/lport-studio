@@ -1,0 +1,425 @@
+{
+  "intent_id": "multi_cafe",
+  "profile": "vanilla_sdxl",
+  "elapsed_seconds": 43.8,
+  "retriever_mode": "real",
+  "retriever_status": "ok",
+  "final_prompt": {
+    "positive": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, 3girls, multiple_girls, cake, coffee, cake_slice, teacup, hat, table, chocolate, indoors, living_room, house, cafe, depth_of_field",
+    "negative": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text, low_quality, worst_quality, low_res, grainy, jpeg_artifacts, cartoonish, anime_style, digital_art",
+    "positive_char_count": 211,
+    "negative_char_count": 386,
+    "positive_token_count": 52,
+    "negative_token_count": 96
+  },
+  "llm2": {
+    "status": "ok",
+    "fallback_used": false,
+    "fallback_reason": "",
+    "raw_json_leak": false
+  },
+  "candidate_total": 21,
+  "candidate_by_dimension": {},
+  "high_confidence_count": 21,
+  "medium_confidence_count": 0,
+  "low_confidence_count": 0,
+  "llm1": {
+    "accepted_count": 21,
+    "wrong_count": 0,
+    "unknown_count": 0,
+    "miss_count": 3,
+    "accepted_examples": [
+      "cake",
+      "indoors",
+      "coffee",
+      "3girls",
+      "cake_slice",
+      "2girls",
+      "multiple_girls",
+      "glowing",
+      "living_room",
+      "house"
+    ],
+    "wrong_examples": [],
+    "unknown_examples": [],
+    "miss_examples": [
+      "cafe",
+      "warm lighting",
+      "depth of field"
+    ],
+    "llm1_status": "ok"
+  },
+  "tool_info": {
+    "tool_calls_count": 0,
+    "exhausted": false,
+    "max_turns": 5,
+    "llm1_status": "ok"
+  },
+  "prompt_assemble": {
+    "checkpoint_profile": "vanilla_sdxl",
+    "canonical_blocks": [],
+    "verification_unavailable_tokens": [],
+    "protected_noncanonical_tokens": [],
+    "profile_injected_tokens": [],
+    "destructive_removed_tokens": [],
+    "requires_explicit_intent_tokens": [],
+    "exclude_from_ab_normal_pool": false,
+    "exclude_reasons": [],
+    "renderer_trace": {
+      "profile_quality_block": [
+        "masterpiece",
+        "best quality"
+      ],
+      "profile_structure_block": [
+        "anatomically correct",
+        "correct anatomy",
+        "natural hands"
+      ],
+      "explicit_profile_control_block": [],
+      "subject_block": [
+        "3girls",
+        "multiple_girls"
+      ],
+      "semantic_tag_block": [
+        "cake",
+        "coffee",
+        "cake_slice",
+        "teacup",
+        "hat",
+        "table",
+        "chocolate",
+        "indoors",
+        "living_room",
+        "house",
+        "cafe",
+        "depth_of_field"
+      ],
+      "composition_style_block": [],
+      "user_force_include_tail": [],
+      "resolution_quality_tail": [],
+      "deduplicated_tokens": []
+    },
+    "negative_renderer_trace": {
+      "anti_collapse_baseline": [
+        "lowres",
+        "bad anatomy",
+        "bad hands",
+        "bad fingers",
+        "missing fingers",
+        "extra fingers",
+        "extra digits",
+        "fewer digits",
+        "mutated hands",
+        "deformed hands",
+        "poorly drawn hands",
+        "bad proportions",
+        "deformed",
+        "mutated",
+        "malformed limbs",
+        "extra limbs",
+        "missing limbs",
+        "blurry",
+        "jpeg artifacts",
+        "watermark",
+        "signature",
+        "text"
+      ],
+      "llm_negative_tokens_raw": [
+        "low_quality",
+        "worst_quality",
+        "low_res",
+        "grainy",
+        "jpeg_artifacts",
+        "cartoonish",
+        "anime_style",
+        "digital_art"
+      ],
+      "llm_negative_tokens_limited": [
+        "low_quality",
+        "worst_quality",
+        "low_res",
+        "grainy",
+        "jpeg_artifacts",
+        "cartoonish",
+        "anime_style",
+        "digital_art"
+      ],
+      "user_negative_edits": [],
+      "embedding_negative_triggers": [],
+      "trimmed_llm_negative_tokens": [],
+      "trimmed_repetition_tokens": [],
+      "deduplicated_negative_tokens": [
+        "blurry",
+        "bad anatomy",
+        "extra limbs",
+        "deformed hands",
+        "bad proportions"
+      ],
+      "repetition_guard_applied": false,
+      "baseline_exempt_from_short_cap": true,
+      "baseline_was_trimmed": false,
+      "baseline_token_count": 22,
+      "llm_negative_token_count": 8,
+      "embedding_negative_count": 0,
+      "final_negative_tokens": [
+        "lowres",
+        "bad anatomy",
+        "bad hands",
+        "bad fingers",
+        "missing fingers",
+        "extra fingers",
+        "extra digits",
+        "fewer digits",
+        "mutated hands",
+        "deformed hands",
+        "poorly drawn hands",
+        "bad proportions",
+        "deformed",
+        "mutated",
+        "malformed limbs",
+        "extra limbs",
+        "missing limbs",
+        "blurry",
+        "jpeg artifacts",
+        "watermark",
+        "signature",
+        "text",
+        "low_quality",
+        "worst_quality",
+        "low_res",
+        "grainy",
+        "jpeg_artifacts",
+        "cartoonish",
+        "anime_style",
+        "digital_art"
+      ],
+      "final_negative_token_count": 30,
+      "final_negative_char_count": 386,
+      "max_llm_negative_tokens": 40,
+      "max_llm_negative_chars": 600,
+      "negative_profile": "vanilla_sdxl",
+      "anti_collapse_baseline_applied": true
+    },
+    "llm2_input_compaction": {
+      "sent_accept_tags": [
+        {
+          "tag": "3girls",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "high"
+        },
+        {
+          "tag": "2girls",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "multiple_girls",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "3boys",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "2others",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "4girls",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "5girls",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "cake",
+          "category": "object",
+          "source_dimension": "llm",
+          "confidence": "high"
+        },
+        {
+          "tag": "coffee",
+          "category": "object",
+          "source_dimension": "llm",
+          "confidence": "high"
+        },
+        {
+          "tag": "cake_slice",
+          "category": "object",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "teacup",
+          "category": "object",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "hat",
+          "category": "clothing",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "table",
+          "category": "object",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "chocolate",
+          "category": "object",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "indoors",
+          "category": "scene",
+          "source_dimension": "llm",
+          "confidence": "high"
+        },
+        {
+          "tag": "living_room",
+          "category": "scene",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "house",
+          "category": "scene",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "field",
+          "category": "scene",
+          "source_dimension": "llm",
+          "confidence": "low"
+        }
+      ],
+      "deferred_accept_tags": [
+        {
+          "tag": "glowing",
+          "category": "lighting",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "luminous",
+          "category": "lighting",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "backlighting",
+          "category": "lighting",
+          "source_dimension": "llm",
+          "confidence": "low"
+        }
+      ],
+      "sent_miss_items": [
+        {
+          "concept": "cafe",
+          "direction": "add 'cafe' to capture the specific setting",
+          "priority": "medium"
+        },
+        {
+          "concept": "warm lighting",
+          "direction": "add 'warm' or 'soft_lighting' to specify lighting quality",
+          "priority": "medium"
+        },
+        {
+          "concept": "depth of field",
+          "direction": "add 'depth_of_field' to indicate photographic technique",
+          "priority": "medium"
+        }
+      ],
+      "deferred_miss_items": [],
+      "original_accept_count": 21,
+      "sent_accept_count": 18,
+      "deferred_accept_count": 3,
+      "original_miss_count": 3,
+      "sent_miss_count": 3,
+      "deferred_miss_count": 0,
+      "estimated_prompt_tokens_before": 2361,
+      "estimated_prompt_tokens_after": 414
+    },
+    "llm2_fallback_reason": "",
+    "profile_selection_mode": "unknown_or_default",
+    "profile_selection_warning": true
+  },
+  "collapse_assessment": {
+    "broken_hands": null,
+    "broken_limbs": null,
+    "extra_digits": null,
+    "missing_fingers": null,
+    "plastic_texture": null,
+    "major_structure_error": null,
+    "usable_first_image": null,
+    "judge_notes": ""
+  },
+  "quality_proxy": {
+    "intent_key_concepts": [
+      "3girls",
+      "three people",
+      "cafe interior",
+      "chatting",
+      "cake",
+      "coffee",
+      "warm lighting",
+      "depth of field"
+    ],
+    "covered_key_concepts": [
+      "3girls",
+      "cake",
+      "coffee",
+      "depth of field"
+    ],
+    "missing_key_concepts": [
+      "three people",
+      "cafe interior",
+      "chatting",
+      "warm lighting"
+    ],
+    "possible_false_positive_concepts": [
+      "living_room",
+      "house",
+      "hat"
+    ],
+    "detected_false_positives": [
+      "living_room",
+      "house",
+      "hat"
+    ],
+    "coverage_ratio": 0.5
+  },
+  "anti_collapse_negative": {
+    "deterministic_baseline_applied": true,
+    "baseline_token_count": 22,
+    "llm_negative_token_count": 8,
+    "embedding_negative_count": 0,
+    "baseline_exempt_from_short_cap": true,
+    "was_baseline_trimmed": false
+  },
+  "direction_five": {
+    "canonical_metadata_prefed": true,
+    "retrieved_candidates_with_metadata": 21,
+    "retrieved_candidates_missing_metadata": 0,
+    "verify_calls_on_retrieved_candidates": 0,
+    "tool_calls_for_unknown_concepts": 0
+  }
+}

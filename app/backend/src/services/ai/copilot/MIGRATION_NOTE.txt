@@ -1,0 +1,14 @@
+"""
+NOTE: AI Copilot services migration (Phase 4) is deferred to a future release.
+
+Current location: services/ai/copilot/
+Target location: domain/copilot/services/
+
+Reason for deferral:
+- 29 files with complex dependencies
+- Requires dedicated migration window
+- Core architecture improvements (Phase 1-3) are complete
+- AI services are relatively independent and don't affect core task execution
+
+For future migration, see: PHASE4_AI_MIGRATION_ASSESSMENT.md
+"""

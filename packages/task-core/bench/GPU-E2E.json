@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-11-30",
+  "kind": "real_gpu_end_to_end",
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 4070 Ti",
+    "vram_mib": 12282,
+    "observed_resident_vram_mib": 8983,
+    "host": "Windows 11 + WSL2 Linux 6.18",
+    "comfyui": "0.46.0",
+    "pytorch": "2.11.0+cu130",
+    "checkpoint": "Illustrious-XL-v2.0.safetensors",
+    "image_width": 1024,
+    "image_height": 1024,
+    "batch_size": 1,
+    "sampler": "euler_ancestral",
+    "steps": 28,
+    "cfg": 6.0,
+    "denoise": 1.0,
+    "queue": "L-Port persistent queue, one worker, serial"
+  },
+  "method": {
+    "submit": "POST /api/generate/submit",
+    "status": "GET /api/generate/task/<id>/status every 500ms",
+    "execution": "task_logs.execution_time_ms",
+    "end_to_end": "wall clock from immediately before submit to terminal status",
+    "warmup": "one cold run before the measured set",
+    "excluded_cache_hit": true
+  },
+  "cold": {
+    "task_id": "ac945b5f-006b-45c7-86ad-9f9244e5a636",
+    "elapsed_s": 16.39,
+    "execution_ms": 14715,
+    "status": "completed",
+    "note": "checkpoint load / first-run warmup"
+  },
+  "warm": [
+    {"run": 1, "seed": 20261131, "task_id": "745ea330-6f95-4c41-b342-af029b44314c", "submit_ms": 24, "execution_ms": 8695, "elapsed_s": 9.67, "status": "completed", "image": "gen_56bfeabf.png"},
+    {"run": 2, "seed": 20261132, "task_id": "ca94643f-39d2-4e36-901f-56fa9492509f", "submit_ms": 26, "execution_ms": 8017, "elapsed_s": 9.17, "status": "completed", "image": "gen_5658827c.png"},
+    {"run": 3, "seed": 20261133, "task_id": "a83aeb8b-f72d-49f6-bf75-1f86628440d3", "submit_ms": 26, "execution_ms": 8315, "elapsed_s": 9.19, "status": "completed", "image": "gen_5a031428.png"},
+    {"run": 4, "seed": 20261134, "task_id": "fd9ff930-0c4f-473e-a472-3aa39a5f28b9", "submit_ms": 29, "execution_ms": 8839, "elapsed_s": 9.64, "status": "completed", "image": "gen_9f25dc13.png"},
+    {"run": 5, "seed": 20261135, "task_id": "119ec544-8108-4503-a72e-3e815673de9e", "submit_ms": 118, "execution_ms": 7892, "elapsed_s": 9.77, "status": "completed", "image": "gen_f2e6406d.png"},
+    {"run": 6, "seed": 20261136, "task_id": "b2cf01d0-43be-4a62-9e7f-bd300a656572", "submit_ms": 28, "execution_ms": 8585, "elapsed_s": 9.15, "status": "completed", "image": "gen_3ccab62f.png"},
+    {"run": 7, "seed": 20261137, "task_id": "de5676dc-dddb-43dc-b67e-80eb1ad6d46b", "submit_ms": 26, "execution_ms": 8274, "elapsed_s": 9.17, "status": "completed", "image": "gen_b1615f5b.png"}
+  ],
+  "excluded": [
+    {"seed": 20261130, "task_id": "5aef34ec-9e96-43d0-8f0a-e5e4a56c69fe", "elapsed_s": 3.17, "execution_ms": 2275, "status": "completed", "reason": "same prompt/seed as the cold run; cache hit, excluded from warm sample"}
+  ],
+  "aggregate": {
+    "n": 7,
+    "completed": 7,
+    "failed": 0,
+    "end_to_end_min_s": 9.15,
+    "end_to_end_p50_s": 9.19,
+    "end_to_end_p95_s": 9.77,
+    "end_to_end_max_s": 9.77,
+    "execution_min_ms": 7892,
+    "execution_p50_ms": 8315,
+    "execution_p95_ms": 8839,
+    "execution_max_ms": 8839
+  },
+  "cost_model": {
+    "execution_p50_s": 8.315,
+    "end_to_end_p50_s": 9.19,
+    "serial_images_per_hour": 391.7,
+    "formula": "cost_per_image = GPU_hour_price / 391.7",
+    "rental_scenarios_cny_per_gpu_hour": {
+      "2": 0.0051,
+      "5": 0.0128,
+      "10": 0.0255
+    },
+    "excludes": ["storage", "network", "idle", "model download", "retries", "cold start"],
+    "note": "Formula from measured GPU time; not a cloud vendor quote."
+  }
+}

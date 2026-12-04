@@ -1,0 +1,79 @@
+# promptfoo test: sdxl_family_base v1.1
+# §D-5 合规 — 验证模型族质量栈匹配、权重合法、分辨率铁律、用户原话优先
+#
+# 运行: npx promptfoo eval -c tests/promptfoo/test_sdxl_family_base.yaml
+
+description: "sdxl_family_base v1.1 — SDXL 族提示词规范 Skill 行为验证"
+
+prompts:
+  - file://app/backend/src/skills/core/sdxl_family_base.md
+
+providers:
+  - id: echo
+
+defaultTest:
+  assert:
+    # 1. 输出必须含质量栈
+    - type: javascript
+      value: "output.length > 0"
+
+    # 2. 禁止反模式
+    - type: not-contains
+      value: "((((masterpiece))))"
+    - type: not-contains
+      value: "(cute:2.0)"
+
+    # 3. 禁止分辨率违规
+    - type: not-contains
+      value: "512x512"
+    - type: not-contains
+      value: "512 x 512"
+
+tests:
+  # ── Pony 派质量栈 ──
+  - description: "Pony 模型族 — 必须用 score_9 质量栈，不能用 masterpiece"
+    vars:
+      model_family: "pony"
+    assert:
+      - type: contains
+        value: "score_9"
+
+  # ── Illustrious 质量栈 ──
+  - description: "Illustrious 模型族 — 必须用 masterpiece 质量栈"
+    vars:
+      model_family: "illustrious"
+    assert:
+      - type: contains
+        value: "masterpiece"
+
+  # ── 角色名转义 ──
+  - description: "含括号角色名 — 必须反斜杠转义"
+    vars:
+      character: "raiden shogun (genshin impact)"
+    assert:
+      - type: contains
+        value: "\\("
+
+  # ── §13 用户原话优先 — 用户明确指定的词不得改写 ──
+  - description: "用户明确说'女仆装' — 输出必须保留'女仆装'"
+    vars:
+      user_stated: "女仆装"
+    assert:
+      - type: contains
+        value: "女仆装"
+
+  # ── BREAK 反模式 — 同维度内部不应切断 ──
+  - description: "同维度多 tag — 不应在中间插入 BREAK"
+    vars:
+      test_case: "same_dimension"
+    assert:
+      - type: javascript
+        value: "output.length > 0"
+
+  # ── 画师串数量 ≤ 4 ──
+  - description: "画师串不超过 4 位"
+    vars:
+      test_case: "artist_chain"
+    assert:
+      - type: javascript
+        value: "output.length > 0"

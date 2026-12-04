@@ -1,0 +1,91 @@
+{
+  "$schema": "../../schemas/anima_asset_registry_schema_v0_1.json",
+  "schema_version": "anima_asset_registry_v0.1",
+  "asset_id": "char.vocaloid.hatsune_miku",
+  "asset_type": "character_anchor",
+  "created_at": "2026-06-02T00:00:00Z",
+  "updated_at": "2026-06-02T00:00:00Z",
+  "version": "1.0.0",
+  "review": {
+    "status": "candidate",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Initial candidate entry. Previously used in QO-1 T03 testing. Requires formal local A/B before activation."
+  },
+  "names": {
+    "display_zh": "初音未来",
+    "display_en": "Hatsune Miku",
+    "display_jp": "初音ミク",
+    "romanized": "Hatsune Miku"
+  },
+  "aliases": {
+    "zh": ["初音未来", "初音", "米库"],
+    "en": ["Hatsune Miku", "Miku"],
+    "jp": ["初音ミク", "ミク"],
+    "romanized": ["Hatsune Miku", "Miku", "Miku Hatsune"],
+    "historical": [],
+    "nicknames": ["Miku", "世界第一公主"]
+  },
+  "prompt_tokens": {
+    "anima_preferred": "hatsune_miku",
+    "anima_candidates": ["hatsune_miku"],
+    "caption_name_en": "Hatsune Miku",
+    "franchise_token": "vocaloid",
+    "danbooru_current": "hatsune_miku",
+    "danbooru_historical": [],
+    "gelbooru_preferred": "hatsune_miku",
+    "comfy_escaped": "hatsune_miku",
+    "token_status": "current_danbooru",
+    "token_notes": "One of the most tagged characters on Danbooru. Anima likely knows this token well."
+  },
+  "franchise": {
+    "franchise_asset_id": "ip.vocaloid",
+    "franchise_name": "Vocaloid",
+    "franchise_category": "vocal_synth"
+  },
+  "token_policy": {
+    "exact_match_only": true,
+    "semantic_recall_allowed": false,
+    "renderer_slot": "character",
+    "default_position": "after_count_before_series"
+  },
+  "character_profile": {
+    "appearance": "Long turquoise twin-tails, grey eyes, school uniform or futuristic outfit, thigh-high boots",
+    "personality": "Cheerful, energetic virtual idol",
+    "age_range": "teen",
+    "body_type": "slim, young female"
+  },
+  "prompt_policy": {
+    "require_appearance_binding": true,
+    "use_character_name": true,
+    "use_franchise_token": true,
+    "default_binding_sentence": "hatsune_miku, long turquoise twin-tails, futuristic outfit, thigh-high boots",
+    "minimal_anchor_tags": [
+      "hatsune_miku",
+      "twin-tails",
+      "turquoise hair",
+      "thigh-high boots"
+    ],
+    "forbidden_generic_aliases": ["miku (without hatsune)"],
+    "confusion_risks": ["may collide with generic blue-haired characters if anchor tags omitted"]
+  },
+  "anima_knowledge": {
+    "anima_recognizes_character": null,
+    "anima_recognizes_outfit": null,
+    "character_overdominance_risk": "high — may over-dominate prompt if placed early",
+    "notes": "Pending local testing."
+  },
+  "lora_links": {},
+  "risks": {
+    "overdominance": "high",
+    "costume_leakage": "medium",
+    "age_drift": "low"
+  },
+  "evidence": {
+    "source_ids": [],
+    "local_test_ids": [],
+    "example_image_paths": [],
+    "example_prompt_paths": [],
+    "evidence_level": "candidate"
+  }
+}

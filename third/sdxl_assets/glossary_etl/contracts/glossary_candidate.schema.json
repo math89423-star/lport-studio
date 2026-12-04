@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lport.dev/contracts/glossary_candidate.schema.json",
+  "title": "L-Port Glossary Candidate",
+  "description": "对账后产生的候选词条。所有字段均为 candidate 状态，status 控制是否可升级为 curated。LLM 生成字段与第一方真值字段物理隔离 (通过 source_trace 区分)。",
+  "type": "object",
+  "required": ["en", "canonical_en", "status", "source_trace"],
+  "properties": {
+    "en": {
+      "type": "string",
+      "description": "规范 Danbooru 英文标签 (主键)。必须等于 canonical_en 或 outgoing_alias_target"
+    },
+    "canonical_en": {
+      "type": "string",
+      "description": "Danbooru API 返回的规范名。若 en 本身已规范则相同"
+    },
+    "danbooru_category": {
+      "type": "string",
+      "enum": ["general", "artist", "copyright", "character", "meta", "unknown"],
+      "description": "Danbooru 原生分类。来源必须为 danbooru_api 或 manual，LLM 不得写此字段"
+    },
+    "lport_category": {
+      "type": "string",
+      "enum": ["body", "character", "clothing", "pose", "expression", "composition", "scene", "lighting", "object", "style", "quality", "entity", "unknown"],
+      "description": "L-Port 11 大类 + entity (隔离区) + unknown (待分类)"
+    },
+    "lport_subcategory": {
+      "type": "string",
+      "description": "L-Port 97 子类之一，父子关系由 taxonomy.json 约束"
+    },
+    "zh_gloss_candidate": {
+      "type": "string",
+      "description": "候选中文核心释义。可能来自现有 curated / other_names 提取 / 中文种子库 / LLM 生成"
+    },
+    "zh_aliases_candidate": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "候选中文别名列表。上限 5 个，禁止单字"
+    },
+    "zh_alias_sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "alias": {"type": "string"},
+          "source": {"type": "string", "enum": ["curated", "other_names", "csv_seed", "llm_candidate", "manual"]}
+        },
+        "required": ["alias", "source"]
+      },
+      "description": "每个 zh_alias 的逐条溯源"
+    },
+    "synonyms": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "英文同义词/变体 (来自 Danbooru aliases)"
+    },
+    "post_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Danbooru 帖子数量"
+    },
+    "rank": {
+      "type": "number",
+      "description": "基于 post_count 的排序权重"
+    },
+    "tier_candidate": {
+      "type": "string",
+      "enum": ["core", "common", "longtail", "entity", "drop"],
+      "description": "候选分级。entity=进隔离区, drop=不收录"
+    },
+    "danbooru_rating": {
+      "type": "string",
+      "enum": ["safe", "sensitive", "questionable", "explicit", "unknown"],
+      "description": "Danbooru 第一方内容分级 (API 真值)"
+    },
+    "llm_nsfw_candidate": {
+      "type": ["boolean", "null"],
+      "description": "LLM NSFW 判定候选。null=未判定。仅作参考，不直接决定 renderer_allowed"
+    },
+    "lport_safety_route": {
+      "type": "string",
+      "enum": ["safe", "sensitive", "adult", "violence", "political", "blocked", "unknown"],
+      "description": "L-Port 安全路由: safe=全通道开放, sensitive=需渲染器审查, adult=仅成人渲染器, violence=暴力敏感, political=政治敏感, blocked=完全禁止, unknown=待审计"
+    },
+    "renderer_allowed": {
+      "type": "boolean",
+      "description": "唯一管渲染器的硬闸。true=允许进入任意渲染器 prompt, false=禁止"
+    },
+    "wiki_evidence_hash": {
+      "type": ["string", "null"],
+      "description": "引用 reference_store 中的 wiki 证据摘要哈希，用于审计追溯"
+    },
+    "source_trace": {
+      "type": "object",
+      "required": ["canonical", "translation", "classification", "safety"],
+      "properties": {
+        "canonical": {"type": "string", "enum": ["danbooru_api", "manual", "unknown"]},
+        "translation": {"type": "string", "enum": ["wiki_grounded", "other_names_grounded", "csv_seed", "llm_fallback", "manual"]},
+        "zh_gloss": {"type": "string", "enum": ["curated", "other_names_extracted", "csv_seed", "llm_candidate", "manual", "none"]},
+        "zh_aliases": {"type": "string", "enum": ["curated", "other_names_extracted", "csv_seed", "llm_candidate", "manual", "none"]},
+        "classification": {"type": "string", "enum": ["implication", "taxonomy_map", "knn", "llm_candidate", "manual", "unknown"]},
+        "safety": {"type": "string", "enum": ["danbooru_rating", "llm_candidate", "manual", "unknown"]}
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["candidate", "review_required", "auto_pass", "curated", "rejected"],
+      "description": "对账闸状态: candidate=新入库候选, review_required=分歧待审, auto_pass=自动通过, curated=审计放行, rejected=拒绝"
+    },
+    "reconcile_queue": {
+      "type": ["string", "null"],
+      "enum": ["S0_AUTO_PASS", "S1_AUTO_FIX_OBJECTIVE", "S2_REVIEW_TRANSLATION_CONFLICT", "S3_REVIEW_TAXONOMY_CONFLICT", "S4_ENTITY_OR_DROP", null],
+      "description": "对账五路分流队列标签"
+    },
+    "_needs_review": {
+      "type": "boolean",
+      "default": true,
+      "description": "标记为需人工审核。candidate 状态默认 true; curated 后 false"
+    },
+    "_audit_note": {
+      "type": "string",
+      "description": "审计备注，记录分歧原因/修复建议/风险标记"
+    },
+    "_deprecated_note": {
+      "type": "string",
+      "description": "Danbooru 废弃说明"
+    },
+    "local_sdxl_tested": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否已通过本地 SDXL 验证"
+    },
+    "test_run_id": {
+      "type": ["string", "null"],
+      "description": "关联的本地 SDXL 测试 run ID"
+    }
+  }
+}

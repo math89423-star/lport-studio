@@ -1,0 +1,219 @@
+{
+  "case_id": "GC-01",
+  "name": "G5 健康 run — 正常参数",
+  "expected": {
+    "should_have_findings": false,
+    "max_allowed_severity": "P2",
+    "description": "steps=28, cfg=7, 1024×1024, RTX 4090 24GB。不应有 P0/P1 级别发现。"
+  },
+  "pack": {
+    "run_id": "run_healthy_001",
+    "pack_hash": "sha256:healthy-run-fixture",
+    "pack_mode": "standard",
+    "truncated": false,
+    "token_budget": {
+      "max_chars": 32000,
+      "p0_min_reserved_chars": 16000,
+      "p1_max_chars": 12000,
+      "p2_max_chars": 4000
+    },
+    "run_meta": [
+      {
+        "evidence_id": "pack:run_healthy_001:run_meta:0001",
+        "section": "run_meta",
+        "target_path": null,
+        "fact": {
+          "field": "run_id",
+          "value": "run_healthy_001"
+        },
+        "source_ref": {
+          "table": "workflow_runs",
+          "run_id": "run_healthy_001"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_healthy_001:run_meta:0002",
+        "section": "run_meta",
+        "target_path": null,
+        "fact": {
+          "field": "status",
+          "value": "completed"
+        },
+        "source_ref": {
+          "table": "workflow_runs",
+          "run_id": "run_healthy_001"
+        },
+        "truncated": false,
+        "original_length": null
+      }
+    ],
+    "param_sheet": [
+      {
+        "evidence_id": "pack:run_healthy_001:param_sheet:0001",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/steps",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "steps",
+          "value": 28,
+          "type": "int",
+          "label": "Sampling Steps",
+          "min": 1,
+          "max": 80
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_healthy_001"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_healthy_001:param_sheet:0002",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/cfg",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "cfg",
+          "value": 7.0,
+          "type": "float",
+          "label": "CFG Scale",
+          "min": 1.0,
+          "max": 30.0
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_healthy_001"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_healthy_001:param_sheet:0003",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/width",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "width",
+          "value": 1024,
+          "type": "int",
+          "label": "Width",
+          "min": 64,
+          "max": 2048
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_healthy_001"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_healthy_001:param_sheet:0004",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/height",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "height",
+          "value": 1024,
+          "type": "int",
+          "label": "Height",
+          "min": 64,
+          "max": 2048
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_healthy_001"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_healthy_001:param_sheet:0005",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/prompt",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "prompt",
+          "value": "masterpiece, best quality, 1girl, raiden shogun, beach, sunset",
+          "type": "text",
+          "label": "Positive Prompt"
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_healthy_001"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_healthy_001:param_sheet:0006",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/negative_prompt",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "negative_prompt",
+          "value": "lowres, bad anatomy, bad hands",
+          "type": "text",
+          "label": "Negative Prompt"
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_healthy_001"
+        },
+        "truncated": false,
+        "original_length": null
+      }
+    ],
+    "node_chain": [],
+    "physical_assets": [],
+    "runtime_env": [
+      {
+        "evidence_id": "pack:run_healthy_001:runtime_env:0001",
+        "section": "runtime_env",
+        "target_path": null,
+        "fact": {
+          "gpu_name": "RTX 4090",
+          "vram_total_gb": 24,
+          "backend": "cuda",
+          "instance_profile": "desktop",
+          "supports_quantized_model": true,
+          "notes": ""
+        },
+        "source_ref": {
+          "table": "gpu_configs",
+          "run_id": "run_healthy_001"
+        },
+        "truncated": false,
+        "original_length": null
+      }
+    ],
+    "target_index": {
+      "param_sheet/anima_base/steps": 28,
+      "param_sheet/anima_base/cfg": 7.0,
+      "param_sheet/anima_base/width": 1024,
+      "param_sheet/anima_base/height": 1024,
+      "param_sheet/anima_base/prompt": "masterpiece, best quality, 1girl, raiden shogun, beach, sunset",
+      "param_sheet/anima_base/negative_prompt": "lowres, bad anatomy, bad hands"
+    },
+    "evidence_ids": [
+      "pack:run_healthy_001:param_sheet:0001",
+      "pack:run_healthy_001:param_sheet:0002",
+      "pack:run_healthy_001:param_sheet:0003",
+      "pack:run_healthy_001:param_sheet:0004",
+      "pack:run_healthy_001:param_sheet:0005",
+      "pack:run_healthy_001:param_sheet:0006",
+      "pack:run_healthy_001:run_meta:0001",
+      "pack:run_healthy_001:run_meta:0002",
+      "pack:run_healthy_001:runtime_env:0001"
+    ]
+  }
+}

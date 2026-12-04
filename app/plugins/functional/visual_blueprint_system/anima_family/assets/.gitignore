@@ -1,0 +1,5 @@
+# Only commit the gzip (for frontend loading) and manifest.
+# The uncompressed JSON files are too large for git and
+# can be regenerated from the zip deliverable.
+anima_artist_index.json
+anima_artist_full.json

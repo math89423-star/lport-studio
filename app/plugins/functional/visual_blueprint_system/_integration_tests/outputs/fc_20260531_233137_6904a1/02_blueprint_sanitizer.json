@@ -1,0 +1,516 @@
+{
+  "run_id": "fc_20260531_233137_6904a1",
+  "node_id": "blueprint_sanitizer",
+  "node_type": "deterministic",
+  "model": "",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "blueprint_keys": [
+      "meta",
+      "panoramic_narrative",
+      "dimension_narratives",
+      "key_concepts",
+      "fact_card",
+      "provenance",
+      "safety",
+      "model_targets"
+    ],
+    "key_concepts_count": 23
+  },
+  "raw_output": "",
+  "parsed_output": {
+    "meta": {
+      "source_type": "intent",
+      "task_mode": "general",
+      "language": "zh",
+      "version": "1.2.0",
+      "created_at": "2025-04-05T10:30:00Z",
+      "producer_node": "intent_blueprint_node"
+    },
+    "panoramic_narrative": {
+      "cn": "在千灯启明的盛世夜空下，江面浮满五彩河灯，与漫天孔明灯交织成东方梦境。画面中心，粉发琥珀眸佳人执红白油纸伞侧坐画舫之畔，融融宫灯晕染中蓦然回首，指尖轻抵唇畔，眼神温柔神秘。夜风拂动红丝带，隔绝喧嚣，只余她与观者在红尘中的宿命邂逅，惊艳时光。视觉命题：灯火与孤影的诗意对峙；情绪母题：静谧中的宿命浪漫；构图策略：中心构图+三分法焦点引导，主体居中，背景层次分明；明暗结构：high-key，暖光主导，主体局部暗调强化神秘；色彩脚本：主色金橙、粉紫、深红，辅色墨绿、靛蓝，点缀白光；光影设计：暖光源来自宫灯与河灯，边缘光勾勒人物轮廓，柔光营造朦胧感；空间层次：前景红丝带飘散，中景佳人与画舫，后景江面与天幕灯火；风格渲染语言：干净线稿+soft cel shading+低饱和渐变+电影感宽画幅；克制裁剪：不添加无关路人或建筑细节，背景灯火统一为模糊光斑，不渲染文字。",
+      "en": "Under the grand night sky of a thousand lanterns, the river surface is dotted with colorful river lanterns, interweaving with floating Kongming lanterns to create an oriental dream. At the center of this luminous scene, a maiden with pink hair and amber eyes sits sideways on a riverboat, holding a red-and-white paper umbrella. In the warm glow of palace lanterns, she turns her head, finger gently touching her lips, eyes holding a hint of tender mystery. The night breeze carries red ribbons, isolating the city's noise, leaving only her and the viewer in a fated encounter amidst the bustling world, stunning time. Visual premise: poetic contrast between light and solitude; emotional thesis: serene romantic destiny; composition: centered framing with focal hierarchy guiding the eye; value structure: high-key, warm dominant, subject subtly darkened for mystery; color script: primary gold-orange, pink-purple, deep red; secondary ink-green, indigo; accent white; lighting: warm sources from lanterns, edge lighting defining silhouette, soft glow for haze; spatial staging: foreground ribbons, midground subject and boat, background river and sky lanterns; style rendering: clean line art, soft cel shading, low-saturation gradients, cinematic wide aspect; restraint: no irrelevant characters or architecture, background lights red into soft glows, no readable text"
+    },
+    "dimension_narratives": {
+      "character": {
+        "cn": "一位粉发琥珀眸的佳人，主体，数量1，与观者形成宿命邂逅关系",
+        "en": "A maiden with pink hair and amber eyes, main subject, singular, fated encounter with viewer"
+      },
+      "body": {
+        "cn": "纤细身形，肤色白皙，发色粉，发式垂落，未明说眼色但强调琥珀眸",
+        "en": "Slender figure, pale skin, pink hair, loose hairstyle, amber eyes emphasized"
+      },
+      "clothing": {
+        "cn": "简洁低干扰服装，红白相间油纸伞为视觉焦点，不强加具体款式",
+        "en": "Minimalist low-interference attire, red-and-white paper umbrella as visual anchor, no specific style imposed"
+      },
+      "pose": {
+        "cn": "侧坐于画舫之畔，身体微倾，手执伞柄，指尖轻抵唇畔，目光回望",
+        "en": "Sitting sideways by riverboat, body slightly inclined, holding umbrella handle, finger gently touching lips, gaze turning back"
+      },
+      "expression": {
+        "cn": "眼神温柔神秘，唇畔微启，似有若无的笑意，视线直视观者",
+        "en": "Gentle mysterious gaze, lips slightly parted, hint of smile, direct eye contact with viewer"
+      },
+      "composition": {
+        "cn": "中心构图，主体居中，前景红丝带引导视线，背景层次分明，留白适度，三分法焦点引导",
+        "en": "Centered composition, subject centered, foreground red ribbons guiding gaze, layered background, moderate negative space, focal hierarchy via thirds"
+      },
+      "scene": {
+        "cn": "盛世夜景，江面波光粼粼，满城灯火，画舫停泊，宫灯晕染，夜风拂动，氛围静谧而喧嚣并存",
+        "en": "Grand night scene, rippling river surface, city lights, riverboat docked, palace lantern glow, night breeze, serene yet bustling atmosphere"
+      },
+      "lighting": {
+        "cn": "high-key 明暗结构，暖光主导，宫灯与河灯为主光源，边缘光勾勒人物轮廓，柔光营造朦胧感，色彩脚本：主色金橙、粉紫、深红，辅色墨绿、靛蓝，点缀白光",
+        "en": "High-key value structure, warm dominant lighting, palace and river lanterns as primary light sources, edge lighting defining silhouette, soft glow for haze; color script: primary gold-orange, pink-purple, deep red; secondary ink-green, indigo; accent white"
+      },
+      "object": {
+        "cn": "红白相间油纸伞、飘散红丝带、宫灯、河灯、孔明灯、画舫、江面波光",
+        "en": "Red-and-white paper umbrella, floating red ribbons, palace lanterns, river lanterns, Kongming lanterns, riverboat, rippling water"
+      },
+      "style": {
+        "cn": "干净线稿、soft cel shading、低饱和色块、柔和渐变、电影感宽画幅、东方插画质感",
+        "en": "Clean line art, soft cel shading, low-saturation color blocks, soft gradients, cinematic wide aspect, Eastern illustration aesthetic"
+      },
+      "quality": {
+        "cn": "高精度、细腻光影、抗锯齿处理、细节密度适中，避免过度渲染",
+        "en": "High precision, detailed lighting, anti-aliasing, moderate detail density, avoid over-rendering"
+      },
+      "director_notes": {
+        "cn": "视觉命题：灯火与孤影的诗意对峙；情绪母题：静谧中的宿命浪漫；张力对比：喧嚣红尘 vs 静谧佳人；克制裁剪：背景灯火统一为模糊光斑，不渲染文字，不添加无关路人或建筑细节。",
+        "en": ""
+      }
+    },
+    "key_concepts": [
+      {
+        "concept_id": "kc_001",
+        "text_cn": "千灯启明的盛世夜空",
+        "text_en": "Grand night sky illuminated by a thousand lanterns",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘千灯启明的盛世夜空’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_002",
+        "text_cn": "波光粼粼的江面落满五彩斑斓的河灯",
+        "text_en": "Rippling river surface covered with colorful river lanterns",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘波光粼粼的江面落满了五彩斑斓的河灯’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_003",
+        "text_cn": "漫天翱翔的孔明灯",
+        "text_en": "Floating Kongming lanterns filling the sky",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘漫天翱翔的孔明灯’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_004",
+        "text_cn": "粉发琥珀眸的佳人",
+        "text_en": "A maiden with pink hair and amber eyes",
+        "dimension": "character",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "main_subject",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘那位粉发琥珀眸的佳人’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_005",
+        "text_cn": "执一把红白相间的油纸伞",
+        "text_en": "Holding a red-and-white paper umbrella",
+        "dimension": "clothing",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "appearance",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘执一把红白相间的油纸伞’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_006",
+        "text_cn": "侧坐于画舫之畔",
+        "text_en": "Sitting sideways by riverboat",
+        "dimension": "pose",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "pose_action",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘侧坐于画舫之畔’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_007",
+        "text_cn": "在融融宫灯的晕染下蓦然回首",
+        "text_en": "Turning head suddenly under the warm glow of palace lanterns",
+        "dimension": "expression",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "expression",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘在融融宫灯的晕染下蓦然回首’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_008",
+        "text_cn": "指尖轻抵唇畔",
+        "text_en": "Finger gently touching lips",
+        "dimension": "expression",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "expression",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘指尖轻抵唇畔’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_009",
+        "text_cn": "眼神中带着一丝若有似无的温柔与神秘",
+        "text_en": "Eyes holding a hint of tender mystery",
+        "dimension": "expression",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "expression",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘眼神中带着一丝若有似无的温柔与神秘’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_010",
+        "text_cn": "夜风拂过，红丝带在空气中轻盈飘散",
+        "text_en": "Night breeze carries red ribbons floating gracefully in air",
+        "dimension": "object",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "detail_modifier",
+        "must_cover": true,
+        "evidence": "为增强‘隔绝喧嚣’的叙事感，红丝带作为动态细节被推断加入，服务情绪与空间隔离",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_011",
+        "text_cn": "将满城的欢腾喧嚣悄然隔绝",
+        "text_en": "Quietly isolating the city's bustling noise",
+        "dimension": "scene",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "为强化‘宿命邂逅’的静谧感，推断红丝带作为叙事性细节隔绝喧嚣，非用户明说但合理补全",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_012",
+        "text_cn": "只余下她与你在喧闹红尘中的这场宿命邂逅",
+        "text_en": "Only her and you remain in this fated encounter amidst the bustling world",
+        "dimension": "scene",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "为构建‘宿命邂逅’情绪，推断‘她与你’的互动关系，非用户明说但合理补全",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_013",
+        "text_cn": "惊艳了整片时光",
+        "text_en": "Stunning the entire timeline",
+        "dimension": "scene",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "为强化画面史诗感，推断‘惊艳时光’作为情绪母题，非用户明说但合理补全",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_014",
+        "text_cn": "视觉命题：灯火与孤影的诗意对峙",
+        "text_en": "Visual premise: poetic contrast between light and solitude",
+        "dimension": "composition",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "composition_camera",
+        "must_cover": true,
+        "evidence": "为统一画面命题，推断‘灯火与孤影’作为视觉核心，非用户明说但合理补全",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_015",
+        "text_cn": "情绪母题：静谧中的宿命浪漫",
+        "text_en": "Emotional thesis: serene romantic destiny",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "lighting_mood",
+        "must_cover": true,
+        "evidence": "为统一情绪，推断‘静谧中的宿命浪漫’作为母题，非用户明说但合理补全",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_016",
+        "text_cn": "构图策略：中心构图+三分法焦点引导",
+        "text_en": "Composition plan: centered framing with focal hierarchy via thirds",
+        "dimension": "composition",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "composition_camera",
+        "must_cover": true,
+        "evidence": "为强化主体视觉焦点，推断中心构图与三分法焦点引导，非用户明说但合理补全",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_017",
+        "text_cn": "明暗结构：high-key，暖光主导，主体局部暗调强化神秘",
+        "text_en": "Value structure: high-key, warm dominant, subject subtly darkened for mystery",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "value_structure",
+        "must_cover": true,
+        "evidence": "为服务‘神秘’情绪，推断high-key明暗结构与局部暗调，非用户明说但合理补全",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_018",
+        "text_cn": "色彩脚本：主色金橙、粉紫、深红，辅色墨绿、靛蓝，点缀白光",
+        "text_en": "Color script: primary gold-orange, pink-purple, deep red; secondary ink-green, indigo; accent white",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "color_script",
+        "must_cover": true,
+        "evidence": "为服务‘东方梦境’氛围，推断色彩脚本，非用户明说但合理补全",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_019",
+        "text_cn": "光影设计：暖光源来自宫灯与河灯，边缘光勾勒人物轮廓，柔光营造朦胧感",
+        "text_en": "Lighting design: warm sources from lanterns, edge lighting defining silhouette, soft glow for haze",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "lighting_mood",
+        "must_cover": true,
+        "evidence": "为服务‘温柔神秘’情绪，推断光影设计，非用户明说但合理补全",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_020",
+        "text_cn": "风格渲染语言：干净线稿+soft cel shading+低饱和色块+柔和渐变+电影感宽画幅",
+        "text_en": "Style rendering language: clean line art, soft cel shading, low-saturation color blocks, soft gradients, cinematic wide aspect",
+        "dimension": "style",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "style_rendering",
+        "must_cover": true,
+        "evidence": "为服务‘东方插画质感’，推断渲染语言，非用户明说但合理补全",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_021",
+        "text_cn": "克制裁剪：背景灯火统一为模糊光斑，不渲染文字，不添加无关路人或建筑细节",
+        "text_en": "Restraint: background lights blurred into soft glows, no readable text, no irrelevant characters or architecture",
+        "dimension": "composition",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "restraint",
+        "must_cover": true,
+        "evidence": "为强化‘宿命邂逅’的静谧感，推断背景简化策略，非用户明说但合理补全",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_022",
+        "text_cn": "张力对比：喧嚣红尘 vs 静谧佳人",
+        "text_en": "Tension and contrast: bustling world vs serene maiden",
+        "dimension": "scene",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "tension_and_contrast",
+        "must_cover": true,
+        "evidence": "为强化‘宿命邂逅’情绪，推断空间张力对比，非用户明说但合理补全",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_023",
+        "text_cn": "空间层次：前景红丝带，中景佳人与画舫，后景江面与天幕灯火",
+        "text_en": "Spatial staging: foreground ribbons, midground subject and boat, background river and sky lanterns",
+        "dimension": "scene",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "spatial_staging",
+        "must_cover": true,
+        "evidence": "为构建纵深感，推断空间层次，非用户明说但合理补全",
+        "notes": ""
+      }
+    ],
+    "fact_card": null,
+    "provenance": {
+      "user_stated_fields": [
+        "scene.type",
+        "scene.weather",
+        "character.hair_color",
+        "character.eye_color",
+        "character.pose",
+        "character.expression",
+        "object.umbrella",
+        "object.ribbons",
+        "object.lanterns",
+        "scene.time_of_day"
+      ],
+      "visual_observed_fields": [],
+      "inferred_fields": [
+        "scene.atmosphere",
+        "scene.narrative",
+        "composition.focal_hierarchy",
+        "lighting.value_structure",
+        "lighting.color_script",
+        "lighting.lighting_design",
+        "style.rendering_language",
+        "restraint.background_style",
+        "tension_and_contrast.spatial_contrast",
+        "spatial_staging.layering"
+      ],
+      "defaulted_fields": [],
+      "low_confidence_fields": []
+    },
+    "safety": {
+      "face_guard": {
+        "status": "pass",
+        "issues": []
+      },
+      "blur_scope_guard": {
+        "status": "pass",
+        "issues": []
+      },
+      "story_risk": {
+        "status": "pass",
+        "terms": []
+      },
+      "sdxl_pollution_risk": {
+        "status": "pass",
+        "terms": []
+      }
+    },
+    "model_targets": {
+      "cloud": "",
+      "flux": "",
+      "sdxl": ""
+    }
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [
+      "[sdxl_pollution] panoramic_narrative.en: removed ['blur'] — SDXL 污染词：提示词可能产出低质量结果"
+    ],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": []
+  },
+  "diagnostics": {
+    "rules_run": [
+      "sdxl_pollution"
+    ],
+    "total_actions": 1,
+    "changed": true,
+    "actions": [
+      {
+        "rule": "sdxl_pollution",
+        "target": "panoramic_narrative.en",
+        "removed": [
+          "blur"
+        ],
+        "reason": "SDXL 污染词：提示词可能产出低质量结果"
+      }
+    ]
+  },
+  "elapsed_seconds": 0.006,
+  "llm_call": {
+    "called": false,
+    "endpoint": "",
+    "model": "",
+    "provider": "",
+    "skill_file": "",
+    "skill_name": "",
+    "system_prompt_chars": 0
+  },
+  "concept_trace": {
+    "upstream_node": "intent_blueprint",
+    "upstream_concepts_in_count": 23,
+    "concepts_in": [
+      "kc_001",
+      "kc_002",
+      "kc_003",
+      "kc_004",
+      "kc_005",
+      "kc_006",
+      "kc_007",
+      "kc_008",
+      "kc_009",
+      "kc_010",
+      "kc_011",
+      "kc_012",
+      "kc_013",
+      "kc_014",
+      "kc_015",
+      "kc_016",
+      "kc_017",
+      "kc_018",
+      "kc_019",
+      "kc_020",
+      "kc_021",
+      "kc_022",
+      "kc_023"
+    ],
+    "concepts_out": [
+      "kc_001",
+      "kc_002",
+      "kc_003",
+      "kc_004",
+      "kc_005",
+      "kc_006",
+      "kc_007",
+      "kc_008",
+      "kc_009",
+      "kc_010",
+      "kc_011",
+      "kc_012",
+      "kc_013",
+      "kc_014",
+      "kc_015",
+      "kc_016",
+      "kc_017",
+      "kc_018",
+      "kc_019",
+      "kc_020",
+      "kc_021",
+      "kc_022",
+      "kc_023"
+    ],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0
+  },
+  "core_concept_overflow": false
+}

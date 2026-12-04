@@ -1,0 +1,3 @@
+allowBuilds:
+  # vue-demi 的 postinstall 只做 Vue2/3 版本切换，Vue 3.5 环境下需要执行
+  vue-demi: true

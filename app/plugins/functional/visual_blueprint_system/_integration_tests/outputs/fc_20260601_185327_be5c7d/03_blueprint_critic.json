@@ -1,0 +1,519 @@
+{
+  "run_id": "fc_20260601_185327_be5c7d",
+  "node_id": "blueprint_critic",
+  "node_type": "llm",
+  "model": "model-instruct.gguf",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "blueprint_keys": [
+      "meta",
+      "panoramic_narrative",
+      "dimension_narratives",
+      "key_concepts",
+      "fact_card",
+      "provenance",
+      "safety",
+      "model_targets"
+    ],
+    "key_concepts_count": 20
+  },
+  "raw_output": "```json\n{\n  \"critique\": {\n    \"total_issues\": 0,\n    \"pass_audit\": true,\n    \"issues\": [],\n    \"summary\": \"结构完整，维度分配准确，分层合理，无复合字段问题。蓝图可直接用于下游消费。\"\n  }\n}\n```",
+  "parsed_output": {
+    "meta": {
+      "source_type": "intent",
+      "task_mode": "general",
+      "language": "zh",
+      "version": "1.2.0",
+      "created_at": "2025-04-05T10:30:00Z",
+      "producer_node": "intent_blueprint_node"
+    },
+    "panoramic_narrative": {
+      "cn": "视觉命题：在盛世夜空下，少女与画舫构成静谧而梦幻的东方诗意瞬间；情绪母题：温柔、神秘、宿命感、浪漫的永恒感；主体与场景：粉发琥珀眸少女侧坐于江面画舫，手持红白油纸伞，背景是千灯夜空与倒影江面；构图策略：中心构图，主体位于画面中轴线，前景红丝带引导视线，中景画舫与人物，后景灯火与夜空形成层次；明暗结构：中调偏暖，宫灯暖光为主光源，背景夜空压暗，水面倒影形成柔和高光；色彩脚本：主色为暖宫灯黄、冷夜空蓝，辅色红白油纸伞，点缀红丝带，冷暖对比强化情绪；光影设计：暖光源从画舫上方投射，边缘光勾勒人物轮廓，水面反射光增强梦幻感；空间层次：前景为飘散红丝带，中景为画舫与少女，后景为灯火与夜空，空间纵深感由水面倒影强化；风格渲染语言：干净轮廓线、soft cel shading、低饱和色块、柔和渐变、视觉小说CG质感；克制裁剪：不添加无关路人或建筑，背景仅保留灯火与夜空，避免复杂细节干扰主体。",
+      "en": "Visual premise: A serene, dreamlike Oriental poetic moment under a night sky of thousands of lanterns; emotional thesis: gentle, mysterious, fated, romantic eternity; subject and scene: a pink-haired amber-eyed girl seated sideways on a riverboat, holding a paper umbrella, against a backdrop of lantern-lit sky and reflective water; composition: centered composition, subject placed on the vertical axis, foreground red ribbons guiding the eye, mid-ground boat and girl, background lanterns and night sky creating layers; value structure: mid-tone with warm bias, warm lantern light as primary source, background night sky darkened, water reflections creating soft highlights; color script: main colors are warm yellow lanterns and cool blue night sky, secondary red and white paper umbrellas, accent red ribbons, cold-warm contrast enhancing emotion; lighting design: warm light from above the boat casting soft edges on the subject, water reflections enhancing dreaminess; spatial staging: foreground red ribbons, mid-ground boat and girl, background lanterns and night sky, depth created by water reflections; style rendering language: clean outlines, soft cel shading, low-saturation color blocks, soft gradients, visual novel CG aesthetic; restraint: no irrelevant people or architecture, background limited to lanterns and night sky, avoiding complex details that distract from the subject."
+    },
+    "dimension_narratives": {
+      "character": {
+        "cn": "一位粉发琥珀眸少女，主体，数量1，与环境互动（执伞、回首）",
+        "en": "A pink-haired amber-eyed girl, main subject, singular, interacting with environment (holding umbrella, turning head)"
+      },
+      "body": {
+        "cn": "纤细身形，肤色白皙，发色粉，发式自然垂落，未指定眼色（琥珀眸为用户明说）",
+        "en": "Slender figure, pale skin, pink hair, natural fall, amber eyes specified by user"
+      },
+      "clothing": {
+        "cn": "简洁低干扰服装，服务情绪与主体，未指定具体款式，材质轻盈",
+        "en": "Simple, low-interference clothing, serving emotion and subject, no specific style, light fabric"
+      },
+      "pose": {
+        "cn": "侧坐于画舫之缘，执伞，指尖轻抵唇畔，身体微倾，动作静谧",
+        "en": "Seated sideways on the boat's edge, holding umbrella, fingertip touching lips, body slightly leaning, motion serene"
+      },
+      "expression": {
+        "cn": "温柔中带着一丝神秘，视线蓦然回首，眼神柔和而深邃",
+        "en": "Gentle yet mysterious, gaze suddenly turning back, soft and deep eyes"
+      },
+      "composition": {
+        "cn": "中心构图，主体位于画面中轴线，前景红丝带引导视线，中景画舫与人物，后景灯火与夜空形成层次，留白适中",
+        "en": "Centered composition, subject on vertical axis, foreground red ribbons guiding eye, mid-ground boat and girl, background lanterns and night sky creating layers, moderate negative space"
+      },
+      "scene": {
+        "cn": "江面波光粼粼的画舫，夜空千灯，水面倒影，盛世夜景，无复杂背景，时间夜晚",
+        "en": "Riverboat on rippling water, night sky with thousands of lanterns, water reflections, imperial night scene, no complex background, nighttime"
+      },
+      "lighting": {
+        "cn": "中调偏暖，宫灯暖光为主光源，背景夜空压暗，水面倒影形成柔和高光，光影柔和，无强烈戏剧性",
+        "en": "Mid-tone with warm bias, warm lantern light as primary source, background night sky darkened, water reflections creating soft highlights, soft lighting, no strong dramatic effect"
+      },
+      "object": {
+        "cn": "红白相间油纸伞，垂下的红丝带，宫灯，水面倒影，未添加其他道具或装饰",
+        "en": "Red-and-white paper umbrellas, hanging red ribbons, palace lanterns, water reflections, no other props or decorations added"
+      },
+      "style": {
+        "cn": "干净轮廓线、soft cel shading、低饱和色块、柔和渐变、视觉小说CG质感",
+        "en": "Clean outlines, soft cel shading, low-saturation color blocks, soft gradients, visual novel CG aesthetic"
+      },
+      "quality": {
+        "cn": "高精度，细节密度适中，抗锯齿处理，画面清晰",
+        "en": "High precision, moderate detail density, anti-aliasing processed, clear image"
+      },
+      "director_notes": {
+        "cn": "视觉命题：在盛世夜空下，少女与画舫构成静谧而梦幻的东方诗意瞬间；情绪母题：温柔、神秘、宿命感、浪漫的永恒感；张力对比：暖色宫灯与冷色夜空形成冷暖对比，人物静谧与夜空喧嚣形成动静对比；克制裁剪：不添加无关路人或建筑，背景仅保留灯火与夜空，避免复杂细节干扰主体。",
+        "en": "Visual premise: A serene, dreamlike Oriental poetic moment under a night sky of thousands of lanterns; emotional thesis: gentle, mysterious, fated, romantic eternity; tension and contrast: warm lanterns vs. cool night sky, static subject vs. dynamic night sky; restraint: no irrelevant people or architecture, background limited to lanterns and night sky, avoiding complex details that distract from the subject."
+      }
+    },
+    "key_concepts": [
+      {
+        "concept_id": "kc_001",
+        "text_cn": "千灯启明的盛世夜空",
+        "text_en": "Night sky illuminated by thousands of lanterns, imperial night scene",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘千灯启明的盛世夜空’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_002",
+        "text_cn": "江面波光粼粼的画舫",
+        "text_en": "Riverboat on rippling water, water reflections",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘江面波光粼粼的画舫之上’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_003",
+        "text_cn": "红白相间油纸伞",
+        "text_en": "Red-and-white paper umbrellas",
+        "dimension": "object",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "object",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘悬满红白相间油纸伞’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_004",
+        "text_cn": "垂下的红丝带",
+        "text_en": "Hanging red ribbons",
+        "dimension": "object",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "object",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘伞缘垂下的红丝带’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_005",
+        "text_cn": "粉发琥珀眸少女",
+        "text_en": "Pink-haired amber-eyed girl",
+        "dimension": "character",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "main_subject",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘一位粉发琥珀眸的少女’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_006",
+        "text_cn": "侧坐于画舫之缘",
+        "text_en": "Seated sideways on the boat's edge",
+        "dimension": "pose",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "pose_action",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘侧坐于画舫之缘’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_007",
+        "text_cn": "执一柄油纸伞",
+        "text_en": "Holding a paper umbrella",
+        "dimension": "pose",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "pose_action",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘执一柄油纸伞’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_008",
+        "text_cn": "蓦然回首",
+        "text_en": "Suddenly turning back",
+        "dimension": "expression",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "expression",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘蓦然回首’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_009",
+        "text_cn": "指尖轻抵唇畔",
+        "text_en": "Fingertip touching lips",
+        "dimension": "pose",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "pose_action",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘指尖轻抵唇畔’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_010",
+        "text_cn": "温柔中带着一丝神秘",
+        "text_en": "Gentle yet mysterious",
+        "dimension": "expression",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "expression",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘温柔中带着一丝神秘’",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_011",
+        "text_cn": "宫灯暖光晕染",
+        "text_en": "Warm glow of palace lanterns",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "lighting_mood",
+        "must_cover": true,
+        "evidence": "为营造‘融融宫灯的晕染’氛围，推断暖光为主光源，符合东方夜景诗意",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_012",
+        "text_cn": "中心构图",
+        "text_en": "Centered composition",
+        "dimension": "composition",
+        "source": "defaulted",
+        "importance": "important",
+        "prompt_role": "composition_camera",
+        "must_cover": true,
+        "evidence": "为突出主体与对称美感，选择中心构图作为默认方案",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_013",
+        "text_cn": "前景红丝带引导视线",
+        "text_en": "Foreground red ribbons guiding the eye",
+        "dimension": "composition",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "composition_camera",
+        "must_cover": true,
+        "evidence": "为引导视觉路径，推断前景红丝带作为视觉引导元素",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_014",
+        "text_cn": "中景画舫与人物",
+        "text_en": "Mid-ground boat and girl",
+        "dimension": "composition",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "composition_camera",
+        "must_cover": true,
+        "evidence": "为构建空间层次，推断中景为画舫与人物，符合视觉焦点层级",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_015",
+        "text_cn": "后景灯火与夜空形成层次",
+        "text_en": "Background lanterns and night sky creating layers",
+        "dimension": "composition",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "composition_camera",
+        "must_cover": true,
+        "evidence": "为增强纵深感，推断后景为灯火与夜空，形成空间层次",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_016",
+        "text_cn": "中调偏暖明暗结构",
+        "text_en": "Mid-tone with warm bias value structure",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "value_structure",
+        "must_cover": true,
+        "evidence": "为营造温暖氛围，推断中调偏暖明暗结构，符合东方夜景诗意",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_017",
+        "text_cn": "暖色宫灯与冷色夜空冷暖对比",
+        "text_en": "Warm lanterns vs. cool night sky color contrast",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "color_script",
+        "must_cover": true,
+        "evidence": "为强化情绪，推断暖色宫灯与冷色夜空形成冷暖对比，符合东方夜景诗意",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_018",
+        "text_cn": "水面倒影增强梦幻感",
+        "text_en": "Water reflections enhancing dreaminess",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "lighting_mood",
+        "must_cover": true,
+        "evidence": "为营造梦幻氛围，推断水面倒影作为光影设计元素",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_019",
+        "text_cn": "干净轮廓线、soft cel shading、低饱和色块、柔和渐变",
+        "text_en": "Clean outlines, soft cel shading, low-saturation color blocks, soft gradients",
+        "dimension": "style",
+        "source": "inferred",
+        "importance": "important",
+        "prompt_role": "style_rendering",
+        "must_cover": true,
+        "evidence": "为匹配东方诗意与视觉小说CG质感，推断渲染语言为干净轮廓线、soft cel shading、低饱和色块、柔和渐变",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_020",
+        "text_cn": "克制裁剪：不添加无关路人或建筑",
+        "text_en": "Restraint: no irrelevant people or architecture",
+        "dimension": "quality",
+        "source": "user_stated",
+        "importance": "core",
+        "prompt_role": "restraint",
+        "must_cover": true,
+        "evidence": "用户原文明确描述：‘只留这漫天灯火与温柔倒影’，推断背景仅保留灯火与夜空，避免复杂细节干扰主体",
+        "notes": ""
+      }
+    ],
+    "fact_card": null,
+    "provenance": {
+      "user_stated_fields": [
+        "character.hair_color",
+        "character.eye_color",
+        "character.pose",
+        "character.action",
+        "scene.type",
+        "scene.weather",
+        "scene.object",
+        "scene.time",
+        "scene.lighting",
+        "scene.composition"
+      ],
+      "visual_observed_fields": [],
+      "inferred_fields": [
+        "lighting.mood",
+        "composition.focal_hierarchy",
+        "composition.spatial_staging",
+        "lighting.value_structure",
+        "lighting.color_script",
+        "style.rendering_language",
+        "restraint"
+      ],
+      "defaulted_fields": [
+        "composition.aspect_ratio",
+        "composition.focal_hierarchy"
+      ],
+      "low_confidence_fields": []
+    },
+    "safety": {
+      "face_guard": {
+        "status": "pass",
+        "issues": []
+      },
+      "blur_scope_guard": {
+        "status": "pass",
+        "issues": []
+      },
+      "story_risk": {
+        "status": "pass",
+        "terms": []
+      },
+      "sdxl_pollution_risk": {
+        "status": "pass",
+        "terms": []
+      }
+    },
+    "model_targets": {
+      "cloud": "",
+      "flux": "",
+      "sdxl": ""
+    }
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": []
+  },
+  "diagnostics": {
+    "critique_version": "v2.0-critique_only",
+    "critique_total_issues": 3,
+    "critique_pass_audit": true,
+    "critique_errors": 0,
+    "critique_warnings": 3,
+    "critique_valid": true,
+    "critique_summary": "结构完整，维度分配准确，分层合理，无复合字段问题。蓝图可直接用于下游消费。 (含 3 条确定性预扫描发现)",
+    "critique_issues": [
+      {
+        "concept_id": "kc_005",
+        "type": "composite_field",
+        "severity": "warn",
+        "description": "'粉发琥珀眸少女' 包含 3 个独立视觉特征指标，可能为复合概念",
+        "suggestion": "考虑拆分为独立概念（如 hair/eyes/character 分离），或标注为组合概念"
+      },
+      {
+        "concept_id": "kc_008",
+        "type": "dimension_mismatch",
+        "severity": "warn",
+        "description": "'蓦然回首' 含有身体动作关键词，应为 pose 而非 expression",
+        "suggestion": "将 dimension 从 expression 改为 pose（身体动作≠面部表情）"
+      },
+      {
+        "concept_id": "kc_020",
+        "type": "layer_misclassification",
+        "severity": "warn",
+        "description": "约束条件 '克制裁剪：不添加无关路人或建筑' (prompt_role=restraint) 被标为 must_cover——约束不是必须物化的视觉元素",
+        "suggestion": "将 must_cover 设为 false，或改为 negative_constraint 处理"
+      }
+    ],
+    "raw_output_len": 155,
+    "error": ""
+  },
+  "elapsed_seconds": 11.368,
+  "llm_call": {
+    "called": true,
+    "endpoint": "http://192.168.0.103:8080",
+    "model": "model-instruct.gguf",
+    "provider": "llama",
+    "skill_file": "critic_core.zh.md",
+    "skill_name": "critic_core.zh",
+    "system_prompt_chars": 4710
+  },
+  "concept_trace": {
+    "upstream_node": "blueprint_sanitizer",
+    "upstream_concepts_in_count": 20,
+    "concepts_in": [
+      "kc_001",
+      "kc_002",
+      "kc_003",
+      "kc_004",
+      "kc_005",
+      "kc_006",
+      "kc_007",
+      "kc_008",
+      "kc_009",
+      "kc_010",
+      "kc_011",
+      "kc_012",
+      "kc_013",
+      "kc_014",
+      "kc_015",
+      "kc_016",
+      "kc_017",
+      "kc_018",
+      "kc_019",
+      "kc_020"
+    ],
+    "concepts_out": [
+      "kc_001",
+      "kc_002",
+      "kc_003",
+      "kc_004",
+      "kc_005",
+      "kc_006",
+      "kc_007",
+      "kc_008",
+      "kc_009",
+      "kc_010",
+      "kc_011",
+      "kc_012",
+      "kc_013",
+      "kc_014",
+      "kc_015",
+      "kc_016",
+      "kc_017",
+      "kc_018",
+      "kc_019",
+      "kc_020"
+    ],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0,
+    "version": "v2",
+    "detailed_traces": [
+      {
+        "concept_id": "kc_005",
+        "critique_issue_type": "composite_field",
+        "critique_severity": "warn",
+        "critique_description": "'粉发琥珀眸少女' 包含 3 个独立视觉特征指标，可能为复合概念",
+        "critique_suggestion": "考虑拆分为独立概念（如 hair/eyes/character 分离），或标注为组合概念",
+        "current_value": "text_cn=粉发琥珀眸少女",
+        "expected_value": "N 个独立 concept 或显式标注组合"
+      },
+      {
+        "concept_id": "kc_008",
+        "critique_issue_type": "dimension_mismatch",
+        "critique_severity": "warn",
+        "critique_description": "'蓦然回首' 含有身体动作关键词，应为 pose 而非 expression",
+        "critique_suggestion": "将 dimension 从 expression 改为 pose（身体动作≠面部表情）",
+        "current_value": "dimension=expression",
+        "expected_value": "dimension=pose"
+      },
+      {
+        "concept_id": "kc_020",
+        "critique_issue_type": "layer_misclassification",
+        "critique_severity": "warn",
+        "critique_description": "约束条件 '克制裁剪：不添加无关路人或建筑' (prompt_role=restraint) 被标为 must_cover——约束不是必须物化的视觉元素",
+        "critique_suggestion": "将 must_cover 设为 false，或改为 negative_constraint 处理",
+        "current_value": "must_cover=true, prompt_role=restraint",
+        "expected_value": "must_cover=false"
+      }
+    ]
+  },
+  "core_concept_overflow": false
+}

@@ -1,0 +1,3288 @@
+{
+  "p0_1_daheita": {
+    "input": {
+      "case_id": "p0_1",
+      "source_ir_id": "",
+      "character_mentions": [
+        "大黑塔"
+      ],
+      "franchise_hints": [
+        "崩坏星穹铁道"
+      ],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_1",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": "the_herta_(honkai:_star_rail)",
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "resolved_exact",
+          "confidence": 0.9685,
+          "evidence_level": "E2_snapshot_token_verified",
+          "token_verified": true,
+          "renderer_gate": "restrict",
+          "fallback_mode": "none",
+          "raw_user_mention": "大黑塔",
+          "profile": {
+            "series_tag": "honkai:_star_rail",
+            "display_name": "The Herta",
+            "aliases": [
+              "大黑塔"
+            ],
+            "identity_attributes": {
+              "hair": [
+                "purple_hair",
+                "long_hair"
+              ],
+              "eyes": [
+                "purple_eyes"
+              ],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [
+                "witch_hat"
+              ],
+              "upper": [
+                "dress",
+                "purple_dress"
+              ],
+              "lower": [],
+              "legwear": [
+                "pantyhose"
+              ],
+              "footwear": [
+                "heels"
+              ],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [
+            {
+              "name_mention": "大黑塔",
+              "canonical_token": "the_herta_(honkai:_star_rail)",
+              "series_tag": "honkai:_star_rail",
+              "display_name": "The Herta",
+              "post_count": 3346,
+              "name_score": 1.0,
+              "match_type": "exact",
+              "provider_id": "fixture",
+              "evidence_level": "E1_name_only_evidence",
+              "risk_flags": []
+            }
+          ],
+          "provenance": {
+            "not_lport_owned_data": true,
+            "third_party_data": true,
+            "sources": [
+              "fixture:name_lookup",
+              "fixture:token_verify",
+              "fixture:appearance_lookup"
+            ]
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.01,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[大黑塔]",
+                "latency_ms": 0.02,
+                "result": "fixture=ok"
+              },
+              {
+                "step": "candidate_build[大黑塔]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "the_herta_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[大黑塔]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "token": "the_herta_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[大黑塔]",
+                "latency_ms": 0.03,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              }
+            ],
+            "total_steps": 6,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[大黑塔]",
+              "candidate_build[大黑塔]",
+              "token_verify[大黑塔]",
+              "resolution[大黑塔]",
+              "appearance[大黑塔]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 3
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": false,
+            "total_latency_ms": 0.09
+          },
+          "risk_flags": []
+        }
+      ],
+      "series_tags": [
+        "honkai:_star_rail"
+      ],
+      "unresolved_mentions": [],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.01,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[大黑塔]",
+            "latency_ms": 0.02,
+            "result": "fixture=ok"
+          },
+          {
+            "step": "candidate_build[大黑塔]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "count": 1,
+              "tokens": [
+                "the_herta_(honkai:_star_rail)"
+              ]
+            }
+          },
+          {
+            "step": "token_verify[大黑塔]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "token": "the_herta_(honkai:_star_rail)",
+              "results": [
+                "fixture=ok(E2_snapshot_token_verified)"
+              ]
+            }
+          },
+          {
+            "step": "resolution[大黑塔]",
+            "latency_ms": 0.03,
+            "result": "ResolutionDecision"
+          },
+          {
+            "step": "appearance[大黑塔]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+          }
+        ],
+        "total_steps": 6,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[大黑塔]",
+          "candidate_build[大黑塔]",
+          "token_verify[大黑塔]",
+          "resolution[大黑塔]",
+          "appearance[大黑塔]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 3
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": false,
+        "total_latency_ms": 0.09
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.13
+    }
+  },
+  "p0_2_the_herta": {
+    "input": {
+      "case_id": "p0_2",
+      "source_ir_id": "",
+      "character_mentions": [
+        "the herta"
+      ],
+      "franchise_hints": [
+        "honkai star rail"
+      ],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_2",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": null,
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "unresolved",
+          "confidence": 0.0,
+          "evidence_level": "E0_no_evidence",
+          "token_verified": false,
+          "renderer_gate": "restrict",
+          "fallback_mode": "no_character_token",
+          "raw_user_mention": "the herta",
+          "profile": {
+            "series_tag": "",
+            "display_name": "",
+            "aliases": [],
+            "identity_attributes": {
+              "hair": [],
+              "eyes": [],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [],
+              "upper": [],
+              "lower": [],
+              "legwear": [],
+              "footwear": [],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [],
+          "provenance": {
+            "source": "unresolved"
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[the herta]",
+                "latency_ms": 0.01,
+                "result": "fixture=miss"
+              },
+              {
+                "step": "candidate_build[the herta]",
+                "latency_ms": 0.05,
+                "metadata": {
+                  "count": 0,
+                  "tokens": []
+                }
+              }
+            ],
+            "total_steps": 3,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[the herta]",
+              "candidate_build[the herta]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 1
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": true,
+            "total_latency_ms": 0.06
+          },
+          "risk_flags": [
+            "no_character_token",
+            "unresolved"
+          ]
+        }
+      ],
+      "series_tags": [
+        "honkai:_star_rail"
+      ],
+      "unresolved_mentions": [
+        "the herta"
+      ],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[the herta]",
+            "latency_ms": 0.01,
+            "result": "fixture=miss"
+          },
+          {
+            "step": "candidate_build[the herta]",
+            "latency_ms": 0.05,
+            "metadata": {
+              "count": 0,
+              "tokens": []
+            }
+          }
+        ],
+        "total_steps": 3,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[the herta]",
+          "candidate_build[the herta]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 1
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": true,
+        "total_latency_ms": 0.06
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.08
+    }
+  },
+  "p0_3_heita": {
+    "input": {
+      "case_id": "p0_3",
+      "source_ir_id": "",
+      "character_mentions": [
+        "黑塔"
+      ],
+      "franchise_hints": [
+        "崩坏星穹铁道"
+      ],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_3",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": "herta_(honkai:_star_rail)",
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "resolved_exact",
+          "confidence": 0.953,
+          "evidence_level": "E2_snapshot_token_verified",
+          "token_verified": true,
+          "renderer_gate": "restrict",
+          "fallback_mode": "none",
+          "raw_user_mention": "黑塔",
+          "profile": {
+            "series_tag": "honkai:_star_rail",
+            "display_name": "Herta",
+            "aliases": [
+              "黑塔"
+            ],
+            "identity_attributes": {
+              "hair": [
+                "brown_hair",
+                "long_hair"
+              ],
+              "eyes": [
+                "brown_eyes"
+              ],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [
+                "beret"
+              ],
+              "upper": [
+                "dress"
+              ],
+              "lower": [],
+              "legwear": [],
+              "footwear": [],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [
+            {
+              "name_mention": "黑塔",
+              "canonical_token": "herta_(honkai:_star_rail)",
+              "series_tag": "honkai:_star_rail",
+              "display_name": "Herta",
+              "post_count": 1800,
+              "name_score": 1.0,
+              "match_type": "exact",
+              "provider_id": "fixture",
+              "evidence_level": "E1_name_only_evidence",
+              "risk_flags": []
+            }
+          ],
+          "provenance": {
+            "not_lport_owned_data": true,
+            "third_party_data": true,
+            "sources": [
+              "fixture:name_lookup",
+              "fixture:token_verify",
+              "fixture:appearance_lookup"
+            ]
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok"
+              },
+              {
+                "step": "candidate_build[黑塔]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "herta_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[黑塔]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "token": "herta_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[黑塔]",
+                "latency_ms": 0.02,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              }
+            ],
+            "total_steps": 6,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[黑塔]",
+              "candidate_build[黑塔]",
+              "token_verify[黑塔]",
+              "resolution[黑塔]",
+              "appearance[黑塔]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 3
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": false,
+            "total_latency_ms": 0.06
+          },
+          "risk_flags": []
+        }
+      ],
+      "series_tags": [
+        "honkai:_star_rail"
+      ],
+      "unresolved_mentions": [],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[黑塔]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok"
+          },
+          {
+            "step": "candidate_build[黑塔]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "count": 1,
+              "tokens": [
+                "herta_(honkai:_star_rail)"
+              ]
+            }
+          },
+          {
+            "step": "token_verify[黑塔]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "token": "herta_(honkai:_star_rail)",
+              "results": [
+                "fixture=ok(E2_snapshot_token_verified)"
+              ]
+            }
+          },
+          {
+            "step": "resolution[黑塔]",
+            "latency_ms": 0.02,
+            "result": "ResolutionDecision"
+          },
+          {
+            "step": "appearance[黑塔]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+          }
+        ],
+        "total_steps": 6,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[黑塔]",
+          "candidate_build[黑塔]",
+          "token_verify[黑塔]",
+          "resolution[黑塔]",
+          "appearance[黑塔]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 3
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": false,
+        "total_latency_ms": 0.06
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.08
+    }
+  },
+  "p0_4_herta": {
+    "input": {
+      "case_id": "p0_4",
+      "source_ir_id": "",
+      "character_mentions": [
+        "herta"
+      ],
+      "franchise_hints": [
+        "honkai star rail"
+      ],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_4",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": null,
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "unresolved",
+          "confidence": 0.0,
+          "evidence_level": "E0_no_evidence",
+          "token_verified": false,
+          "renderer_gate": "restrict",
+          "fallback_mode": "no_character_token",
+          "raw_user_mention": "herta",
+          "profile": {
+            "series_tag": "",
+            "display_name": "",
+            "aliases": [],
+            "identity_attributes": {
+              "hair": [],
+              "eyes": [],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [],
+              "upper": [],
+              "lower": [],
+              "legwear": [],
+              "footwear": [],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [],
+          "provenance": {
+            "source": "unresolved"
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[herta]",
+                "latency_ms": 0.01,
+                "result": "fixture=miss"
+              },
+              {
+                "step": "candidate_build[herta]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 0,
+                  "tokens": []
+                }
+              }
+            ],
+            "total_steps": 3,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[herta]",
+              "candidate_build[herta]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 1
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": true,
+            "total_latency_ms": 0.01
+          },
+          "risk_flags": [
+            "no_character_token",
+            "unresolved"
+          ]
+        }
+      ],
+      "series_tags": [
+        "honkai:_star_rail"
+      ],
+      "unresolved_mentions": [
+        "herta"
+      ],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[herta]",
+            "latency_ms": 0.01,
+            "result": "fixture=miss"
+          },
+          {
+            "step": "candidate_build[herta]",
+            "latency_ms": 0.0,
+            "metadata": {
+              "count": 0,
+              "tokens": []
+            }
+          }
+        ],
+        "total_steps": 3,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[herta]",
+          "candidate_build[herta]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 1
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": true,
+        "total_latency_ms": 0.01
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.03
+    }
+  },
+  "p0_5_daheita_typo": {
+    "input": {
+      "case_id": "p0_5",
+      "source_ir_id": "",
+      "character_mentions": [
+        "达黑塔"
+      ],
+      "franchise_hints": [
+        "崩坏星穹铁道"
+      ],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_5",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": null,
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "unresolved",
+          "confidence": 0.0,
+          "evidence_level": "E0_no_evidence",
+          "token_verified": false,
+          "renderer_gate": "restrict",
+          "fallback_mode": "no_character_token",
+          "raw_user_mention": "达黑塔",
+          "profile": {
+            "series_tag": "",
+            "display_name": "",
+            "aliases": [],
+            "identity_attributes": {
+              "hair": [],
+              "eyes": [],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [],
+              "upper": [],
+              "lower": [],
+              "legwear": [],
+              "footwear": [],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [],
+          "provenance": {
+            "source": "unresolved"
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[达黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=miss"
+              },
+              {
+                "step": "candidate_build[达黑塔]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 0,
+                  "tokens": []
+                }
+              }
+            ],
+            "total_steps": 3,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[达黑塔]",
+              "candidate_build[达黑塔]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 1
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": true,
+            "total_latency_ms": 0.01
+          },
+          "risk_flags": [
+            "no_character_token",
+            "unresolved"
+          ]
+        }
+      ],
+      "series_tags": [
+        "honkai:_star_rail"
+      ],
+      "unresolved_mentions": [
+        "达黑塔"
+      ],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[达黑塔]",
+            "latency_ms": 0.01,
+            "result": "fixture=miss"
+          },
+          {
+            "step": "candidate_build[达黑塔]",
+            "latency_ms": 0.0,
+            "metadata": {
+              "count": 0,
+              "tokens": []
+            }
+          }
+        ],
+        "total_steps": 3,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[达黑塔]",
+          "candidate_build[达黑塔]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 1
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": true,
+        "total_latency_ms": 0.01
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.02
+    }
+  },
+  "p0_6_series_daheita": {
+    "input": {
+      "case_id": "p0_6",
+      "source_ir_id": "",
+      "character_mentions": [
+        "大黑塔"
+      ],
+      "franchise_hints": [
+        "崩坏星穹铁道"
+      ],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_6",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": "the_herta_(honkai:_star_rail)",
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "resolved_exact",
+          "confidence": 0.9685,
+          "evidence_level": "E2_snapshot_token_verified",
+          "token_verified": true,
+          "renderer_gate": "restrict",
+          "fallback_mode": "none",
+          "raw_user_mention": "大黑塔",
+          "profile": {
+            "series_tag": "honkai:_star_rail",
+            "display_name": "The Herta",
+            "aliases": [
+              "大黑塔"
+            ],
+            "identity_attributes": {
+              "hair": [
+                "purple_hair",
+                "long_hair"
+              ],
+              "eyes": [
+                "purple_eyes"
+              ],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [
+                "witch_hat"
+              ],
+              "upper": [
+                "dress",
+                "purple_dress"
+              ],
+              "lower": [],
+              "legwear": [
+                "pantyhose"
+              ],
+              "footwear": [
+                "heels"
+              ],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [
+            {
+              "name_mention": "大黑塔",
+              "canonical_token": "the_herta_(honkai:_star_rail)",
+              "series_tag": "honkai:_star_rail",
+              "display_name": "The Herta",
+              "post_count": 3346,
+              "name_score": 1.0,
+              "match_type": "exact",
+              "provider_id": "fixture",
+              "evidence_level": "E1_name_only_evidence",
+              "risk_flags": []
+            }
+          ],
+          "provenance": {
+            "not_lport_owned_data": true,
+            "third_party_data": true,
+            "sources": [
+              "fixture:name_lookup",
+              "fixture:token_verify",
+              "fixture:appearance_lookup"
+            ]
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok"
+              },
+              {
+                "step": "candidate_build[大黑塔]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "the_herta_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[大黑塔]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "token": "the_herta_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              }
+            ],
+            "total_steps": 6,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[大黑塔]",
+              "candidate_build[大黑塔]",
+              "token_verify[大黑塔]",
+              "resolution[大黑塔]",
+              "appearance[大黑塔]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 3
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": false,
+            "total_latency_ms": 0.05
+          },
+          "risk_flags": []
+        }
+      ],
+      "series_tags": [
+        "honkai:_star_rail"
+      ],
+      "unresolved_mentions": [],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[大黑塔]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok"
+          },
+          {
+            "step": "candidate_build[大黑塔]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "count": 1,
+              "tokens": [
+                "the_herta_(honkai:_star_rail)"
+              ]
+            }
+          },
+          {
+            "step": "token_verify[大黑塔]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "token": "the_herta_(honkai:_star_rail)",
+              "results": [
+                "fixture=ok(E2_snapshot_token_verified)"
+              ]
+            }
+          },
+          {
+            "step": "resolution[大黑塔]",
+            "latency_ms": 0.01,
+            "result": "ResolutionDecision"
+          },
+          {
+            "step": "appearance[大黑塔]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+          }
+        ],
+        "total_steps": 6,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[大黑塔]",
+          "candidate_build[大黑塔]",
+          "token_verify[大黑塔]",
+          "resolution[大黑塔]",
+          "appearance[大黑塔]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 3
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": false,
+        "total_latency_ms": 0.05
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.06
+    }
+  },
+  "p0_7_series_heita": {
+    "input": {
+      "case_id": "p0_7",
+      "source_ir_id": "",
+      "character_mentions": [
+        "黑塔"
+      ],
+      "franchise_hints": [
+        "崩坏星穹铁道"
+      ],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_7",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": "herta_(honkai:_star_rail)",
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "resolved_exact",
+          "confidence": 0.953,
+          "evidence_level": "E2_snapshot_token_verified",
+          "token_verified": true,
+          "renderer_gate": "restrict",
+          "fallback_mode": "none",
+          "raw_user_mention": "黑塔",
+          "profile": {
+            "series_tag": "honkai:_star_rail",
+            "display_name": "Herta",
+            "aliases": [
+              "黑塔"
+            ],
+            "identity_attributes": {
+              "hair": [
+                "brown_hair",
+                "long_hair"
+              ],
+              "eyes": [
+                "brown_eyes"
+              ],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [
+                "beret"
+              ],
+              "upper": [
+                "dress"
+              ],
+              "lower": [],
+              "legwear": [],
+              "footwear": [],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [
+            {
+              "name_mention": "黑塔",
+              "canonical_token": "herta_(honkai:_star_rail)",
+              "series_tag": "honkai:_star_rail",
+              "display_name": "Herta",
+              "post_count": 1800,
+              "name_score": 1.0,
+              "match_type": "exact",
+              "provider_id": "fixture",
+              "evidence_level": "E1_name_only_evidence",
+              "risk_flags": []
+            }
+          ],
+          "provenance": {
+            "not_lport_owned_data": true,
+            "third_party_data": true,
+            "sources": [
+              "fixture:name_lookup",
+              "fixture:token_verify",
+              "fixture:appearance_lookup"
+            ]
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok"
+              },
+              {
+                "step": "candidate_build[黑塔]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "herta_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[黑塔]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "token": "herta_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[黑塔]",
+                "latency_ms": 0.01,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              }
+            ],
+            "total_steps": 6,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[黑塔]",
+              "candidate_build[黑塔]",
+              "token_verify[黑塔]",
+              "resolution[黑塔]",
+              "appearance[黑塔]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 3
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": false,
+            "total_latency_ms": 0.04
+          },
+          "risk_flags": []
+        }
+      ],
+      "series_tags": [
+        "honkai:_star_rail"
+      ],
+      "unresolved_mentions": [],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[黑塔]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok"
+          },
+          {
+            "step": "candidate_build[黑塔]",
+            "latency_ms": 0.0,
+            "metadata": {
+              "count": 1,
+              "tokens": [
+                "herta_(honkai:_star_rail)"
+              ]
+            }
+          },
+          {
+            "step": "token_verify[黑塔]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "token": "herta_(honkai:_star_rail)",
+              "results": [
+                "fixture=ok(E2_snapshot_token_verified)"
+              ]
+            }
+          },
+          {
+            "step": "resolution[黑塔]",
+            "latency_ms": 0.01,
+            "result": "ResolutionDecision"
+          },
+          {
+            "step": "appearance[黑塔]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+          }
+        ],
+        "total_steps": 6,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[黑塔]",
+          "candidate_build[黑塔]",
+          "token_verify[黑塔]",
+          "resolution[黑塔]",
+          "appearance[黑塔]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 3
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": false,
+        "total_latency_ms": 0.04
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.05
+    }
+  },
+  "p0_8_unknown": {
+    "input": {
+      "case_id": "p0_8",
+      "source_ir_id": "",
+      "character_mentions": [
+        "unknown_character_xyz"
+      ],
+      "franchise_hints": [],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_8",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": null,
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "unresolved",
+          "confidence": 0.0,
+          "evidence_level": "E0_no_evidence",
+          "token_verified": false,
+          "renderer_gate": "restrict",
+          "fallback_mode": "no_character_token",
+          "raw_user_mention": "unknown_character_xyz",
+          "profile": {
+            "series_tag": "",
+            "display_name": "",
+            "aliases": [],
+            "identity_attributes": {
+              "hair": [],
+              "eyes": [],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [],
+              "upper": [],
+              "lower": [],
+              "legwear": [],
+              "footwear": [],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [],
+          "provenance": {
+            "source": "unresolved"
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[unknown_character_xyz]",
+                "latency_ms": 0.01,
+                "result": "fixture=miss"
+              },
+              {
+                "step": "candidate_build[unknown_character_xyz]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 0,
+                  "tokens": []
+                }
+              }
+            ],
+            "total_steps": 3,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[unknown_character_xyz]",
+              "candidate_build[unknown_character_xyz]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 1
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": true,
+            "total_latency_ms": 0.01
+          },
+          "risk_flags": [
+            "no_character_token",
+            "unresolved"
+          ]
+        }
+      ],
+      "series_tags": [],
+      "unresolved_mentions": [
+        "unknown_character_xyz"
+      ],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[unknown_character_xyz]",
+            "latency_ms": 0.01,
+            "result": "fixture=miss"
+          },
+          {
+            "step": "candidate_build[unknown_character_xyz]",
+            "latency_ms": 0.0,
+            "metadata": {
+              "count": 0,
+              "tokens": []
+            }
+          }
+        ],
+        "total_steps": 3,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[unknown_character_xyz]",
+          "candidate_build[unknown_character_xyz]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 1
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": true,
+        "total_latency_ms": 0.01
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.02
+    }
+  },
+  "p0_9_manual_token": {
+    "input": {
+      "case_id": "p0_9",
+      "source_ir_id": "",
+      "character_mentions": [
+        "the_herta_(honkai:_star_rail)"
+      ],
+      "franchise_hints": [],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_9",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": "the_herta_(honkai:_star_rail)",
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "resolved_exact",
+          "confidence": 0.76,
+          "evidence_level": "E2_snapshot_token_verified",
+          "token_verified": true,
+          "renderer_gate": "restrict",
+          "fallback_mode": "none",
+          "raw_user_mention": "the_herta_(honkai:_star_rail)",
+          "profile": {
+            "series_tag": "",
+            "display_name": "the_herta_(honkai:_star_rail)",
+            "aliases": [
+              "the_herta_(honkai:_star_rail)"
+            ],
+            "identity_attributes": {
+              "hair": [
+                "purple_hair",
+                "long_hair"
+              ],
+              "eyes": [
+                "purple_eyes"
+              ],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [
+                "witch_hat"
+              ],
+              "upper": [
+                "dress",
+                "purple_dress"
+              ],
+              "lower": [],
+              "legwear": [
+                "pantyhose"
+              ],
+              "footwear": [
+                "heels"
+              ],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [
+            {
+              "name_mention": "the_herta_(honkai:_star_rail)",
+              "canonical_token": "the_herta_(honkai:_star_rail)",
+              "series_tag": "",
+              "display_name": "",
+              "post_count": 0,
+              "name_score": 0.5,
+              "match_type": "raw_input",
+              "provider_id": "pass_through",
+              "evidence_level": "E0_no_evidence",
+              "risk_flags": []
+            }
+          ],
+          "provenance": {
+            "not_lport_owned_data": true,
+            "third_party_data": true,
+            "sources": [
+              "fixture:token_verify",
+              "fixture:appearance_lookup"
+            ]
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[the_herta_(honkai:_star_rail)]",
+                "latency_ms": 0.01,
+                "result": "fixture=miss"
+              },
+              {
+                "step": "candidate_build[the_herta_(honkai:_star_rail)]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "the_herta_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[the_herta_(honkai:_star_rail)]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "token": "the_herta_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[the_herta_(honkai:_star_rail)]",
+                "latency_ms": 0.01,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[the_herta_(honkai:_star_rail)]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              }
+            ],
+            "total_steps": 6,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[the_herta_(honkai:_star_rail)]",
+              "candidate_build[the_herta_(honkai:_star_rail)]",
+              "token_verify[the_herta_(honkai:_star_rail)]",
+              "resolution[the_herta_(honkai:_star_rail)]",
+              "appearance[the_herta_(honkai:_star_rail)]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 3
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": false,
+            "total_latency_ms": 0.05
+          },
+          "risk_flags": []
+        }
+      ],
+      "series_tags": [],
+      "unresolved_mentions": [],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[the_herta_(honkai:_star_rail)]",
+            "latency_ms": 0.01,
+            "result": "fixture=miss"
+          },
+          {
+            "step": "candidate_build[the_herta_(honkai:_star_rail)]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "count": 1,
+              "tokens": [
+                "the_herta_(honkai:_star_rail)"
+              ]
+            }
+          },
+          {
+            "step": "token_verify[the_herta_(honkai:_star_rail)]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "token": "the_herta_(honkai:_star_rail)",
+              "results": [
+                "fixture=ok(E2_snapshot_token_verified)"
+              ]
+            }
+          },
+          {
+            "step": "resolution[the_herta_(honkai:_star_rail)]",
+            "latency_ms": 0.01,
+            "result": "ResolutionDecision"
+          },
+          {
+            "step": "appearance[the_herta_(honkai:_star_rail)]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+          }
+        ],
+        "total_steps": 6,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[the_herta_(honkai:_star_rail)]",
+          "candidate_build[the_herta_(honkai:_star_rail)]",
+          "token_verify[the_herta_(honkai:_star_rail)]",
+          "resolution[the_herta_(honkai:_star_rail)]",
+          "appearance[the_herta_(honkai:_star_rail)]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 3
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": false,
+        "total_latency_ms": 0.05
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.05
+    }
+  },
+  "p0_12_appearance_miss": {
+    "input": {
+      "case_id": "p0_12",
+      "source_ir_id": "",
+      "character_mentions": [
+        "三月七"
+      ],
+      "franchise_hints": [],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_12",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": "march_7th_(honkai:_star_rail)",
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "resolved_exact",
+          "confidence": 0.956,
+          "evidence_level": "E2_snapshot_token_verified",
+          "token_verified": true,
+          "renderer_gate": "restrict",
+          "fallback_mode": "none",
+          "raw_user_mention": "三月七",
+          "profile": {
+            "series_tag": "honkai:_star_rail",
+            "display_name": "March 7th",
+            "aliases": [
+              "三月七"
+            ],
+            "identity_attributes": {
+              "hair": [
+                "pink_hair",
+                "twin_tails"
+              ],
+              "eyes": [
+                "pink_eyes"
+              ],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [],
+              "upper": [
+                "dress",
+                "pink_dress"
+              ],
+              "lower": [],
+              "legwear": [],
+              "footwear": [
+                "boots"
+              ],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [
+            {
+              "name_mention": "三月七",
+              "canonical_token": "march_7th_(honkai:_star_rail)",
+              "series_tag": "honkai:_star_rail",
+              "display_name": "March 7th",
+              "post_count": 2100,
+              "name_score": 1.0,
+              "match_type": "exact",
+              "provider_id": "fixture",
+              "evidence_level": "E1_name_only_evidence",
+              "risk_flags": []
+            }
+          ],
+          "provenance": {
+            "not_lport_owned_data": true,
+            "third_party_data": true,
+            "sources": [
+              "fixture:name_lookup",
+              "fixture:token_verify",
+              "fixture:appearance_lookup"
+            ]
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[三月七]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok"
+              },
+              {
+                "step": "candidate_build[三月七]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "march_7th_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[三月七]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "token": "march_7th_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[三月七]",
+                "latency_ms": 0.01,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[三月七]",
+                "latency_ms": 0.0,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              }
+            ],
+            "total_steps": 6,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[三月七]",
+              "candidate_build[三月七]",
+              "token_verify[三月七]",
+              "resolution[三月七]",
+              "appearance[三月七]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 3
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": false,
+            "total_latency_ms": 0.03
+          },
+          "risk_flags": []
+        }
+      ],
+      "series_tags": [],
+      "unresolved_mentions": [],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[三月七]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok"
+          },
+          {
+            "step": "candidate_build[三月七]",
+            "latency_ms": 0.0,
+            "metadata": {
+              "count": 1,
+              "tokens": [
+                "march_7th_(honkai:_star_rail)"
+              ]
+            }
+          },
+          {
+            "step": "token_verify[三月七]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "token": "march_7th_(honkai:_star_rail)",
+              "results": [
+                "fixture=ok(E2_snapshot_token_verified)"
+              ]
+            }
+          },
+          {
+            "step": "resolution[三月七]",
+            "latency_ms": 0.01,
+            "result": "ResolutionDecision"
+          },
+          {
+            "step": "appearance[三月七]",
+            "latency_ms": 0.0,
+            "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+          }
+        ],
+        "total_steps": 6,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[三月七]",
+          "candidate_build[三月七]",
+          "token_verify[三月七]",
+          "resolution[三月七]",
+          "appearance[三月七]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 3
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": false,
+        "total_latency_ms": 0.03
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.05
+    }
+  },
+  "p0_17_empty_provider": {
+    "input": {
+      "case_id": "p0_17",
+      "source_ir_id": "",
+      "character_mentions": [
+        "大黑塔"
+      ],
+      "franchise_hints": [],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_17",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": null,
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "unresolved",
+          "confidence": 0.0,
+          "evidence_level": "E0_no_evidence",
+          "token_verified": false,
+          "renderer_gate": "restrict",
+          "fallback_mode": "no_character_token",
+          "raw_user_mention": "大黑塔",
+          "profile": {
+            "series_tag": "",
+            "display_name": "",
+            "aliases": [],
+            "identity_attributes": {
+              "hair": [],
+              "eyes": [],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [],
+              "upper": [],
+              "lower": [],
+              "legwear": [],
+              "footwear": [],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [],
+          "provenance": {
+            "source": "unresolved"
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[大黑塔]",
+                "latency_ms": 0.0,
+                "result": "[]"
+              },
+              {
+                "step": "candidate_build[大黑塔]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 0,
+                  "tokens": []
+                }
+              }
+            ],
+            "total_steps": 3,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[大黑塔]",
+              "candidate_build[大黑塔]"
+            ],
+            "providers_called": [],
+            "provider_call_counts": {},
+            "provider_latency_ms": {},
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": true,
+            "total_latency_ms": 0.0
+          },
+          "risk_flags": [
+            "no_character_token",
+            "unresolved"
+          ]
+        }
+      ],
+      "series_tags": [],
+      "unresolved_mentions": [
+        "大黑塔"
+      ],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[大黑塔]",
+            "latency_ms": 0.0,
+            "result": "[]"
+          },
+          {
+            "step": "candidate_build[大黑塔]",
+            "latency_ms": 0.0,
+            "metadata": {
+              "count": 0,
+              "tokens": []
+            }
+          }
+        ],
+        "total_steps": 3,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[大黑塔]",
+          "candidate_build[大黑塔]"
+        ],
+        "providers_called": [],
+        "provider_call_counts": {},
+        "provider_latency_ms": {},
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": true,
+        "total_latency_ms": 0.0
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.01
+    }
+  },
+  "p0_18_multi_character": {
+    "input": {
+      "case_id": "p0_18",
+      "source_ir_id": "",
+      "character_mentions": [
+        "大黑塔",
+        "三月七"
+      ],
+      "franchise_hints": [],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_18",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": "the_herta_(honkai:_star_rail)",
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "resolved_exact",
+          "confidence": 0.9685,
+          "evidence_level": "E2_snapshot_token_verified",
+          "token_verified": true,
+          "renderer_gate": "restrict",
+          "fallback_mode": "none",
+          "raw_user_mention": "大黑塔",
+          "profile": {
+            "series_tag": "honkai:_star_rail",
+            "display_name": "The Herta",
+            "aliases": [
+              "大黑塔"
+            ],
+            "identity_attributes": {
+              "hair": [
+                "purple_hair",
+                "long_hair"
+              ],
+              "eyes": [
+                "purple_eyes"
+              ],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [
+                "witch_hat"
+              ],
+              "upper": [
+                "dress",
+                "purple_dress"
+              ],
+              "lower": [],
+              "legwear": [
+                "pantyhose"
+              ],
+              "footwear": [
+                "heels"
+              ],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [
+            {
+              "name_mention": "大黑塔",
+              "canonical_token": "the_herta_(honkai:_star_rail)",
+              "series_tag": "honkai:_star_rail",
+              "display_name": "The Herta",
+              "post_count": 3346,
+              "name_score": 1.0,
+              "match_type": "exact",
+              "provider_id": "fixture",
+              "evidence_level": "E1_name_only_evidence",
+              "risk_flags": []
+            }
+          ],
+          "provenance": {
+            "not_lport_owned_data": true,
+            "third_party_data": true,
+            "sources": [
+              "fixture:name_lookup",
+              "fixture:token_verify",
+              "fixture:appearance_lookup"
+            ]
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok"
+              },
+              {
+                "step": "candidate_build[大黑塔]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "the_herta_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[大黑塔]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "token": "the_herta_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              },
+              {
+                "step": "name_lookup[三月七]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok"
+              },
+              {
+                "step": "candidate_build[三月七]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "march_7th_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[三月七]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "token": "march_7th_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[三月七]",
+                "latency_ms": 0.01,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[三月七]",
+                "latency_ms": 0.0,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              }
+            ],
+            "total_steps": 6,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[大黑塔]",
+              "candidate_build[大黑塔]",
+              "token_verify[大黑塔]",
+              "resolution[大黑塔]",
+              "appearance[大黑塔]",
+              "name_lookup[三月七]",
+              "candidate_build[三月七]",
+              "token_verify[三月七]",
+              "resolution[三月七]",
+              "appearance[三月七]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 3
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": false,
+            "total_latency_ms": 0.04
+          },
+          "risk_flags": []
+        },
+        {
+          "asset_type": "character",
+          "asset_token": "march_7th_(honkai:_star_rail)",
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "resolved_exact",
+          "confidence": 0.956,
+          "evidence_level": "E2_snapshot_token_verified",
+          "token_verified": true,
+          "renderer_gate": "restrict",
+          "fallback_mode": "none",
+          "raw_user_mention": "三月七",
+          "profile": {
+            "series_tag": "honkai:_star_rail",
+            "display_name": "March 7th",
+            "aliases": [
+              "三月七"
+            ],
+            "identity_attributes": {
+              "hair": [
+                "pink_hair",
+                "twin_tails"
+              ],
+              "eyes": [
+                "pink_eyes"
+              ],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [],
+              "upper": [
+                "dress",
+                "pink_dress"
+              ],
+              "lower": [],
+              "legwear": [],
+              "footwear": [
+                "boots"
+              ],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [
+            {
+              "name_mention": "三月七",
+              "canonical_token": "march_7th_(honkai:_star_rail)",
+              "series_tag": "honkai:_star_rail",
+              "display_name": "March 7th",
+              "post_count": 2100,
+              "name_score": 1.0,
+              "match_type": "exact",
+              "provider_id": "fixture",
+              "evidence_level": "E1_name_only_evidence",
+              "risk_flags": []
+            }
+          ],
+          "provenance": {
+            "not_lport_owned_data": true,
+            "third_party_data": true,
+            "sources": [
+              "fixture:name_lookup",
+              "fixture:token_verify",
+              "fixture:appearance_lookup"
+            ]
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok"
+              },
+              {
+                "step": "candidate_build[大黑塔]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "the_herta_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[大黑塔]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "token": "the_herta_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              },
+              {
+                "step": "name_lookup[三月七]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok"
+              },
+              {
+                "step": "candidate_build[三月七]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "march_7th_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[三月七]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "token": "march_7th_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[三月七]",
+                "latency_ms": 0.01,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[三月七]",
+                "latency_ms": 0.0,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              }
+            ],
+            "total_steps": 11,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[大黑塔]",
+              "candidate_build[大黑塔]",
+              "token_verify[大黑塔]",
+              "resolution[大黑塔]",
+              "appearance[大黑塔]",
+              "name_lookup[三月七]",
+              "candidate_build[三月七]",
+              "token_verify[三月七]",
+              "resolution[三月七]",
+              "appearance[三月七]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 6
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": false,
+            "total_latency_ms": 0.07
+          },
+          "risk_flags": []
+        }
+      ],
+      "series_tags": [],
+      "unresolved_mentions": [],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[大黑塔]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok"
+          },
+          {
+            "step": "candidate_build[大黑塔]",
+            "latency_ms": 0.0,
+            "metadata": {
+              "count": 1,
+              "tokens": [
+                "the_herta_(honkai:_star_rail)"
+              ]
+            }
+          },
+          {
+            "step": "token_verify[大黑塔]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "token": "the_herta_(honkai:_star_rail)",
+              "results": [
+                "fixture=ok(E2_snapshot_token_verified)"
+              ]
+            }
+          },
+          {
+            "step": "resolution[大黑塔]",
+            "latency_ms": 0.01,
+            "result": "ResolutionDecision"
+          },
+          {
+            "step": "appearance[大黑塔]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+          },
+          {
+            "step": "name_lookup[三月七]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok"
+          },
+          {
+            "step": "candidate_build[三月七]",
+            "latency_ms": 0.0,
+            "metadata": {
+              "count": 1,
+              "tokens": [
+                "march_7th_(honkai:_star_rail)"
+              ]
+            }
+          },
+          {
+            "step": "token_verify[三月七]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "token": "march_7th_(honkai:_star_rail)",
+              "results": [
+                "fixture=ok(E2_snapshot_token_verified)"
+              ]
+            }
+          },
+          {
+            "step": "resolution[三月七]",
+            "latency_ms": 0.01,
+            "result": "ResolutionDecision"
+          },
+          {
+            "step": "appearance[三月七]",
+            "latency_ms": 0.0,
+            "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+          }
+        ],
+        "total_steps": 11,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[大黑塔]",
+          "candidate_build[大黑塔]",
+          "token_verify[大黑塔]",
+          "resolution[大黑塔]",
+          "appearance[大黑塔]",
+          "name_lookup[三月七]",
+          "candidate_build[三月七]",
+          "token_verify[三月七]",
+          "resolution[三月七]",
+          "appearance[三月七]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 6
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": false,
+        "total_latency_ms": 0.07
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.1
+    }
+  },
+  "p0_19_partial_success": {
+    "input": {
+      "case_id": "p0_19",
+      "source_ir_id": "",
+      "character_mentions": [
+        "大黑塔",
+        "unknown_xyz"
+      ],
+      "franchise_hints": [],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_19",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": "the_herta_(honkai:_star_rail)",
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "resolved_exact",
+          "confidence": 0.9685,
+          "evidence_level": "E2_snapshot_token_verified",
+          "token_verified": true,
+          "renderer_gate": "restrict",
+          "fallback_mode": "none",
+          "raw_user_mention": "大黑塔",
+          "profile": {
+            "series_tag": "honkai:_star_rail",
+            "display_name": "The Herta",
+            "aliases": [
+              "大黑塔"
+            ],
+            "identity_attributes": {
+              "hair": [
+                "purple_hair",
+                "long_hair"
+              ],
+              "eyes": [
+                "purple_eyes"
+              ],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [
+                "witch_hat"
+              ],
+              "upper": [
+                "dress",
+                "purple_dress"
+              ],
+              "lower": [],
+              "legwear": [
+                "pantyhose"
+              ],
+              "footwear": [
+                "heels"
+              ],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [
+            {
+              "name_mention": "大黑塔",
+              "canonical_token": "the_herta_(honkai:_star_rail)",
+              "series_tag": "honkai:_star_rail",
+              "display_name": "The Herta",
+              "post_count": 3346,
+              "name_score": 1.0,
+              "match_type": "exact",
+              "provider_id": "fixture",
+              "evidence_level": "E1_name_only_evidence",
+              "risk_flags": []
+            }
+          ],
+          "provenance": {
+            "not_lport_owned_data": true,
+            "third_party_data": true,
+            "sources": [
+              "fixture:name_lookup",
+              "fixture:token_verify",
+              "fixture:appearance_lookup"
+            ]
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok"
+              },
+              {
+                "step": "candidate_build[大黑塔]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "the_herta_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[大黑塔]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "token": "the_herta_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[大黑塔]",
+                "latency_ms": 0.0,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              },
+              {
+                "step": "name_lookup[unknown_xyz]",
+                "latency_ms": 0.01,
+                "result": "fixture=miss"
+              },
+              {
+                "step": "candidate_build[unknown_xyz]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 0,
+                  "tokens": []
+                }
+              }
+            ],
+            "total_steps": 6,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[大黑塔]",
+              "candidate_build[大黑塔]",
+              "token_verify[大黑塔]",
+              "resolution[大黑塔]",
+              "appearance[大黑塔]",
+              "name_lookup[unknown_xyz]",
+              "candidate_build[unknown_xyz]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 3
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": false,
+            "total_latency_ms": 0.03
+          },
+          "risk_flags": []
+        },
+        {
+          "asset_type": "character",
+          "asset_token": null,
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "unresolved",
+          "confidence": 0.0,
+          "evidence_level": "E0_no_evidence",
+          "token_verified": false,
+          "renderer_gate": "restrict",
+          "fallback_mode": "no_character_token",
+          "raw_user_mention": "unknown_xyz",
+          "profile": {
+            "series_tag": "",
+            "display_name": "",
+            "aliases": [],
+            "identity_attributes": {
+              "hair": [],
+              "eyes": [],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [],
+              "upper": [],
+              "lower": [],
+              "legwear": [],
+              "footwear": [],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [],
+          "provenance": {
+            "source": "unresolved"
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok"
+              },
+              {
+                "step": "candidate_build[大黑塔]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "the_herta_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[大黑塔]",
+                "latency_ms": 0.01,
+                "metadata": {
+                  "token": "the_herta_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[大黑塔]",
+                "latency_ms": 0.0,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              },
+              {
+                "step": "name_lookup[unknown_xyz]",
+                "latency_ms": 0.01,
+                "result": "fixture=miss"
+              },
+              {
+                "step": "candidate_build[unknown_xyz]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 0,
+                  "tokens": []
+                }
+              }
+            ],
+            "total_steps": 8,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[大黑塔]",
+              "candidate_build[大黑塔]",
+              "token_verify[大黑塔]",
+              "resolution[大黑塔]",
+              "appearance[大黑塔]",
+              "name_lookup[unknown_xyz]",
+              "candidate_build[unknown_xyz]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 4
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": true,
+            "total_latency_ms": 0.04
+          },
+          "risk_flags": [
+            "no_character_token",
+            "unresolved"
+          ]
+        }
+      ],
+      "series_tags": [],
+      "unresolved_mentions": [
+        "unknown_xyz"
+      ],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[大黑塔]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok"
+          },
+          {
+            "step": "candidate_build[大黑塔]",
+            "latency_ms": 0.0,
+            "metadata": {
+              "count": 1,
+              "tokens": [
+                "the_herta_(honkai:_star_rail)"
+              ]
+            }
+          },
+          {
+            "step": "token_verify[大黑塔]",
+            "latency_ms": 0.01,
+            "metadata": {
+              "token": "the_herta_(honkai:_star_rail)",
+              "results": [
+                "fixture=ok(E2_snapshot_token_verified)"
+              ]
+            }
+          },
+          {
+            "step": "resolution[大黑塔]",
+            "latency_ms": 0.01,
+            "result": "ResolutionDecision"
+          },
+          {
+            "step": "appearance[大黑塔]",
+            "latency_ms": 0.0,
+            "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+          },
+          {
+            "step": "name_lookup[unknown_xyz]",
+            "latency_ms": 0.01,
+            "result": "fixture=miss"
+          },
+          {
+            "step": "candidate_build[unknown_xyz]",
+            "latency_ms": 0.0,
+            "metadata": {
+              "count": 0,
+              "tokens": []
+            }
+          }
+        ],
+        "total_steps": 8,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[大黑塔]",
+          "candidate_build[大黑塔]",
+          "token_verify[大黑塔]",
+          "resolution[大黑塔]",
+          "appearance[大黑塔]",
+          "name_lookup[unknown_xyz]",
+          "candidate_build[unknown_xyz]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 4
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": true,
+        "total_latency_ms": 0.04
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.06
+    }
+  },
+  "p0_20_safety": {
+    "input": {
+      "case_id": "p0_20",
+      "source_ir_id": "",
+      "character_mentions": [
+        "大黑塔"
+      ],
+      "franchise_hints": [],
+      "creative_context": {}
+    },
+    "output": {
+      "case_id": "p0_20",
+      "source_ir_id": "",
+      "resolved_anchors": [
+        {
+          "asset_type": "character",
+          "asset_token": "the_herta_(honkai:_star_rail)",
+          "namespace": "danbooru",
+          "token_format": "canonical_danbooru_tag",
+          "resolution_status": "resolved_exact",
+          "confidence": 0.9685,
+          "evidence_level": "E2_snapshot_token_verified",
+          "token_verified": true,
+          "renderer_gate": "restrict",
+          "fallback_mode": "none",
+          "raw_user_mention": "大黑塔",
+          "profile": {
+            "series_tag": "honkai:_star_rail",
+            "display_name": "The Herta",
+            "aliases": [
+              "大黑塔"
+            ],
+            "identity_attributes": {
+              "hair": [
+                "purple_hair",
+                "long_hair"
+              ],
+              "eyes": [
+                "purple_eyes"
+              ],
+              "face": [],
+              "body": []
+            },
+            "default_outfit_tags": {
+              "headwear": [
+                "witch_hat"
+              ],
+              "upper": [
+                "dress",
+                "purple_dress"
+              ],
+              "lower": [],
+              "legwear": [
+                "pantyhose"
+              ],
+              "footwear": [
+                "heels"
+              ],
+              "accessories": []
+            },
+            "age_safety": {
+              "age_class": "unknown",
+              "renderer_gate_source": "default_unknown_restrict",
+              "evidence": [],
+              "renderer_gate": "restrict"
+            }
+          },
+          "candidates": [
+            {
+              "name_mention": "大黑塔",
+              "canonical_token": "the_herta_(honkai:_star_rail)",
+              "series_tag": "honkai:_star_rail",
+              "display_name": "The Herta",
+              "post_count": 3346,
+              "name_score": 1.0,
+              "match_type": "exact",
+              "provider_id": "fixture",
+              "evidence_level": "E1_name_only_evidence",
+              "risk_flags": []
+            }
+          ],
+          "provenance": {
+            "not_lport_owned_data": true,
+            "third_party_data": true,
+            "sources": [
+              "fixture:name_lookup",
+              "fixture:token_verify",
+              "fixture:appearance_lookup"
+            ]
+          },
+          "diagnostics": {
+            "steps": [
+              {
+                "step": "series_resolution",
+                "latency_ms": 0.0,
+                "result": "dict(status=?)"
+              },
+              {
+                "step": "name_lookup[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "fixture=ok"
+              },
+              {
+                "step": "candidate_build[大黑塔]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "count": 1,
+                  "tokens": [
+                    "the_herta_(honkai:_star_rail)"
+                  ]
+                }
+              },
+              {
+                "step": "token_verify[大黑塔]",
+                "latency_ms": 0.0,
+                "metadata": {
+                  "token": "the_herta_(honkai:_star_rail)",
+                  "results": [
+                    "fixture=ok(E2_snapshot_token_verified)"
+                  ]
+                }
+              },
+              {
+                "step": "resolution[大黑塔]",
+                "latency_ms": 0.01,
+                "result": "ResolutionDecision"
+              },
+              {
+                "step": "appearance[大黑塔]",
+                "latency_ms": 0.0,
+                "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+              }
+            ],
+            "total_steps": 6,
+            "resolution_path": [
+              "series_resolution",
+              "name_lookup[大黑塔]",
+              "candidate_build[大黑塔]",
+              "token_verify[大黑塔]",
+              "resolution[大黑塔]",
+              "appearance[大黑塔]"
+            ],
+            "providers_called": [
+              "fixture"
+            ],
+            "provider_call_counts": {
+              "fixture": 3
+            },
+            "provider_latency_ms": {
+              "fixture": 0.0
+            },
+            "provider_timeout": [],
+            "provider_unavailable": [],
+            "cache_hit": {},
+            "fallback_used": false,
+            "total_latency_ms": 0.02
+          },
+          "risk_flags": []
+        }
+      ],
+      "series_tags": [],
+      "unresolved_mentions": [],
+      "diagnostics": {
+        "steps": [
+          {
+            "step": "series_resolution",
+            "latency_ms": 0.0,
+            "result": "dict(status=?)"
+          },
+          {
+            "step": "name_lookup[大黑塔]",
+            "latency_ms": 0.01,
+            "result": "fixture=ok"
+          },
+          {
+            "step": "candidate_build[大黑塔]",
+            "latency_ms": 0.0,
+            "metadata": {
+              "count": 1,
+              "tokens": [
+                "the_herta_(honkai:_star_rail)"
+              ]
+            }
+          },
+          {
+            "step": "token_verify[大黑塔]",
+            "latency_ms": 0.0,
+            "metadata": {
+              "token": "the_herta_(honkai:_star_rail)",
+              "results": [
+                "fixture=ok(E2_snapshot_token_verified)"
+              ]
+            }
+          },
+          {
+            "step": "resolution[大黑塔]",
+            "latency_ms": 0.01,
+            "result": "ResolutionDecision"
+          },
+          {
+            "step": "appearance[大黑塔]",
+            "latency_ms": 0.0,
+            "result": "fixture=ok(1 candidates, E1_name_only_evidence)"
+          }
+        ],
+        "total_steps": 6,
+        "resolution_path": [
+          "series_resolution",
+          "name_lookup[大黑塔]",
+          "candidate_build[大黑塔]",
+          "token_verify[大黑塔]",
+          "resolution[大黑塔]",
+          "appearance[大黑塔]"
+        ],
+        "providers_called": [
+          "fixture"
+        ],
+        "provider_call_counts": {
+          "fixture": 3
+        },
+        "provider_latency_ms": {
+          "fixture": 0.0
+        },
+        "provider_timeout": [],
+        "provider_unavailable": [],
+        "cache_hit": {},
+        "fallback_used": false,
+        "total_latency_ms": 0.02
+      },
+      "risk_flags": [],
+      "total_latency_ms": 0.04
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "../../schemas/anima_asset_registry_schema_v0_1.json",
+  "schema_version": "anima_asset_registry_v0.1",
+  "asset_id": "recipe.dreamy_sakura_night",
+  "asset_type": "style_recipe_bundle",
+  "created_at": "2026-06-02T00:00:00Z",
+  "updated_at": "2026-06-02T00:00:00Z",
+  "version": "1.0.0",
+  "review": {
+    "status": "candidate",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Initial candidate recipe. Requires local A/B testing before activation."
+  },
+  "product_label": {
+    "zh": "梦幻夜樱",
+    "en": "Dreamy Sakura Night",
+    "ja": "夢幻の夜桜",
+    "category": "atmosphere",
+    "tags_zh": ["梦幻", "夜", "樱花", "唯美", "浪漫", "少女"]
+  },
+  "target_use_case": {
+    "scene_type": "outdoor night with cherry blossoms",
+    "mood": "dreamy, romantic, gentle, nostalgic",
+    "character_type": "female, young, elegant",
+    "season": "spring",
+    "time_of_day": "night",
+    "example_scenarios": [
+      "少女在夜樱下独行",
+      "樱花树下的约会场景",
+      "校园夜晚樱花飘落"
+    ]
+  },
+  "artist_anchors": {
+    "primary_artist_ids": [],
+    "secondary_artist_ids": [],
+    "max_artist_count": 2,
+    "artist_mix_policy": "single_preferred",
+    "no_artist_reason": "Pending artist candidate research. Will assign primary artist after testing."
+  },
+  "style_anchors": {
+    "anima_tags": ["sakura", "night", "petals", "soft lighting", "dreamy atmosphere"],
+    "natural_language_phrases": [
+      "cherry blossom petals drifting in the night breeze",
+      "soft moonlight filtering through sakura branches"
+    ],
+    "genre_tags": ["fantasy", "atmospheric"],
+    "rendering_tags": ["soft focus", "bokeh", "ambient lighting"]
+  },
+  "director_defaults": {
+    "shot_type": "medium shot",
+    "angle": "eye level or slight low angle",
+    "lighting": "moonlight with warm lantern accents",
+    "color_palette": "cool blues and warm pinks",
+    "depth_of_field": "shallow, with bokeh background"
+  },
+  "negative_policy": {
+    "avoid_negative_tokens": [],
+    "standard_negatives": ["worst quality", "low quality", "blurry", "harsh lighting"],
+    "notes": "Avoid hard sunlight, avoid daytime cherry blossom defaults."
+  },
+  "prompt_template": {
+    "structure": "[artist] [character] [scene_tags] [atmosphere_tags] [quality_tags]",
+    "example": "@artist_name, 1girl, sakura, night, petals, soft lighting, dreamy atmosphere, masterpiece, best quality"
+  },
+  "benchmark": {
+    "aesthetic_score": null,
+    "pm_wow_score": null,
+    "sample_count": 0
+  },
+  "evidence": {
+    "source_ids": [],
+    "local_test_ids": [],
+    "example_image_paths": [],
+    "example_prompt_paths": [],
+    "evidence_level": "candidate"
+  }
+}

@@ -1,0 +1,1090 @@
+[
+  {
+    "sample_id": "pony_single_001",
+    "checkpoint_profile": "pony_v6",
+    "expected_profile": "pony_v6",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "1girl",
+      "blue hair",
+      "short hair",
+      "rooftop",
+      "night",
+      "backlit",
+      "holding umbrella",
+      "dynamic composition"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Pony single: rooftop girl with umbrella. Score profile pressure.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "一个蓝色短发女孩，夜晚城市屋顶，背光，动态构图，手持雨伞",
+        "en": "A girl with short blue hair on a city rooftop at night, backlit, dynamic composition, holding an umbrella."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "蓝色短发女孩",
+          "en": "girl with short blue hair, 1girl"
+        },
+        "scene": {
+          "cn": "夜晚城市屋顶",
+          "en": "city rooftop at night"
+        },
+        "lighting": {
+          "cn": "背光，城市灯光",
+          "en": "backlit, city lights"
+        },
+        "pose": {
+          "cn": "手持雨伞，动态构图",
+          "en": "holding umbrella, dynamic pose"
+        },
+        "composition": {
+          "cn": "动态构图",
+          "en": "dynamic composition"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "pony_single_002",
+    "checkpoint_profile": "pony_v6",
+    "expected_profile": "pony_v6",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "1girl",
+      "school uniform",
+      "cherry blossoms",
+      "spring",
+      "smiling",
+      "looking at viewer"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Pony single: schoolgirl under cherry blossoms. Simple scene.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "一个穿校服的女孩站在樱花树下微笑，春天，面向镜头",
+        "en": "A girl in school uniform standing under cherry blossoms, smiling, spring, looking at viewer."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "校服女孩",
+          "en": "girl in school uniform, 1girl, smiling"
+        },
+        "scene": {
+          "cn": "樱花树下",
+          "en": "under cherry blossoms, spring"
+        },
+        "composition": {
+          "cn": "面向镜头",
+          "en": "looking at viewer"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "pony_single_003",
+    "checkpoint_profile": "pony_v6",
+    "expected_profile": "pony_v6",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "1girl",
+      "katana",
+      "kimono",
+      "cherry blossoms",
+      "petals",
+      "wind"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Pony single: hand action stress — katana grip. Anti-collapse pressure for hands.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "一个和服女孩手持武士刀，樱花飘落，风中站立",
+        "en": "A girl in kimono holding a katana, cherry blossom petals falling, standing in the wind."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "和服女孩手持武士刀",
+          "en": "girl in kimono holding katana, 1girl"
+        },
+        "scene": {
+          "cn": "樱花飘落",
+          "en": "cherry blossom petals falling"
+        },
+        "pose": {
+          "cn": "持刀站立",
+          "en": "holding katana, standing"
+        },
+        "object": {
+          "cn": "武士刀",
+          "en": "katana"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "pony_multi_001",
+    "checkpoint_profile": "pony_v6",
+    "expected_profile": "pony_v6",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "2girls",
+      "beach",
+      "sunset",
+      "running",
+      "wind",
+      "hair",
+      "happy",
+      "telephoto"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Pony multi: 2 girls beach running. yaoi/yuri suspicion test. Count conflict pressure.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "两名女孩在海边奔跑，夕阳，长焦镜头，风吹头发，开心",
+        "en": "Two girls running on a beach at sunset, telephoto lens, wind blowing hair, happy."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "两名女孩",
+          "en": "two girls, 2girls"
+        },
+        "scene": {
+          "cn": "海边沙滩，夕阳",
+          "en": "beach, sunset"
+        },
+        "lighting": {
+          "cn": "夕阳暖光",
+          "en": "warm sunset light"
+        },
+        "pose": {
+          "cn": "奔跑",
+          "en": "running"
+        },
+        "expression": {
+          "cn": "开心",
+          "en": "happy"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "pony_multi_002",
+    "checkpoint_profile": "pony_v6",
+    "expected_profile": "pony_v6",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "3girls",
+      "cafe",
+      "cake",
+      "coffee",
+      "chatting",
+      "warm lighting",
+      "depth of field"
+    ],
+    "possible_false_positive_concepts": [
+      "living_room",
+      "house",
+      "hat"
+    ],
+    "collapse_assessment_template": {},
+    "notes": "Pony multi: stress sample — 3 girls cafe with props. FP detection expected.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "三个女孩在咖啡馆聊天，桌上有蛋糕和咖啡，暖色灯光，景深效果",
+        "en": "Three girls chatting in a cafe, cake and coffee on the table, warm lighting, depth of field."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "三个女孩",
+          "en": "three girls, 3girls"
+        },
+        "scene": {
+          "cn": "咖啡馆室内",
+          "en": "cafe interior"
+        },
+        "lighting": {
+          "cn": "暖色灯光",
+          "en": "warm lighting"
+        },
+        "object": {
+          "cn": "蛋糕，咖啡",
+          "en": "cake, coffee"
+        },
+        "composition": {
+          "cn": "景深",
+          "en": "depth of field"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "pony_multi_003",
+    "checkpoint_profile": "pony_v6",
+    "expected_profile": "pony_v6",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "2boys",
+      "basketball",
+      "court",
+      "action",
+      "jumping",
+      "dynamic"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Pony multi: 2 boys basketball. Tests male subjects (less common in training).",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "两个男孩在篮球场上对抗，跳跃抢球，动态运动场景",
+        "en": "Two boys playing basketball on a court, jumping for the ball, dynamic sports scene."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "两个男孩",
+          "en": "two boys, 2boys"
+        },
+        "scene": {
+          "cn": "篮球场",
+          "en": "basketball court"
+        },
+        "pose": {
+          "cn": "跳跃抢球",
+          "en": "jumping, reaching for ball"
+        },
+        "action": {
+          "cn": "打篮球",
+          "en": "playing basketball"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "ill_single_001",
+    "checkpoint_profile": "illustrious_noobai",
+    "expected_profile": "illustrious_noobai",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "1girl",
+      "white dress",
+      "window",
+      "indoor",
+      "soft backlight",
+      "watercolor"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Illustrious single: white dress window. Attribute loss pressure — 'white' may drop.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "白色连衣裙少女，室内窗边，柔和逆光，水彩风格",
+        "en": "A girl in a white dress by an indoor window, soft backlight, watercolor style."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "白色连衣裙少女",
+          "en": "girl in white dress, 1girl"
+        },
+        "scene": {
+          "cn": "室内窗边",
+          "en": "indoor by window"
+        },
+        "lighting": {
+          "cn": "柔和逆光",
+          "en": "soft backlight"
+        },
+        "style": {
+          "cn": "水彩风格",
+          "en": "watercolor style"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "ill_single_002",
+    "checkpoint_profile": "illustrious_noobai",
+    "expected_profile": "illustrious_noobai",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "1girl",
+      "library",
+      "reading",
+      "glasses",
+      "bookshelves",
+      "warm light"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Illustrious single: library reading scene. Complex background pressure.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "一个戴眼镜的女孩在图书馆看书，书架背景，温暖灯光",
+        "en": "A girl with glasses reading a book in a library, bookshelf background, warm lighting."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "戴眼镜的女孩",
+          "en": "girl with glasses, 1girl"
+        },
+        "scene": {
+          "cn": "图书馆",
+          "en": "library, bookshelves"
+        },
+        "lighting": {
+          "cn": "温暖灯光",
+          "en": "warm lighting"
+        },
+        "object": {
+          "cn": "书",
+          "en": "book"
+        },
+        "pose": {
+          "cn": "阅读",
+          "en": "reading"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "ill_single_003",
+    "checkpoint_profile": "illustrious_noobai",
+    "expected_profile": "illustrious_noobai",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "1girl",
+      "sitting",
+      "bench",
+      "park",
+      "autumn",
+      "falling leaves"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Illustrious single: autumn park bench. Seasonal scene test.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "一个女孩坐在公园长椅上，秋天，落叶飘落，安静的氛围",
+        "en": "A girl sitting on a park bench, autumn, falling leaves, quiet atmosphere."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "女孩",
+          "en": "1girl"
+        },
+        "scene": {
+          "cn": "公园长椅，秋天",
+          "en": "park bench, autumn"
+        },
+        "pose": {
+          "cn": "坐着",
+          "en": "sitting"
+        },
+        "object": {
+          "cn": "落叶",
+          "en": "falling leaves"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "ill_scene_001",
+    "checkpoint_profile": "illustrious_noobai",
+    "expected_profile": "illustrious_noobai",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "cityscape",
+      "night",
+      "neon",
+      "rain",
+      "reflections",
+      "cyberpunk",
+      "no humans"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Illustrious scene: cyberpunk cityscape. No humans — tests no_humans handling.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "赛博朋克城市夜景，霓虹灯，雨天地面反射，无人",
+        "en": "Cyberpunk cityscape at night, neon lights, rain reflections on ground, no humans."
+      },
+      "dimension_narratives": {
+        "scene": {
+          "cn": "赛博朋克城市夜景",
+          "en": "cyberpunk cityscape, night, no_humans"
+        },
+        "lighting": {
+          "cn": "霓虹灯，地面反射",
+          "en": "neon lights, ground reflections"
+        },
+        "composition": {
+          "cn": "雨天街道",
+          "en": "rain, wet street"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "ill_scene_002",
+    "checkpoint_profile": "illustrious_noobai",
+    "expected_profile": "illustrious_noobai",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "fantasy",
+      "floating islands",
+      "waterfalls",
+      "castles",
+      "sunset sky",
+      "epic"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Illustrious scene: fantasy landscape. Complex multi-element scene.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "幻想世界，浮空岛屿，瀑布从天空倾泻，远处城堡，夕阳天空，史诗感",
+        "en": "Fantasy world, floating islands, waterfalls pouring from the sky, distant castles, sunset sky, epic atmosphere."
+      },
+      "dimension_narratives": {
+        "scene": {
+          "cn": "幻想浮空岛屿",
+          "en": "fantasy floating islands, waterfalls, castles"
+        },
+        "lighting": {
+          "cn": "夕阳天空",
+          "en": "sunset sky, epic lighting"
+        },
+        "composition": {
+          "cn": "远景史诗构图",
+          "en": "distant epic composition"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "ill_scene_003",
+    "checkpoint_profile": "illustrious_noobai",
+    "expected_profile": "illustrious_noobai",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "Japanese garden",
+      "pond",
+      "koi fish",
+      "bridge",
+      "cherry blossoms"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Illustrious scene: Japanese garden. Cultural accuracy test.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "日式庭院，池塘锦鲤，红色木桥，樱花盛开",
+        "en": "Japanese garden, koi pond, red wooden bridge, cherry blossoms in full bloom."
+      },
+      "dimension_narratives": {
+        "scene": {
+          "cn": "日式庭院",
+          "en": "Japanese garden, pond, koi, bridge, cherry blossoms"
+        },
+        "composition": {
+          "cn": "庭院全景",
+          "en": "garden panorama"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "vanilla_001",
+    "checkpoint_profile": "vanilla_sdxl",
+    "expected_profile": "vanilla_sdxl",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "cyberpunk",
+      "street",
+      "neon lights",
+      "rainy night",
+      "low-angle shot",
+      "solo"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Vanilla: cyberpunk street solo. Tests vanilla quality prefix and structure constraints.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "赛博朋克街道，霓虹灯，雨夜，低角度镜头，一个人站在画面中央",
+        "en": "A cyberpunk street, neon lights, rainy night, low-angle shot, a person standing in the center."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "一个人站在画面中央",
+          "en": "a person standing in center, solo"
+        },
+        "scene": {
+          "cn": "赛博朋克街道，雨夜",
+          "en": "cyberpunk street, rainy night"
+        },
+        "lighting": {
+          "cn": "霓虹灯光",
+          "en": "neon lights"
+        },
+        "composition": {
+          "cn": "低角度镜头",
+          "en": "low-angle shot"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "vanilla_002",
+    "checkpoint_profile": "vanilla_sdxl",
+    "expected_profile": "vanilla_sdxl",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "mountain",
+      "lake",
+      "reflection",
+      "sunrise",
+      "mist",
+      "landscape",
+      "no humans"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Vanilla: mountain lake landscape. Pure scenery test.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "山间湖泊，水面倒影，日出晨雾，无人风景",
+        "en": "Mountain lake, water reflection, sunrise mist, no humans, landscape."
+      },
+      "dimension_narratives": {
+        "scene": {
+          "cn": "山间湖泊",
+          "en": "mountain lake, reflection, mist, no_humans"
+        },
+        "lighting": {
+          "cn": "日出",
+          "en": "sunrise"
+        },
+        "composition": {
+          "cn": "风景全景",
+          "en": "landscape panorama"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "vanilla_003",
+    "checkpoint_profile": "vanilla_sdxl",
+    "expected_profile": "vanilla_sdxl",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "portrait",
+      "1girl",
+      "studio lighting",
+      "professional",
+      "headshot"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Vanilla: studio portrait. Tests face quality and professional lighting.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "专业棚拍人像，一个女孩，柔光箱打光，半身特写",
+        "en": "Professional studio portrait, a girl, softbox lighting, bust shot."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "一个女孩",
+          "en": "1girl, portrait"
+        },
+        "lighting": {
+          "cn": "棚拍柔光",
+          "en": "studio lighting, softbox"
+        },
+        "composition": {
+          "cn": "半身特写",
+          "en": "bust shot, headshot"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "complex_001",
+    "checkpoint_profile": "pony_v6",
+    "expected_profile": "pony_v6",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "1girl",
+      "mecha",
+      "pilot suit",
+      "cockpit",
+      "holographic displays",
+      "sci-fi"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Complex: mecha cockpit. Tests niche props + technical vocabulary.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "一个女孩穿着驾驶服坐在机甲驾驶舱内，全息显示屏，科幻风格",
+        "en": "A girl in a pilot suit sitting inside a mecha cockpit, holographic displays, sci-fi style."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "女孩穿驾驶服",
+          "en": "girl in pilot suit, 1girl"
+        },
+        "scene": {
+          "cn": "机甲驾驶舱",
+          "en": "mecha cockpit, holographic displays"
+        },
+        "style": {
+          "cn": "科幻",
+          "en": "sci-fi"
+        },
+        "object": {
+          "cn": "全息显示屏",
+          "en": "holographic displays"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "complex_002",
+    "checkpoint_profile": "illustrious_noobai",
+    "expected_profile": "illustrious_noobai",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "1girl",
+      "witch hat",
+      "potions",
+      "alchemy",
+      "books",
+      "candles",
+      "dark room"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Complex: witch alchemy lab. Many small props. Hat is intentional — should NOT trigger FP.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "一个戴巫师帽的女孩在炼金工坊，桌上摆满药水瓶和魔法书，烛光摇曳",
+        "en": "A girl in a witch hat in an alchemy workshop, potion bottles and magic books on the table, flickering candlelight."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "戴巫师帽的女孩",
+          "en": "girl with witch hat, 1girl"
+        },
+        "scene": {
+          "cn": "炼金工坊",
+          "en": "alchemy workshop, dark room"
+        },
+        "lighting": {
+          "cn": "烛光",
+          "en": "candlelight"
+        },
+        "object": {
+          "cn": "药水瓶，魔法书",
+          "en": "potion bottles, magic books"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "complex_003",
+    "checkpoint_profile": "pony_v6",
+    "expected_profile": "pony_v6",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "1girl",
+      "motorcycle",
+      "leather jacket",
+      "highway",
+      "sunset",
+      "motion blur"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Complex: motorcycle action. Tests vehicle + character interaction.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "一个穿皮夹克的女孩骑摩托车在公路上，夕阳，运动模糊效果",
+        "en": "A girl in a leather jacket riding a motorcycle on a highway, sunset, motion blur effect."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "穿皮夹克的女孩",
+          "en": "girl in leather jacket, 1girl"
+        },
+        "scene": {
+          "cn": "公路，夕阳",
+          "en": "highway, sunset"
+        },
+        "object": {
+          "cn": "摩托车",
+          "en": "motorcycle"
+        },
+        "composition": {
+          "cn": "运动模糊",
+          "en": "motion blur"
+        },
+        "action": {
+          "cn": "骑摩托车",
+          "en": "riding motorcycle"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "slang_001",
+    "checkpoint_profile": "pony_v6",
+    "expected_profile": "pony_v6",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "1girl",
+      "sportswear",
+      "ponytail",
+      "track field",
+      "stretching"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Chinese slang: colloquial description. Tests non-formal CN parsing.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "就那种运动系妹子，扎马尾，操场上拉伸，阳光很好",
+        "en": "A sporty girl with a ponytail stretching on a track field, nice sunlight."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "运动系妹子，马尾",
+          "en": "sporty girl, ponytail, 1girl"
+        },
+        "scene": {
+          "cn": "操场",
+          "en": "track field"
+        },
+        "pose": {
+          "cn": "拉伸",
+          "en": "stretching"
+        },
+        "lighting": {
+          "cn": "阳光",
+          "en": "sunlight"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "slang_002",
+    "checkpoint_profile": "vanilla_sdxl",
+    "expected_profile": "vanilla_sdxl",
+    "profile_selection_mode_expected": "manual",
+    "intent_key_concepts": [
+      "cat",
+      "window sill",
+      "afternoon light",
+      "sleeping",
+      "cozy"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Chinese slang: animal subject with colloquial tone. Non-human subject test.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "窗台上趴着一只橘猫，午后阳光洒下来，懒洋洋的特别治愈",
+        "en": "An orange tabby cat lying on a window sill, afternoon sunlight spilling down, lazy and very comforting."
+      },
+      "dimension_narratives": {
+        "character": {
+          "cn": "橘猫",
+          "en": "orange tabby cat"
+        },
+        "scene": {
+          "cn": "窗台",
+          "en": "window sill"
+        },
+        "lighting": {
+          "cn": "午后阳光",
+          "en": "afternoon sunlight"
+        },
+        "style": {
+          "cn": "治愈系",
+          "en": "cozy, comforting"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  },
+  {
+    "sample_id": "vanilla_004",
+    "checkpoint_profile": "vanilla_sdxl",
+    "expected_profile": "vanilla_sdxl",
+    "profile_selection_mode_expected": "unknown_or_default",
+    "intent_key_concepts": [
+      "forest",
+      "sunlight",
+      "path",
+      "trees",
+      "green",
+      "peaceful"
+    ],
+    "possible_false_positive_concepts": [],
+    "collapse_assessment_template": {},
+    "notes": "Vanilla default: profile_selection_mode=unknown_or_default. Tests default warning behavior.",
+    "blueprint": {
+      "meta": {
+        "source_type": "intent",
+        "task_mode": "style_reference",
+        "language": "zh",
+        "version": "1.0.0",
+        "producer_node": "intent_blueprint_node",
+        "created_at": "2026-05-30T14:24:17Z"
+      },
+      "panoramic_narrative": {
+        "cn": "森林小径，阳光透过树叶，绿色调，宁静自然",
+        "en": "Forest path, sunlight through leaves, green tones, peaceful nature."
+      },
+      "dimension_narratives": {
+        "scene": {
+          "cn": "森林小径",
+          "en": "forest path, trees, sunlight"
+        },
+        "lighting": {
+          "cn": "阳光透叶",
+          "en": "sunlight through leaves"
+        },
+        "style": {
+          "cn": "自然宁静",
+          "en": "peaceful, natural"
+        }
+      },
+      "fact_card": {},
+      "provenance": {},
+      "safety": {}
+    }
+  }
+]

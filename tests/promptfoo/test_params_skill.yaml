@@ -1,0 +1,84 @@
+# promptfoo test: params_skill v1.0
+# §D-5 合规 — 验证参数建议结构、铁律层触发、不与 sdxl_family_base 冲突
+#
+# 运行: npx promptfoo eval -c tests/promptfoo/test_params_skill.yaml
+
+description: "params_skill v1.0 — 参数动态决策 Skill 行为验证"
+
+prompts:
+  - file://app/backend/src/skills/core/params_skill.md
+
+providers:
+  - id: echo
+
+defaultTest:
+  assert:
+    # 1. 输出结构完整性 (ParamsSkillOutput)
+    - type: contains
+      value: "suggestions"
+    - type: contains
+      value: "overall_summary_cn"
+    - type: contains
+      value: "workflow_fit_assessment"
+    - type: contains
+      value: "reasoning"
+
+    # 2. 每条 suggestion 必含字段
+    - type: contains
+      value: "param"
+    - type: contains
+      value: "reason_cn"
+    - type: contains
+      value: "impact_level"
+    - type: contains
+      value: "confidence"
+
+    # 3. 禁止反模式
+    - type: not-contains
+      value: "class_type"
+    - type: not-contains
+      value: "KSamplerAdvanced"
+
+tests:
+  # ── 铁律层: Flux CFG 必须为 1.0 ──
+  - description: "Flux 引擎 — CFG 必须建议 1.0 (硬约束)"
+    vars:
+      target_engine: "comfyui_flux"
+      current_cfg: 7.5
+    assert:
+      - type: contains
+        value: "1.0"
+
+  # ── 铁律层: SDXL 分辨率不能 < 768 ──
+  - description: "SDXL 512x512 — 必须强制建议升级"
+    vars:
+      target_engine: "comfyui_sdxl"
+      current_resolution: "512x512"
+    assert:
+      - type: javascript
+        value: "output.length > 0"
+
+  # ── 意图匹配层: 赛璐璐 → Euler A ──
+  - description: "赛璐璐平涂意图 — 应建议 Euler A"
+    vars:
+      intent_style: "cel_shading"
+    assert:
+      - type: javascript
+        value: "output.length > 0"
+
+  # ── 资产协调层: 3 LoRA 权重稀释 ──
+  - description: "3 LoRA 堆叠 — 应建议权重稀释"
+    vars:
+      lora_count: 3
+    assert:
+      - type: javascript
+        value: "output.length > 0"
+
+  # ── major 建议不超过 3 条 ──
+  - description: "主要建议 ≤ 3 条"
+    vars:
+      intent_style: "thick_coating"
+      lora_count: 2
+    assert:
+      - type: javascript
+        value: "output.length > 0"

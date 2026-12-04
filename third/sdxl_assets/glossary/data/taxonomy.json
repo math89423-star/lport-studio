@@ -1,0 +1,506 @@
+{
+  "schema_version": "v1",
+  "description": "SDXL Tag Glossary 封闭分类体系。填词条时 category/subcategory 只能从此表选取，不满足时改表，不许就地造值。",
+  "categories": {
+    "character": {
+      "label": "身份/角色锚点",
+      "label_zh": "身份/角色锚点",
+      "subcategories": {
+        "subject_count": {
+          "label": "主体数量",
+          "label_zh": "主体数量",
+          "description": "画面中的人物计数锚点: 1girl, 2boys, solo, multiple girls 等"
+        },
+        "identity": {
+          "label": "具名身份",
+          "label_zh": "具名身份",
+          "description": "具名角色/IP身份，如 hatsune_miku。注意: 具名角色主要由 LoRA trigger 管线处理，此分类仅在无 LoRA 时作为弱参考"
+        },
+        "species": {
+          "label": "种族/物种",
+          "label_zh": "种族/物种",
+          "description": "非人种族或亚人类型: elf, catgirl, robot, kitsune, mermaid 等"
+        },
+        "role": {
+          "label": "社会角色/职业",
+          "label_zh": "社会角色/职业",
+          "description": "社会身份或职业: maid, knight, idol, doctor, teacher, student 等"
+        },
+        "age_group": {
+          "label": "年龄组",
+          "label_zh": "年龄组",
+          "description": "年龄阶段: child, loli, shota, teenager, adult, mature, elder 等"
+        },
+        "gender": {
+          "label": "性别/性别表达",
+          "label_zh": "性别/性别表达",
+          "description": "性别标识: male, female, otoko_no_ko, crossdressing, futanari 等"
+        },
+        "franchise": {
+          "label": "作品/IP/系列",
+          "label_zh": "作品/IP/系列",
+          "description": "作品、系列、版权来源、IP来源标签，重点覆盖二次元二创高频抽卡手游/服务型游戏 IP: genshin_impact, honkai:_star_rail, honkai_impact_3rd, zenless_zone_zero, wuthering_waves, punishing:_gray_raven, arknights, blue_archive, azur_lane, nikke 等。该类标签用于作品世界观、角色来源和二创检索锚点，不等同于具名角色；是否进入 core 需谨慎，建议优先作为 IP anchor 维护。"
+        },
+        "relationship": {
+          "label": "角色关系",
+          "label_zh": "角色关系",
+          "description": "角色之间的社会/情感关系: couple(情侣), brother_and_sister(兄妹/姐弟), brothers(兄弟), sisters(姐妹), twins(双胞胎), father_and_son(父子), mother_and_daughter(母女), parent_and_child(亲子), family(家人), lovers(恋人), harem(后宫), husband_and_wife(夫妻), master_and_servant(主仆), aunt_and_niece(姑侄) 等。与 pose/interaction 区分: interaction 是肢体互动动作(hug/holding_hands)，relationship 是角色之间的内在关系纽带"
+        }
+      }
+    },
+    "body": {
+      "label": "身体固有特征",
+      "label_zh": "身体固有特征",
+      "subcategories": {
+        "hair_color": {
+          "label": "发色",
+          "label_zh": "发色",
+          "description": "发色: blonde_hair, silver_hair, pink_hair, multicolored_hair 等"
+        },
+        "hair_length": {
+          "label": "发长",
+          "label_zh": "发长",
+          "description": "头发长度: long_hair, short_hair, medium_hair, very_long_hair 等"
+        },
+        "hair_style": {
+          "label": "发型",
+          "label_zh": "发型",
+          "description": "发型/发式: ponytail, twintails, braid, bun, ahoge, bangs, messy_hair 等"
+        },
+        "eye_color": {
+          "label": "瞳色",
+          "label_zh": "瞳色",
+          "description": "眼睛颜色: blue_eyes, red_eyes, heterochromia 等"
+        },
+        "eye_features": {
+          "label": "眼部特征",
+          "label_zh": "眼部特征",
+          "description": "眼睛形态/特征: slit_pupils, heart-shaped_pupils, glowing_eyes, empty_eyes, tsurime 等"
+        },
+        "skin": {
+          "label": "肤色/肤质/皮肤标记",
+          "label_zh": "肤色/肤质/皮肤标记",
+          "description": "肤色肤质及皮肤表面标记: pale_skin, dark_skin, tan, tanlines, shiny_skin, tattoo(纹身), scar(疤痕), body_freckles(身体雀斑) 等。皮肤标记类(tattoo/scar)明确归 skin——它们是皮肤上的永久或半永久性标记。面部雀斑→face，面部妆容→face"
+        },
+        "body_type": {
+          "label": "体型",
+          "label_zh": "体型",
+          "description": "体型轮廓: slender, curvy, muscular, petite, plump, tall, chibi 等"
+        },
+        "body_features": {
+          "label": "身体特征",
+          "label_zh": "身体特征",
+          "description": "非服饰的身体特征: pointy_ears, animal_ears, horns, wings, tail, collarbone, navel, armpits 等。注意: 皮肤标记类(tattoo/scar/freckles)归 skin，面部妆容归 face"
+        },
+        "face": {
+          "label": "面部特征/标记",
+          "label_zh": "面部特征/标记",
+          "description": "面部固有特征与标记: facial_mark, mole, freckles, stickers, decorations, face_stain 等。妆容归face_makeup，解剖部位归face_anatomy，胡须归facial_hair。"
+        },
+        "facial_hair": {
+          "label": "胡须/面部毛发",
+          "label_zh": "胡须/面部毛发",
+          "description": "胡须、髭、鬓角等面部毛发: beard, mustache, stubble, sideburns 等"
+        },
+        "face_anatomy": {
+          "label": "面部解剖部位",
+          "label_zh": "面部解剖部位",
+          "description": "面部独立解剖部位: nose, mouth, lips, teeth, ears 等。与face_makeup区分——此为部位本体非妆容。"
+        },
+        "face_makeup": {
+          "label": "面部妆容",
+          "label_zh": "面部妆容",
+          "description": "面部化妆/涂装: makeup, eyeliner, eyeshadow, lipstick, facepaint, blush 等。与face_anatomy区分——此为妆饰非部位。"
+        },
+        "face_piercing": {
+          "label": "面部穿孔",
+          "label_zh": "面部穿孔",
+          "description": "面部穿孔饰品: lip_piercing, eyebrow_piercing, face_piercing, barbell_piercing 等"
+        },
+        "face_injury": {
+          "label": "面部伤痕/包扎",
+          "label_zh": "面部伤痕/包扎",
+          "description": "面部伤痕、瘀伤、缝线、绷带、创可贴: bruise_on_face, bandage_on_face, bandaid_on_face, stitched_face 等"
+        }
+      }
+    },
+    "clothing": {
+      "label": "服饰",
+      "label_zh": "服饰",
+      "subcategories": {
+        "upper_body": {
+          "label": "上装",
+          "label_zh": "上装",
+          "description": "上半身穿着的单体衣物: shirt, blouse, tank_top, hoodie, sweater, jacket, vest, t-shirt 等"
+        },
+        "lower_body": {
+          "label": "下装",
+          "label_zh": "下装",
+          "description": "下半身穿着的单体衣物: pants, shorts, jeans, skirt, pleated_skirt 等"
+        },
+        "dress": {
+          "label": "连体/裙装",
+          "label_zh": "连体/裙装",
+          "description": "连身服装(独立于上下装): dress, china_dress, cheongsam, kimono, yukata, wedding_dress, sailor_dress 等"
+        },
+        "outerwear": {
+          "label": "外套",
+          "label_zh": "外套",
+          "description": "外搭/罩衫: coat, trench_coat, cape, cloak, cardigan, blazer, overcoat, poncho 等"
+        },
+        "suit": {
+          "label": "套装/正装",
+          "label_zh": "套装/正装",
+          "description": "西装、套装、制服式正装等成套正式着装: suit, tuxedo, pantsuit, blazer_set 等。与 uniform 区分: suit 为通用正式套装，uniform 有明确机构/组织/职业归属"
+        },
+        "legwear": {
+          "label": "腿袜",
+          "label_zh": "腿袜",
+          "description": "腿部穿着(袜子类): socks, thighhighs, stockings, pantyhose, fishnets, leg_garter 等"
+        },
+        "footwear": {
+          "label": "鞋履",
+          "label_zh": "鞋履",
+          "description": "鞋子: boots, heels, sandals, sneakers, loafers, mary_janes 等。barefoot 也归此类"
+        },
+        "headwear": {
+          "label": "头饰/头部穿戴",
+          "label_zh": "头饰/头部穿戴",
+          "description": "头部佩戴物: hat, beret, crown, helmet, hairband, hair_ribbon, hair_ornament, veil 等"
+        },
+        "underwear": {
+          "label": "内衣",
+          "label_zh": "内衣",
+          "description": "贴身衣物: panties, bra, lingerie, camisole, boxers, briefs, fundoshi 等"
+        },
+        "accessory": {
+          "label": "饰品/配饰",
+          "label_zh": "饰品/配饰",
+          "description": "服装之外的装饰配件: necklace, earrings, ring, bracelet, watch, choker, belt, scarf, bowtie, necktie, ribbon 等"
+        },
+        "swimwear": {
+          "label": "泳装",
+          "label_zh": "泳装",
+          "description": "泳装及其变体: swimsuit, bikini, one-piece_swimsuit, competition_swimsuit, school_swimsuit, micro_bikini, string_bikini, bikini_top, bikini_bottom 等"
+        },
+        "handwear": {
+          "label": "手部穿戴",
+          "label_zh": "手部穿戴",
+          "description": "手部、腕部、前臂相关穿戴: gloves, fingerless_gloves, elbow_gloves, bridal_gauntlets, wrist_cuffs, arm_warmers 等"
+        },
+        "sleeves": {
+          "label": "袖型/袖部特征",
+          "label_zh": "袖型/袖部特征",
+          "description": "袖长、袖型和袖部结构: long_sleeves, short_sleeves, sleeveless, detached_sleeves, puffy_sleeves, sleeves_past_wrists, wide_sleeves 等"
+        },
+        "garment_detail": {
+          "label": "服饰细节/构件",
+          "label_zh": "服饰细节/构件",
+          "description": "附着在衣物上的装饰元素、构件、辅料——描述衣物的局部特征而非整件衣物。buttons(纽扣)、frilled(褶边)、lace(蕾丝)、zipper(拉链)、pocket(口袋)、collar(衣领)、buckle(扣环)、bow(蝴蝶结装饰)、embroidery(刺绣)、hood(连衣帽)、ribbon_trim(缎带饰边) 等。三条边界:(1) vs accessory——配饰可独立穿脱(项链/手表/围巾)，garment_detail 不可独立存在;(2) vs sleeves——袖部相关归 sleeves，garment_detail 收袖子以外的其他构件;(3) vs pattern——纹样/印花图案归 pattern，garment_detail 收功能性/结构性构件"
+        },
+        "pattern": {
+          "label": "纹样/印花图案",
+          "label_zh": "纹样/印花图案",
+          "description": "服饰上的图案、纹样、印花: striped(条纹)、plaid(格子)、polka_dot(波点)、argyle(菱格纹)、animal_print(动物纹/豹纹斑马纹)、camouflage(迷彩)、floral_print(花卉印花)、checkered(棋盘格)、star_pattern(星星图案)、heart_pattern(爱心图案)、camo_print(迷彩印)、leopard_print(豹纹) 等。与 garment_detail 区分: pattern 是平面纹样/印花图案，garment_detail 是结构性的构件/辅料"
+        }
+      }
+    },
+    "pose": {
+      "label": "姿态与动作",
+      "label_zh": "姿态与动作",
+      "subcategories": {
+        "body_pose": {
+          "label": "身体姿态",
+          "label_zh": "身体姿态",
+          "description": "全身基本姿态: standing, sitting, lying, kneeling, crouching, on_back, on_stomach, all_fours, spread_legs, crossed_legs 等"
+        },
+        "gesture": {
+          "label": "手势/肢体手势",
+          "label_zh": "手势/肢体手势",
+          "description": "手部和肢体动作: hand_on_hip, peace_sign, thumbs_up, arms_crossed, arms_behind_back, hand_up, pointing, waving 等"
+        },
+        "action": {
+          "label": "一般动作",
+          "label_zh": "一般动作",
+          "description": "单人身体动作: running, walking, jumping, flying, holding, grabbing, reaching, adjusting_clothing 等。注意: 多人互动(hug/holding_hands)归 interaction"
+        },
+        "gaze": {
+          "label": "视线方向",
+          "label_zh": "视线方向",
+          "description": "视线/朝向: looking_at_viewer, looking_away, looking_back, looking_up, looking_down, eye_contact, closed_eyes 等"
+        }
+      }
+    },
+    "expression": {
+      "label": "表情情绪",
+      "label_zh": "表情情绪",
+      "subcategories": {
+        "emotion": {
+          "label": "情绪表情",
+          "label_zh": "情绪表情",
+          "description": "基础情绪: smile, angry, crying, sad, surprised, embarrassed, nervous, scared, expressionless, blush 等"
+        },
+        "mouth": {
+          "label": "嘴部表情",
+          "label_zh": "嘴部表情",
+          "description": "嘴部形态: open_mouth, closed_mouth, grin, pout, parted_lips, lip_bite, tongue_out 等"
+        },
+        "eye_expression": {
+          "label": "眼部表情",
+          "label_zh": "眼部表情",
+          "description": "眼部特定表情: half-closed_eyes, win, narrowed_eyes, rolling_eyes, heart-shaped_eyes, crying_with_eyes_open 等"
+        }
+      }
+    },
+    "composition": {
+      "label": "构图/取景",
+      "label_zh": "构图/取景",
+      "subcategories": {
+        "framing": {
+          "label": "取景范围",
+          "label_zh": "取景范围",
+          "description": "人物在画面中的截取范围: full_body, upper_body, cowboy_shot, close-up, portrait, headshot 等"
+        },
+        "camera_angle": {
+          "label": "视角/角度",
+          "label_zh": "视角/角度",
+          "description": "镜头视角: from_above, from_below, from_side, from_behind, dutch_angle, bird's_eye_view, worm's_eye_view 等"
+        },
+        "shot_type": {
+          "label": "镜头类型",
+          "label_zh": "镜头类型",
+          "description": "镜头/画面类型: wide_shot, panorama, split_screen, multiple_views, inset 等"
+        },
+        "focus": {
+          "label": "画面焦点",
+          "label_zh": "画面焦点",
+          "description": "画面聚焦方式: solo_focus, male_focus, female_focus, centered, rule_of_thirds, symmetrical_composition 等"
+        },
+        "viewpoint": {
+          "label": "视角/观看方式",
+          "label_zh": "视角/观看方式",
+          "description": "主观视角、观看方式: pov(主观视角)、profile(侧面像)、facing_viewer(面向观者)、from_selfie(自拍视角) 等。与 camera_angle 区分: camera_angle 是客观镜头角度(俯/仰/侧)，viewpoint 是观看主体/观看关系。注意: parody/comic/scan/dated/monochrome_border 等图像元数据标签不属于真·视角词——它们是关于图像本身的元信息而非观看方式，不应归此类"
+        },
+        "text": {
+          "label": "画面文字/符号",
+          "label_zh": "画面文字/符号",
+          "description": "图像中出现的文字、符号、标识、水印: chinese_text(中文文本)、english_text(英文文本)、copyright_notice(版权声明)、logo(标志)、watermark(水印)、signature(签名)、question_mark(问号)、musical_note(音符符号)、qr_code(二维码)、barcode(条形码)、episode_number(集数编号) 等。与 scene/setting_detail 区分: text 是画面上的平面文字/符号元素，setting_detail 是空间结构/陈设。与 object/prop 区分: 文字/符号本质上不是物件道具，而是图像载体上的信息层"
+        },
+        "censor": {
+          "label": "遮挡/审查",
+          "label_zh": "遮挡/审查",
+          "description": "画面中被刻意遮挡、模糊或以其他方式审查的内容: hair_censor(头发遮挡)、steam_censor(蒸汽遮挡)、light_censor(光线遮挡)、mosaic(马赛克)、pixelated(像素化遮挡)、black_bar(黑条遮挡)、white_bar(白条遮挡) 等。边界: 遮挡物是画面内的构图元素(头发/蒸汽/光线)，而非后期处理；mosaic/pixelated/black_bar 等后期审查标签也归此类"
+        }
+      }
+    },
+    "scene": {
+      "label": "场景环境",
+      "label_zh": "场景环境",
+      "subcategories": {
+        "location": {
+          "label": "地点/场所",
+          "label_zh": "地点/场所",
+          "description": "具体场景地点: bedroom, classroom, kitchen, city_street, forest, beach, rooftop, library, cafe, hospital, dungeon 等"
+        },
+        "background": {
+          "label": "背景样式",
+          "label_zh": "背景样式",
+          "description": "背景的视觉形态: simple_background, detailed_background, gradient_background, transparent_background, white_background 等"
+        },
+        "weather": {
+          "label": "天气",
+          "label_zh": "天气",
+          "description": "天气状况: rain, snow, fog, cloudy, thunderstorm, rainbow 等"
+        },
+        "time_of_day": {
+          "label": "时段",
+          "label_zh": "时段",
+          "description": "一天中的时间段: day, night, sunset, sunrise, twilight, dawn, dusk, blue_hour, golden_hour 等"
+        },
+        "setting_detail": {
+          "label": "环境陈设/氛围",
+          "label_zh": "环境陈设/氛围",
+          "description": "场景内的具体元素: window, door, mirror, bed, desk, bookshelf, stairs, graffiti, cobblestone 等。注意与 object.prop 的边界——此处侧重空间结构而非独立物件"
+        },
+        "indoor_outdoor": {
+          "label": "室内外属性",
+          "label_zh": "室内外属性",
+          "description": "场景的室内/室外属性: indoors, outdoors, outside, inside 等"
+        },
+        "event": {
+          "label": "事件/活动场景",
+          "label_zh": "事件/活动场景",
+          "description": "活动、节日、仪式或事件型场景: festival, party, wedding, concert, battle, ceremony, school_festival 等"
+        }
+      }
+    },
+    "lighting": {
+      "label": "光影",
+      "label_zh": "光影",
+      "subcategories": {
+        "natural_light": {
+          "label": "自然光源",
+          "label_zh": "自然光源",
+          "description": "自然光: sunlight, moonlight, starlight, firelight, candlelight 等"
+        },
+        "artificial_light": {
+          "label": "人工光源",
+          "label_zh": "人工光源",
+          "description": "人造光源: neon_lights, fluorescent, lamp, spotlight, stage_light, monitor_glow 等"
+        },
+        "light_quality": {
+          "label": "光质与明暗水平",
+          "label_zh": "光质与明暗水平",
+          "description": "光线质感与整体明暗水平: soft_lighting, harsh_lighting, rim_light, backlighting, dim_lighting, bright, dark, dim, cinematic_lighting, chiaroscuro, volumetric_lighting 等。整体明暗(dim/dark/bright/backlit)归此类，shadow 收的是阴影物体/投影而非整体光照状态"
+        },
+        "light_effect": {
+          "label": "光效",
+          "label_zh": "光效",
+          "description": "光学/光照效果: lens_flare, god_rays, bloom, sparkle, reflection, caustics, light_particles, dappled_light 等"
+        },
+        "shadow": {
+          "label": "阴影",
+          "label_zh": "阴影",
+          "description": "阴影相关: shadow, dark_shadow, ambient_occlusion, cast_shadow, silhouette 等"
+        }
+      }
+    },
+    "object": {
+      "label": "物件道具",
+      "label_zh": "物件道具",
+      "subcategories": {
+        "held_item": {
+          "label": "手持物",
+          "label_zh": "手持物",
+          "description": "角色手持物品——按物品功能本质归类优先于'是否手持': sword→weapon, guitar→instrument, phone→electronics。本类只收没有更专门小类可去的手持杂物: book, umbrella, cup, bag, pen, fan, letter, envelope, flower_bouquet 等。核心判据: 先查是否有专用小类(武器/乐器/电子/食物)，有则归专用类；无则归此"
+        },
+        "prop": {
+          "label": "场景道具",
+          "label_zh": "场景道具",
+          "description": "场景中非手持的独立物件: vase, clock, lamp, painting, cushion, bottle, plate 等"
+        },
+        "food": {
+          "label": "食物",
+          "label_zh": "食物",
+          "description": "食物饮品: rice, cake, ice_cream, coffee, tea, ramen, fruit, meat, bread 等"
+        },
+        "vehicle": {
+          "label": "载具",
+          "label_zh": "载具",
+          "description": "交通工具: car, bicycle, train, ship, airplane, motorcycle 等"
+        },
+        "nature_element": {
+          "label": "自然元素",
+          "label_zh": "自然元素",
+          "description": "独立于场景地点的自然物: flower, tree, water, rock, grass, cloud, leaf, petal 等"
+        },
+        "weapon": {
+          "label": "武器",
+          "label_zh": "武器",
+          "description": "武器/兵器: sword, katana, gun, rifle, bow, arrow, spear, shield, dagger, axe, scythe 等"
+        },
+        "instrument": {
+          "label": "乐器",
+          "label_zh": "乐器",
+          "description": "乐器: guitar, piano, violin, flute, drum, trumpet, microphone 等"
+        },
+        "electronics": {
+          "label": "电子设备",
+          "label_zh": "电子设备",
+          "description": "电子设备: phone, smartphone, laptop, tablet, monitor, tv, headphones, camera 等"
+        },
+        "animal": {
+          "label": "动物/生物",
+          "label_zh": "动物/生物",
+          "description": "画面中的动物、生物、宠物或昆虫: cat, dog, bird, fish, butterfly, rabbit, horse, dragon, animal, pet 等"
+        }
+      }
+    },
+    "style": {
+      "label": "画风/媒介",
+      "label_zh": "画风/媒介",
+      "subcategories": {
+        "art_medium": {
+          "label": "媒介",
+          "label_zh": "媒介",
+          "description": "艺术媒介: watercolor, oil_painting, sketch, 3d, photograph, digital_painting, ink, pencil 等"
+        },
+        "art_style": {
+          "label": "画风流派",
+          "label_zh": "画风流派",
+          "description": "画风/流派: anime_style, realistic, semi-realistic, chibi, pixel_art, manga_style, ukiyo-e 等"
+        },
+        "rendering": {
+          "label": "渲染/上色",
+          "label_zh": "渲染/上色",
+          "description": "着色渲染方式: cel_shading, flat_color, gradient_shading, thick_lines, thin_lines, no_lines 等"
+        },
+        "aesthetic": {
+          "label": "美学/世界观",
+          "label_zh": "美学/世界观",
+          "description": "美学体系/世界观: cyberpunk, steampunk, gothic, fantasy, sci-fi, kawaii, minimalist, baroque 等"
+        },
+        "color_palette": {
+          "label": "色彩调性",
+          "label_zh": "色彩调性",
+          "description": "色彩方案: vivid_colors, muted_colors, monochrome, greyscale, warm_colors, cool_colors, neon_palette, pastel_colors 等"
+        },
+        "theme": {
+          "description": "抽象主题/风格母题/文化元素 (如魔法、军事、中世纪、模因)",
+          "examples": [
+            "magic",
+            "military",
+            "medieval",
+            "meme",
+            "mind_control"
+          ]
+        }
+      }
+    },
+    "quality": {
+      "label": "质量词",
+      "label_zh": "质量词",
+      "subcategories": {
+        "quality_booster": {
+          "label": "质量提升",
+          "label_zh": "质量提升",
+          "description": "通用画质提升词: masterpiece, best_quality, highres, absurdres, 8k, hdr 等"
+        },
+        "detail_level": {
+          "label": "细节度",
+          "label_zh": "细节度",
+          "description": "细节描述: detailed, highly_detailed, intricate_details, sharp_focus, soft_focus 等"
+        },
+        "technical": {
+          "label": "技术/光学特征",
+          "label_zh": "技术/光学特征",
+          "description": "摄影/技术类特征: depth_of_field, bokeh, chromatic_aberration, motion_blur, film_grain, vignetting, lens_flare, long_exposure 等"
+        },
+        "quality_defect": {
+          "label": "质量缺陷",
+          "label_zh": "质量缺陷",
+          "description": "画质/图像质量缺陷词: blurry, lowres, pixelated, jpeg_artifacts, noise, grain, overexposed, underexposed 等。与 quality_booster 对称——booster 是正向拉升词, defect 是负向/缺陷描述词。注意与 NegativeBuilder 管线的边界: 此处收录的是可作为画面描述的缺陷概念(非 worst_quality 类纯负向过滤词)"
+        }
+      }
+    }
+  },
+  "tag_level_fields": {
+    "rating": {
+      "label": "内容分级",
+      "label_zh": "内容分级",
+      "description": "标签的内容适宜度分级。此字段横跨所有 category，不单独作为分类维度。retriever 可据此过滤。",
+      "values": [
+        "sfw",
+        "suggestive",
+        "explicit"
+      ]
+    }
+  },
+  "design_rules": [
+    "主分类唯一: 每个词条只有一个 category + subcategory。跨类关联靠 synonyms 和 retriever token 匹配解决。",
+    "负向词不进此表: worst_quality, bad_anatomy, extra_digits 等由 NegativeBuilder 管线管理，不在此分类体系内。",
+    "封闭枚举: 填词条时 category/subcategory 只能从此表选取。发现不满足的，回来改此表，不许就地造值。",
+    "具名角色不进 core: character.identity 主要由 LoRA trigger 管线处理，core tier 的词条聚焦于 body/clothing/pose/lighting/composition/quality。",
+    "表会长: v1 分类体系随填词过程迭代收敛，每次修改都是改表的动作，保持封闭性。"
+  ]
+}

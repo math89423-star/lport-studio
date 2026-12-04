@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lport.dev/contracts/safety_route.schema.json",
+  "title": "L-Port Safety Route Mapping",
+  "description": "danbooru_rating + nsfw_candidate + tag semantics → lport_safety_route + renderer_allowed 的映射规则表。此 schema 定义映射规则的结构，实际规则数据在 safety_route_map.yaml。",
+  "type": "object",
+  "required": ["schema_version", "mappings", "override_rules"],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "v1"
+    },
+    "description": {
+      "type": "string"
+    },
+    "mappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["danbooru_rating", "lport_safety_route", "renderer_allowed"],
+        "properties": {
+          "danbooru_rating": {
+            "type": "string",
+            "enum": ["safe", "sensitive", "questionable", "explicit", "unknown"]
+          },
+          "llm_nsfw_condition": {
+            "type": "string",
+            "enum": ["any", "true", "false", "null", "ignore"],
+            "description": "LLM nsfw_candidate 的前置条件: any=不检查, true=必须为true, false=必须为false, null=必须未判定, ignore=不关心"
+          },
+          "tag_keywords": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "触发此映射的 tag 关键字 (en 或 implication parent 匹配)"
+          },
+          "lport_safety_route": {
+            "type": "string",
+            "enum": ["safe", "sensitive", "adult", "violence", "political", "blocked", "unknown"]
+          },
+          "renderer_allowed": {
+            "type": "boolean"
+          },
+          "note": {
+            "type": "string",
+            "description": "此映射的决策理由"
+          }
+        }
+      }
+    },
+    "override_rules": {
+      "type": "object",
+      "required": ["violence_keywords", "political_keywords", "blocked_categories", "explicit_whitelist_subcategories"],
+      "properties": {
+        "violence_keywords": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "含这些关键字的 tag 强制 lport_safety_route=violence, renderer_allowed=false"
+        },
+        "political_keywords": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "含这些关键字的 tag 强制 lport_safety_route=political, renderer_allowed=false"
+        },
+        "blocked_categories": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "这些 danbooru_category 值的 tag 一律不进 visual glossary: artist, meta"
+        },
+        "explicit_whitelist_subcategories": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "即使 danbooru_rating=explicit 也可 renderer_allowed=true 的子类白名单 (极少，如 anatomical reference)"
+        },
+        "sensitive_allow_subcategories": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "danbooru_rating=questionable 时可放行 renderer_allowed=true 的子类 (如 underwear 类非 explicit 条目)"
+        }
+      }
+    }
+  }
+}

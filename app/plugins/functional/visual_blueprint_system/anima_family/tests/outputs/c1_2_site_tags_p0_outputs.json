@@ -1,0 +1,177 @@
+{
+  "p0_1_the_herta_exact_e2": {
+    "provider_id": "site_tags_snapshot",
+    "status": "ok",
+    "evidence_level": "E2_snapshot_token_verified",
+    "candidates": [
+      {
+        "asset_token": "the_herta_(honkai:_star_rail)",
+        "category": "character",
+        "series_tag": "honkai:_star_rail",
+        "post_count": 2289,
+        "score": 1.0,
+        "risk_flags": []
+      }
+    ],
+    "provenance": {
+      "not_lport_owned_data": true,
+      "third_party_data": true,
+      "source": "site_tags_snapshot",
+      "snapshot_version": "site_tags@2026-06-03-test-fixture",
+      "fetched_at": null
+    },
+    "diagnostics": {
+      "latency_ms": 0.0033999967854470015,
+      "cache_hit": false,
+      "timeout": false,
+      "error_message": null
+    },
+    "risk_flags": []
+  },
+  "p0_2_herta_exact_e2": {
+    "provider_id": "site_tags_snapshot",
+    "status": "ok",
+    "evidence_level": "E2_snapshot_token_verified",
+    "candidates": [
+      {
+        "asset_token": "herta_(honkai:_star_rail)",
+        "category": "character",
+        "series_tag": "honkai:_star_rail",
+        "post_count": 3364,
+        "score": 1.0,
+        "risk_flags": []
+      }
+    ],
+    "provenance": {
+      "not_lport_owned_data": true,
+      "third_party_data": true,
+      "source": "site_tags_snapshot",
+      "snapshot_version": "site_tags@2026-06-03-test-fixture",
+      "fetched_at": null
+    },
+    "diagnostics": {
+      "latency_ms": 0.0026999987312592566,
+      "cache_hit": false,
+      "timeout": false,
+      "error_message": null
+    },
+    "risk_flags": []
+  },
+  "p0_3_stale_alias_resolved": {
+    "provider_id": "site_tags_snapshot",
+    "status": "ok",
+    "evidence_level": "E2_snapshot_token_verified",
+    "candidates": [
+      {
+        "asset_token": "the_herta_(honkai:_star_rail)",
+        "category": "character",
+        "series_tag": "honkai:_star_rail",
+        "post_count": 2289,
+        "score": 1.0,
+        "risk_flags": [
+          "snapshot_stale_alias"
+        ]
+      }
+    ],
+    "provenance": {
+      "not_lport_owned_data": true,
+      "third_party_data": true,
+      "source": "site_tags_snapshot",
+      "snapshot_version": "site_tags@2026-06-03-test-fixture",
+      "fetched_at": null
+    },
+    "diagnostics": {
+      "latency_ms": 0.002800006768666208,
+      "cache_hit": false,
+      "timeout": false,
+      "error_message": null
+    },
+    "risk_flags": [
+      "snapshot_stale_alias"
+    ]
+  },
+  "p0_4_snapshot_miss": {
+    "provider_id": "site_tags_snapshot",
+    "status": "miss",
+    "evidence_level": "E0_no_evidence",
+    "candidates": [],
+    "provenance": {
+      "not_lport_owned_data": true,
+      "third_party_data": true,
+      "source": "site_tags_snapshot",
+      "snapshot_version": "site_tags@2026-06-03-test-fixture",
+      "fetched_at": null
+    },
+    "diagnostics": {
+      "latency_ms": 0.0015999976312741637,
+      "cache_hit": false,
+      "timeout": false,
+      "error_message": null
+    },
+    "risk_flags": [
+      "snapshot_miss"
+    ]
+  },
+  "p0_5_category_mismatch": {
+    "provider_id": "site_tags_snapshot",
+    "status": "invalid_schema",
+    "evidence_level": "E1_name_only_evidence",
+    "candidates": [
+      {
+        "token": "wada_arco",
+        "category": 1,
+        "post_count": 15000,
+        "match_type": "exact"
+      }
+    ],
+    "provenance": {
+      "not_lport_owned_data": true,
+      "third_party_data": true,
+      "source": "site_tags_snapshot",
+      "snapshot_version": "site_tags@2026-06-03-test-fixture",
+      "fetched_at": null
+    },
+    "diagnostics": {
+      "latency_ms": 0.0013999961083754897,
+      "cache_hit": false,
+      "timeout": false,
+      "error_message": null
+    },
+    "risk_flags": [
+      "category_mismatch"
+    ]
+  },
+  "p0_6_series_mismatch": {
+    "provider_id": "site_tags_snapshot",
+    "status": "ok",
+    "evidence_level": "E1_name_only_evidence",
+    "candidates": [
+      {
+        "asset_token": "hakurei_reimu_(touhou)",
+        "category": "character",
+        "series_tag": "touhou",
+        "post_count": 74288,
+        "score": 0.5,
+        "risk_flags": [
+          "series_mismatch"
+        ]
+      }
+    ],
+    "provenance": {
+      "not_lport_owned_data": true,
+      "third_party_data": true,
+      "source": "site_tags_snapshot",
+      "snapshot_version": "site_tags@2026-06-03-test-fixture",
+      "fetched_at": null
+    },
+    "diagnostics": {
+      "latency_ms": 0.001500004145782441,
+      "cache_hit": false,
+      "timeout": false,
+      "error_message": null
+    },
+    "risk_flags": [
+      "series_mismatch"
+    ]
+  }
+}

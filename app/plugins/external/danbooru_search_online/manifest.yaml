@@ -1,0 +1,56 @@
+# DanbooruSearchOnline External Plugin Manifest
+# 遵循 L-Port 插件协议 v1
+
+id: danbooru_search_online
+name: DanbooruSearchOnline Adapter
+display_name: "DanbooruSearchOnline 外部标签检索"
+type: external_tag_search
+owner: external
+provider: SuzumiyaAkizuki/DanbooruSearchOnline
+provider_repo: https://github.com/SuzumiyaAkizuki/DanbooruSearchOnline
+local_ref_path: C:/Users/Administrator/Downloads/DanbooruSearchOnline-main/DanbooruSearchOnline-main
+
+transport:
+  - rest      # POST /api/search, POST /api/related
+  - mcp       # Streamable HTTP MCP: search_tags, get_related_tags
+
+runtime_role: retrieval_candidate_provider
+
+distribution:
+  bundle_in_release: false
+  dev_demo_only: true
+  third_party_data: true
+
+capabilities:
+  - semantic_tag_search
+  - related_tag_recommendation
+  - category_filter
+  - nsfw_filter
+  - multilingual_query_zh_en
+  - smart_segmentation
+  - exact_character_lookup
+
+inputs:
+  schema: TagSearchRequest
+
+outputs:
+  schema: CandidateTagSet
+
+safety:
+  external_output_is_candidate_only: true
+  requires_lport_linter: true
+  requires_provenance: true
+  allow_write_source_truth: false
+
+fallback:
+  on_timeout: return_empty_candidate_set
+  on_unavailable: bypass_plugin_and_continue
+  on_invalid_schema: hard_fail_plugin_node
+
+dependencies:
+  python:
+    - httpx>=0.27.0
+    - pydantic>=2.0
+  external_services:
+    - DanbooruSearchOnline REST API (HF Space or self-hosted)
+    - DanbooruSearchOnline MCP endpoint (optional)

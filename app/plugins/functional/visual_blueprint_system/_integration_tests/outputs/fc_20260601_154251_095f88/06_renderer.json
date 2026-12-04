@@ -1,0 +1,61 @@
+{
+  "run_id": "fc_20260601_154251_095f88",
+  "node_id": "renderer",
+  "node_type": "renderer",
+  "model": "",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "concept_units_count": 31,
+    "checkpoint_profile": "vanilla_sdxl"
+  },
+  "raw_output": "",
+  "parsed_output": {
+    "positive_text_g": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, background lantern sea unified as low-contrast light spots, no readable text, abstract forms of lanterns and reflections, subject centered in composition, foreground red ribbon guiding viewer’s eye, midground riverboat and figure, background river and lantern sea, visual path from ribbon to figure to lantern sea, ample negative space BREAK mid-tone value structure, warm palace lanterns as main light source, water reflections and sky lanterns creating warm-cool contrast, high highlights on subject’s face and umbrella edge, color script: primary warm gold, secondary cool blue, accent red-and-white, 点缀色为河灯五彩, clean outlines, soft cel shading, low-saturation color blocks, soft gradients, visual novel CG aesthetic, modern animation key visual BREAK cinematic wide aspect ratio, high precision, moderate detail density, anti-aliasing processed",
+    "positive_text_l": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, 1girl, highres, pink_hair, amber_eyes, yokozuwari, looking_back, parted_lips, night_sky, reflection, contemporary, pastel_colors, outline, animated, clean outlines, soft cel shading, low-saturation color blocks, soft gradients, visual novel CG aesthetic, modern animation key visual, cinematic wide aspect ratio, lantern, oil_paper_umbrella, red_ribbon",
+    "negative_text_g": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text",
+    "negative_text_l": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text"
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": []
+  },
+  "diagnostics": {
+    "positive_g_chars": 928,
+    "positive_l_chars": 433,
+    "negative_g_chars": 287,
+    "renderer_blocks": 10,
+    "trimmed_units": 0,
+    "core_overflow": false
+  },
+  "elapsed_seconds": 0.025,
+  "llm_call": {
+    "called": false,
+    "endpoint": "",
+    "model": "",
+    "provider": "",
+    "skill_file": "",
+    "skill_name": "",
+    "system_prompt_chars": 0
+  },
+  "concept_trace": {
+    "upstream_node": "",
+    "upstream_concepts_in_count": 0,
+    "concepts_in": [],
+    "concepts_out": [],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0,
+    "version": "v2",
+    "detailed_traces": []
+  },
+  "core_concept_overflow": false
+}

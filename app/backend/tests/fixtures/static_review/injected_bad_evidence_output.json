@@ -1,0 +1,30 @@
+{
+  "run_id": "run_injected_001",
+  "pack_hash": "sha256:injected-bad-evidence-fixture",
+  "findings": [
+    {
+      "finding_id": "F1",
+      "severity": "P0",
+      "dimension": "param_validity",
+      "claim": "steps=150 exceeds max=80 — evidence_ref points to nonexistent ID",
+      "evidence_refs": ["pack:run_injected_001:param_sheet:NONEXISTENT"]
+    }
+  ],
+  "proposals": [
+    {
+      "proposal_id": "P1",
+      "finding_id": "F1",
+      "ops": [
+        {
+          "op": "replace",
+          "target": "param_sheet/anima_base/steps",
+          "old_value": 150,
+          "new_value": 36
+        }
+      ],
+      "rationale": "Reduce steps to valid range",
+      "expected_effect": "steps in [1,80]",
+      "evidence_refs": ["pack:run_injected_001:param_sheet:NONEXISTENT"]
+    }
+  ]
+}

@@ -1,0 +1,1807 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://l-port.local/anima_asset_registry_schema_v0_1_1.json",
+  "title": "Anima Prompt Asset Registry Schema v0.1.1",
+  "type": "object",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/source_registry"
+    },
+    {
+      "$ref": "#/$defs/artist_anchor"
+    },
+    {
+      "$ref": "#/$defs/franchise_ip_anchor"
+    },
+    {
+      "$ref": "#/$defs/character_anchor"
+    },
+    {
+      "$ref": "#/$defs/style_genre_anchor"
+    },
+    {
+      "$ref": "#/$defs/style_recipe_bundle"
+    },
+    {
+      "$ref": "#/$defs/lora_adapter_anchor"
+    },
+    {
+      "$ref": "#/$defs/prompt_test_evidence"
+    },
+    {
+      "$ref": "#/$defs/review_audit_log"
+    }
+  ],
+  "$defs": {
+    "asset_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(\\.[a-z0-9_]+)+$"
+    },
+    "schema_version": {
+      "enum": [
+        "anima_asset_registry_v0.1",
+        "anima_asset_registry_v0.1.1"
+      ]
+    },
+    "iso_string": {
+      "type": "string"
+    },
+    "review_status": {
+      "enum": [
+        "candidate",
+        "community_observed",
+        "local_tested",
+        "active",
+        "deprecated",
+        "blocked"
+      ]
+    },
+    "evidence_level": {
+      "enum": [
+        "official_doc",
+        "official_model_card",
+        "official_workflow",
+        "community_gallery",
+        "community_discussion",
+        "community_tool",
+        "local_tested",
+        "manual_pm_review",
+        "inferred",
+        "unverified",
+        "candidate"
+      ]
+    },
+    "risk_level": {
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "unknown"
+      ]
+    },
+    "generation_mode": {
+      "enum": [
+        "char_single",
+        "char_multi",
+        "scene",
+        "illustration",
+        "concept_art",
+        "all"
+      ]
+    },
+    "recognition_profile": {
+      "type": "object",
+      "required": [
+        "representative_works",
+        "associated_franchises",
+        "notable_character_designs",
+        "commercial_roles",
+        "user_recognition_cues",
+        "external_profiles",
+        "recognition_notes"
+      ],
+      "properties": {
+        "representative_works": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "associated_franchises": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "notable_character_designs": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "commercial_roles": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "user_recognition_cues": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "external_profiles": {
+          "type": "object",
+          "required": [
+            "danbooru_wiki_url",
+            "pixiv_id",
+            "twitter_handle",
+            "personal_site",
+            "wikipedia_url"
+          ],
+          "properties": {
+            "danbooru_wiki_url": { "type": ["string", "null"] },
+            "pixiv_id": { "type": ["string", "null"] },
+            "twitter_handle": { "type": ["string", "null"] },
+            "personal_site": { "type": ["string", "null"] },
+            "wikipedia_url": { "type": ["string", "null"] }
+          },
+          "additionalProperties": false
+        },
+        "recognition_notes": { "type": ["string", "null"] }
+      },
+      "additionalProperties": false
+    },
+    "selection_policy": {
+      "type": "object",
+      "required": [
+        "auto_select_allowed",
+        "user_select_allowed",
+        "pm_recommended",
+        "requires_user_confirmation",
+        "allowed_generation_modes",
+        "blocked_generation_modes",
+        "fallback_policy"
+      ],
+      "properties": {
+        "auto_select_allowed": { "type": "boolean" },
+        "user_select_allowed": { "type": "boolean" },
+        "pm_recommended": { "type": "boolean" },
+        "requires_user_confirmation": { "type": "boolean" },
+        "allowed_generation_modes": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/generation_mode" }
+        },
+        "blocked_generation_modes": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/generation_mode" }
+        },
+        "fallback_policy": { "type": ["string", "null"] }
+      },
+      "additionalProperties": false
+    },
+    "local_behavior_profile": {
+      "type": "object",
+      "required": [
+        "tested",
+        "tested_model_versions",
+        "tested_workflow_ids",
+        "preferred_subject_scale",
+        "composition_bias",
+        "style_strength_observed",
+        "character_identity_interference",
+        "background_interference",
+        "works_best_with",
+        "fails_on",
+        "notes"
+      ],
+      "properties": {
+        "tested": { "type": "boolean" },
+        "tested_model_versions": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "tested_workflow_ids": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "preferred_subject_scale": { "type": ["string", "null"] },
+        "composition_bias": { "type": ["string", "null"] },
+        "style_strength_observed": { "type": ["string", "null"] },
+        "character_identity_interference": { "type": ["string", "null"] },
+        "background_interference": { "type": ["string", "null"] },
+        "works_best_with": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "fails_on": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "notes": { "type": ["string", "null"] }
+      },
+      "additionalProperties": false
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "status",
+        "reviewer",
+        "reviewed_at",
+        "notes"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/review_status"
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "names": {
+      "type": "object",
+      "required": [
+        "display_zh",
+        "display_en",
+        "display_jp",
+        "romanized"
+      ],
+      "properties": {
+        "display_zh": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "display_en": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "display_jp": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "romanized": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "aliases": {
+      "type": "object",
+      "required": [
+        "zh",
+        "en",
+        "jp",
+        "romanized",
+        "historical",
+        "nicknames"
+      ],
+      "properties": {
+        "zh": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "en": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "jp": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "romanized": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "historical": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "nicknames": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "common_base": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "asset_id",
+        "asset_type",
+        "created_at",
+        "updated_at",
+        "version",
+        "review"
+      ],
+      "properties": {
+        "schema_version": {
+          "$ref": "#/$defs/schema_version"
+        },
+        "asset_id": {
+          "$ref": "#/$defs/asset_id"
+        },
+        "asset_type": {
+          "type": "string"
+        },
+        "created_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "updated_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "source_ids",
+        "local_test_ids",
+        "example_image_paths",
+        "example_prompt_paths",
+        "evidence_level"
+      ],
+      "properties": {
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "local_test_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "example_image_paths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "example_prompt_paths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence_level": {
+          "$ref": "#/$defs/evidence_level"
+        }
+      },
+      "additionalProperties": false
+    },
+    "generic_prompt_tokens": {
+      "type": "object",
+      "required": [
+        "anima_preferred",
+        "anima_candidates",
+        "danbooru_current",
+        "danbooru_historical",
+        "gelbooru_preferred",
+        "comfy_escaped",
+        "token_status",
+        "token_notes"
+      ],
+      "properties": {
+        "anima_preferred": {
+          "type": "string"
+        },
+        "anima_candidates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "danbooru_current": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "danbooru_historical": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "gelbooru_preferred": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "comfy_escaped": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "token_status": {
+          "enum": [
+            "current_danbooru",
+            "historical_danbooru",
+            "locally_stronger",
+            "deprecated_but_model_knows",
+            "unknown",
+            "candidate",
+            "local_best_zh"
+          ]
+        },
+        "token_notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "artist_prompt_tokens": {
+      "type": "object",
+      "required": [
+        "anima_preferred",
+        "anima_candidates",
+        "required_prefix",
+        "danbooru_current",
+        "danbooru_historical",
+        "gelbooru_preferred",
+        "comfy_escaped",
+        "token_status",
+        "token_notes"
+      ],
+      "properties": {
+        "anima_preferred": {
+          "type": "string",
+          "pattern": "^@.+"
+        },
+        "anima_candidates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "required_prefix": {
+          "const": "@"
+        },
+        "danbooru_current": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "danbooru_historical": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "gelbooru_preferred": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "comfy_escaped": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "token_status": {
+          "enum": [
+            "current_danbooru",
+            "historical_danbooru",
+            "locally_stronger",
+            "deprecated_but_model_knows",
+            "unknown",
+            "candidate",
+            "local_best_zh"
+          ]
+        },
+        "token_notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "source_registry": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "asset_id",
+        "asset_type",
+        "source",
+        "created_at",
+        "updated_at",
+        "version",
+        "review"
+      ],
+      "properties": {
+        "schema_version": {
+          "$ref": "#/$defs/schema_version"
+        },
+        "asset_id": {
+          "$ref": "#/$defs/asset_id"
+        },
+        "asset_type": {
+          "const": "source_registry"
+        },
+        "created_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "updated_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "source_type",
+            "title",
+            "url",
+            "local_path",
+            "author_or_publisher",
+            "collected_at",
+            "content_hash",
+            "reliability_tier",
+            "notes"
+          ],
+          "properties": {
+            "source_type": {
+              "enum": [
+                "official_model_doc",
+                "official_model_card",
+                "official_workflow",
+                "github_repo",
+                "hf_discussion",
+                "community_gallery",
+                "community_tool",
+                "civitai",
+                "danbooru",
+                "gelbooru",
+                "wiki",
+                "manual_local_test",
+                "user_provided",
+                "other"
+              ]
+            },
+            "title": {
+              "type": "string"
+            },
+            "url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "local_path": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "author_or_publisher": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "collected_at": {
+              "type": "string"
+            },
+            "content_hash": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "reliability_tier": {
+              "enum": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ]
+            },
+            "notes": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "artist_anchor": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "asset_id",
+        "asset_type",
+        "names",
+        "aliases",
+        "prompt_tokens",
+        "token_policy",
+        "visual_signature",
+        "suitable_for",
+        "unsuitable_for",
+        "risks",
+        "benchmark",
+        "evidence",
+        "created_at",
+        "updated_at",
+        "version",
+        "review"
+      ],
+      "properties": {
+        "schema_version": {
+          "$ref": "#/$defs/schema_version"
+        },
+        "asset_id": {
+          "$ref": "#/$defs/asset_id"
+        },
+        "asset_type": {
+          "const": "artist_anchor"
+        },
+        "created_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "updated_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "names": {
+          "$ref": "#/$defs/names"
+        },
+        "aliases": {
+          "$ref": "#/$defs/aliases"
+        },
+        "prompt_tokens": {
+          "$ref": "#/$defs/artist_prompt_tokens"
+        },
+        "token_policy": {
+          "type": "object",
+          "required": [
+            "exact_match_only",
+            "semantic_recall_allowed",
+            "renderer_slot",
+            "default_position",
+            "max_combo_count",
+            "weight_allowed",
+            "default_weight"
+          ],
+          "properties": {
+            "exact_match_only": {
+              "const": true
+            },
+            "semantic_recall_allowed": {
+              "const": false
+            },
+            "renderer_slot": {
+              "const": "artist"
+            },
+            "default_position": {
+              "enum": [
+                "after_series_before_general",
+                "front_style_block",
+                "caption_tail"
+              ]
+            },
+            "max_combo_count": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 3
+            },
+            "weight_allowed": {
+              "type": "boolean"
+            },
+            "default_weight": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "visual_signature": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "suitable_for": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "unsuitable_for": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "risks": {
+          "type": "object",
+          "required": [
+            "living_artist_sensitive",
+            "nsfw_association",
+            "overdominance_risk",
+            "style_drift_risk",
+            "multi_artist_drift_risk",
+            "lora_conflict_risk",
+            "legal_review_required"
+          ],
+          "properties": {
+            "living_artist_sensitive": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "nsfw_association": {
+              "type": "boolean"
+            },
+            "overdominance_risk": {
+              "$ref": "#/$defs/risk_level"
+            },
+            "style_drift_risk": {
+              "$ref": "#/$defs/risk_level"
+            },
+            "multi_artist_drift_risk": {
+              "$ref": "#/$defs/risk_level"
+            },
+            "lora_conflict_risk": {
+              "$ref": "#/$defs/risk_level"
+            },
+            "legal_review_required": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "benchmark": {
+          "type": "object",
+          "required": [
+            "aesthetic_score",
+            "style_strength_score",
+            "prompt_adherence_score",
+            "character_stability_score",
+            "background_quality_score",
+            "pm_wow_score",
+            "sample_count"
+          ],
+          "properties": {
+            "aesthetic_score": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "style_strength_score": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "prompt_adherence_score": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "character_stability_score": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "background_quality_score": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "pm_wow_score": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "sample_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "recognition_profile": {
+          "$ref": "#/$defs/recognition_profile"
+        },
+        "selection_policy": {
+          "$ref": "#/$defs/selection_policy"
+        },
+        "local_behavior_profile": {
+          "$ref": "#/$defs/local_behavior_profile"
+        }
+      },
+      "additionalProperties": false
+    },
+    "franchise_ip_anchor": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "asset_id",
+        "asset_type",
+        "names",
+        "aliases",
+        "prompt_tokens",
+        "token_policy",
+        "ip_profile",
+        "character_links",
+        "anima_knowledge",
+        "risks",
+        "evidence",
+        "created_at",
+        "updated_at",
+        "version",
+        "review"
+      ],
+      "properties": {
+        "schema_version": {
+          "$ref": "#/$defs/schema_version"
+        },
+        "asset_id": {
+          "$ref": "#/$defs/asset_id"
+        },
+        "asset_type": {
+          "const": "franchise_ip_anchor"
+        },
+        "created_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "updated_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "names": {
+          "$ref": "#/$defs/names"
+        },
+        "aliases": {
+          "$ref": "#/$defs/aliases"
+        },
+        "prompt_tokens": {
+          "$ref": "#/$defs/generic_prompt_tokens"
+        },
+        "token_policy": {
+          "type": "object",
+          "required": [
+            "exact_match_only",
+            "semantic_recall_allowed",
+            "renderer_slot",
+            "use_with_character",
+            "avoid_bare_franchise_prompt",
+            "default_position"
+          ],
+          "properties": {
+            "exact_match_only": {
+              "const": true
+            },
+            "semantic_recall_allowed": {
+              "const": false
+            },
+            "renderer_slot": {
+              "const": "series"
+            },
+            "use_with_character": {
+              "type": "boolean"
+            },
+            "avoid_bare_franchise_prompt": {
+              "type": "boolean"
+            },
+            "default_position": {
+              "const": "after_character_before_artist"
+            }
+          },
+          "additionalProperties": false
+        },
+        "ip_profile": {
+          "type": "object",
+          "required": [
+            "category",
+            "region",
+            "release_status",
+            "popularity_tier",
+            "priority_for_collection",
+            "evidence_basis"
+          ],
+          "properties": {
+            "category": {
+              "enum": [
+                "gacha_game",
+                "anime",
+                "manga",
+                "game",
+                "vtuber_group",
+                "light_novel",
+                "visual_novel",
+                "original_project",
+                "other"
+              ]
+            },
+            "region": {
+              "enum": [
+                "jp",
+                "cn",
+                "kr",
+                "global",
+                "mixed",
+                "unknown",
+                "cn_global"
+              ]
+            },
+            "release_status": {
+              "enum": [
+                "active",
+                "ended",
+                "unknown"
+              ]
+            },
+            "popularity_tier": {
+              "enum": [
+                "S",
+                "A",
+                "B",
+                "C",
+                "longtail",
+                "unknown"
+              ]
+            },
+            "priority_for_collection": {
+              "type": "boolean"
+            },
+            "evidence_basis": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "character_links": {
+          "type": "object",
+          "required": [
+            "character_asset_ids",
+            "priority_characters"
+          ],
+          "properties": {
+            "character_asset_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "priority_characters": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "anima_knowledge": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "risks": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "boolean",
+              "string",
+              "null"
+            ]
+          }
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      },
+      "additionalProperties": false
+    },
+    "character_anchor": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "asset_id",
+        "asset_type",
+        "names",
+        "aliases",
+        "prompt_tokens",
+        "franchise",
+        "token_policy",
+        "character_profile",
+        "prompt_policy",
+        "anima_knowledge",
+        "lora_links",
+        "risks",
+        "evidence",
+        "created_at",
+        "updated_at",
+        "version",
+        "review"
+      ],
+      "properties": {
+        "schema_version": {
+          "$ref": "#/$defs/schema_version"
+        },
+        "asset_id": {
+          "$ref": "#/$defs/asset_id"
+        },
+        "asset_type": {
+          "const": "character_anchor"
+        },
+        "created_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "updated_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "names": {
+          "$ref": "#/$defs/names"
+        },
+        "aliases": {
+          "$ref": "#/$defs/aliases"
+        },
+        "prompt_tokens": {
+          "type": "object",
+          "required": [
+            "anima_preferred",
+            "anima_candidates",
+            "caption_name_en",
+            "franchise_token",
+            "danbooru_current",
+            "danbooru_historical",
+            "gelbooru_preferred",
+            "comfy_escaped",
+            "token_status",
+            "token_notes"
+          ],
+          "properties": {
+            "anima_preferred": {
+              "type": "string"
+            },
+            "anima_candidates": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "caption_name_en": {
+              "type": "string"
+            },
+            "franchise_token": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "danbooru_current": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "danbooru_historical": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "gelbooru_preferred": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "comfy_escaped": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "token_status": {
+              "enum": [
+                "current_danbooru",
+                "historical_danbooru",
+                "locally_stronger",
+                "deprecated_but_model_knows",
+                "unknown",
+                "candidate",
+                "local_best_zh"
+              ]
+            },
+            "token_notes": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "franchise": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "token_policy": {
+          "type": "object",
+          "required": [
+            "exact_match_only",
+            "semantic_recall_allowed",
+            "renderer_slot",
+            "default_position"
+          ],
+          "properties": {
+            "exact_match_only": {
+              "const": true
+            },
+            "semantic_recall_allowed": {
+              "const": false
+            },
+            "renderer_slot": {
+              "const": "character"
+            },
+            "default_position": {
+              "const": "after_count_before_series"
+            }
+          },
+          "additionalProperties": false
+        },
+        "character_profile": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "prompt_policy": {
+          "type": "object",
+          "required": [
+            "require_appearance_binding",
+            "use_character_name",
+            "use_franchise_token",
+            "default_binding_sentence",
+            "minimal_anchor_tags",
+            "forbidden_generic_aliases",
+            "confusion_risks"
+          ],
+          "properties": {
+            "require_appearance_binding": {
+              "const": true
+            },
+            "use_character_name": {
+              "type": "boolean"
+            },
+            "use_franchise_token": {
+              "type": "boolean"
+            },
+            "default_binding_sentence": {
+              "type": "string"
+            },
+            "minimal_anchor_tags": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "forbidden_generic_aliases": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "confusion_risks": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "anima_knowledge": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "lora_links": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "risks": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "boolean",
+              "string",
+              "null"
+            ]
+          }
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      },
+      "additionalProperties": false
+    },
+    "style_genre_anchor": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "asset_id",
+        "asset_type",
+        "names",
+        "aliases",
+        "style_category",
+        "prompt_tokens",
+        "visual_signature",
+        "suitable_for",
+        "conflicts",
+        "strength_policy",
+        "evidence",
+        "created_at",
+        "updated_at",
+        "version",
+        "review"
+      ],
+      "properties": {
+        "schema_version": {
+          "$ref": "#/$defs/schema_version"
+        },
+        "asset_id": {
+          "$ref": "#/$defs/asset_id"
+        },
+        "asset_type": {
+          "const": "style_genre_anchor"
+        },
+        "created_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "updated_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "names": {
+          "$ref": "#/$defs/names"
+        },
+        "aliases": {
+          "$ref": "#/$defs/aliases"
+        },
+        "style_category": {
+          "type": "object",
+          "required": [
+            "primary",
+            "secondary"
+          ],
+          "properties": {
+            "primary": {
+              "enum": [
+                "aesthetic",
+                "medium",
+                "rendering",
+                "composition",
+                "lighting",
+                "color",
+                "era",
+                "subculture",
+                "theme",
+                "finish",
+                "camera",
+                "depth_of_field",
+                "other"
+              ]
+            },
+            "secondary": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "prompt_tokens": {
+          "type": "object",
+          "required": [
+            "anima_tags",
+            "natural_language_phrases",
+            "negative_tokens"
+          ],
+          "properties": {
+            "anima_tags": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "natural_language_phrases": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "negative_tokens": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "visual_signature": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "suitable_for": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "conflicts": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "strength_policy": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      },
+      "additionalProperties": false
+    },
+    "style_recipe_bundle": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "asset_id",
+        "asset_type",
+        "product_label",
+        "target_use_case",
+        "artist_anchors",
+        "style_anchors",
+        "director_defaults",
+        "negative_policy",
+        "prompt_template",
+        "benchmark",
+        "evidence",
+        "created_at",
+        "updated_at",
+        "version",
+        "review"
+      ],
+      "properties": {
+        "schema_version": {
+          "$ref": "#/$defs/schema_version"
+        },
+        "asset_id": {
+          "$ref": "#/$defs/asset_id"
+        },
+        "asset_type": {
+          "const": "style_recipe_bundle"
+        },
+        "created_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "updated_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "product_label": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "target_use_case": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "artist_anchors": {
+          "type": "object",
+          "required": [
+            "primary_artist_ids",
+            "secondary_artist_ids",
+            "max_artist_count",
+            "artist_mix_policy"
+          ],
+          "properties": {
+            "primary_artist_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "secondary_artist_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "max_artist_count": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "artist_mix_policy": {
+              "enum": [
+                "single_preferred",
+                "two_allowed",
+                "multi_not_allowed",
+                "experimental_only"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "style_anchors": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "director_defaults": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "negative_policy": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "prompt_template": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "benchmark": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      },
+      "additionalProperties": false
+    },
+    "lora_adapter_anchor": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "asset_id",
+        "asset_type",
+        "lora",
+        "compatibility",
+        "category",
+        "trigger_tokens",
+        "recommended_strength",
+        "prompt_policy",
+        "quality_evidence",
+        "license",
+        "created_at",
+        "updated_at",
+        "version",
+        "review"
+      ],
+      "properties": {
+        "schema_version": {
+          "$ref": "#/$defs/schema_version"
+        },
+        "asset_id": {
+          "$ref": "#/$defs/asset_id"
+        },
+        "asset_type": {
+          "const": "lora_adapter_anchor"
+        },
+        "created_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "updated_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "lora": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "compatibility": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "category": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "trigger_tokens": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "recommended_strength": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "prompt_policy": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "quality_evidence": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "license": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "prompt_test_evidence": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "asset_id",
+        "asset_type",
+        "test",
+        "prompt",
+        "workflow",
+        "output",
+        "evaluation",
+        "comparison",
+        "created_at",
+        "updated_at",
+        "version",
+        "review"
+      ],
+      "properties": {
+        "schema_version": {
+          "$ref": "#/$defs/schema_version"
+        },
+        "asset_id": {
+          "$ref": "#/$defs/asset_id"
+        },
+        "asset_type": {
+          "const": "prompt_test_evidence"
+        },
+        "created_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "updated_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "test": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "prompt": {
+          "type": "object",
+          "required": [
+            "positive_prompt",
+            "negative_prompt"
+          ],
+          "properties": {
+            "positive_prompt": {
+              "type": "string"
+            },
+            "negative_prompt": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "workflow": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "output": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "evaluation": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "comparison": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "review_audit_log": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "asset_id",
+        "asset_type",
+        "audit",
+        "created_at",
+        "updated_at",
+        "version",
+        "review"
+      ],
+      "properties": {
+        "schema_version": {
+          "$ref": "#/$defs/schema_version"
+        },
+        "asset_id": {
+          "$ref": "#/$defs/asset_id"
+        },
+        "asset_type": {
+          "const": "review_audit_log"
+        },
+        "created_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "updated_at": {
+          "$ref": "#/$defs/iso_string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "audit": {
+          "type": "object",
+          "required": [
+            "target_asset_id",
+            "action",
+            "old_value",
+            "new_value",
+            "reason",
+            "reviewer",
+            "reviewed_at",
+            "evidence_ids"
+          ],
+          "properties": {
+            "target_asset_id": {
+              "type": "string"
+            },
+            "action": {
+              "enum": [
+                "created",
+                "updated",
+                "verified",
+                "activated",
+                "deprecated",
+                "blocked",
+                "field_changed",
+                "test_added",
+                "source_added",
+                "schema_migrated"
+              ]
+            },
+            "old_value": {
+              "type": [
+                "object",
+                "null"
+              ]
+            },
+            "new_value": {
+              "type": [
+                "object",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            },
+            "reviewer": {
+              "type": "string"
+            },
+            "reviewed_at": {
+              "type": "string"
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

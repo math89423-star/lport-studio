@@ -1,0 +1,3079 @@
+# taxonomy_root_map.yaml — Danbooru root tag → L-Port 11/97 taxonomy 映射表
+# 设计原则:
+#   - 映射从 implication root 出发 (即 implication 链最顶端的通用概念)
+#   - 每条映射标注 confidence: high|medium|low
+#   - low confidence 条目产生 review_required 信号
+#   - 此表随 word 增长持续迭代，每次修改都是改表的动作
+#
+# 字段:
+#   category: L-Port 11 大类之一
+#   subcategory: L-Port 97 子类之一
+#   confidence: high=确定性映射 / medium=可能有边界 case / low=需人工审核
+#   parent: 可选，更上层的概念 tag
+#   safety_route: 可选，覆盖安全路由
+#   note: 可选，映射理由
+
+schema_version: v1
+
+mappings:
+  # ── body/hair ──
+  hair:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  hairstyle:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  hair_color:
+    category: body
+    subcategory: hair_color
+    confidence: high
+  hair_length:
+    category: body
+    subcategory: hair_length
+    confidence: high
+  ahoge:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  ponytail:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  twintails:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  braid:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  bun:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  bangs:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  bangs_pinned_back:
+    category: body
+    subcategory: hair_style
+    confidence: medium
+  messy_hair:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  bedhead:
+    category: body
+    subcategory: hair_style
+    confidence: medium
+  uneven_hair:
+    category: body
+    subcategory: hair_style
+    confidence: medium
+  asymmetrical_hair:
+    category: body
+    subcategory: hair_style
+    confidence: medium
+  blunt_bangs:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  swept_bangs:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  sidelocks:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  hime_cut:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  bob_cut:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  pixie_cut:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  bowl_cut:
+    category: body
+    subcategory: hair_style
+    confidence: high
+  undercut:
+    category: body
+    subcategory: hair_style
+    confidence: high
+
+  # ── body/eyes ──
+  eyes:
+    category: body
+    subcategory: eye_features
+    confidence: high
+  eye_color:
+    category: body
+    subcategory: eye_color
+    confidence: high
+  heterochromia:
+    category: body
+    subcategory: eye_color
+    confidence: high
+  slit_pupils:
+    category: body
+    subcategory: eye_features
+    confidence: high
+  heart-shaped_pupils:
+    category: body
+    subcategory: eye_features
+    confidence: high
+  glowing_eyes:
+    category: body
+    subcategory: eye_features
+    confidence: high
+  empty_eyes:
+    category: body
+    subcategory: eye_features
+    confidence: high
+  tsurime:
+    category: body
+    subcategory: eye_features
+    confidence: high
+  tareme:
+    category: body
+    subcategory: eye_features
+    confidence: high
+
+  # ── body/skin ──
+  skin:
+    category: body
+    subcategory: skin
+    confidence: high
+  pale_skin:
+    category: body
+    subcategory: skin
+    confidence: high
+  dark_skin:
+    category: body
+    subcategory: skin
+    confidence: high
+  tan:
+    category: body
+    subcategory: skin
+    confidence: high
+  tanlines:
+    category: body
+    subcategory: skin
+    confidence: high
+  tattoo:
+    category: body
+    subcategory: skin
+    confidence: high
+  scar:
+    category: body
+    subcategory: skin
+    confidence: high
+  body_freckles:
+    category: body
+    subcategory: skin
+    confidence: medium
+  shiny_skin:
+    category: body
+    subcategory: skin
+    confidence: medium
+  wet_skin:
+    category: body
+    subcategory: skin
+    confidence: medium
+  goosebumps:
+    category: body
+    subcategory: skin
+    confidence: medium
+
+  # ── body/body_type ──
+  body_type:
+    category: body
+    subcategory: body_type
+    confidence: high
+  slender:
+    category: body
+    subcategory: body_type
+    confidence: high
+  curvy:
+    category: body
+    subcategory: body_type
+    confidence: high
+  muscular:
+    category: body
+    subcategory: body_type
+    confidence: high
+  petite:
+    category: body
+    subcategory: body_type
+    confidence: high
+  plump:
+    category: body
+    subcategory: body_type
+    confidence: high
+  tall:
+    category: body
+    subcategory: body_type
+    confidence: high
+  chibi:
+    category: body
+    subcategory: body_type
+    confidence: high
+
+  # ── body/body_features ──
+  animal_ears:
+    category: body
+    subcategory: body_features
+    confidence: high
+  cat_ears:
+    category: body
+    subcategory: body_features
+    confidence: high
+  dog_ears:
+    category: body
+    subcategory: body_features
+    confidence: high
+  fox_ears:
+    category: body
+    subcategory: body_features
+    confidence: high
+  rabbit_ears:
+    category: body
+    subcategory: body_features
+    confidence: high
+  pointy_ears:
+    category: body
+    subcategory: body_features
+    confidence: high
+  elf_ears:
+    category: body
+    subcategory: body_features
+    confidence: high
+  horns:
+    category: body
+    subcategory: body_features
+    confidence: high
+  wings:
+    category: body
+    subcategory: body_features
+    confidence: high
+  tail:
+    category: body
+    subcategory: body_features
+    confidence: high
+  cat_tail:
+    category: body
+    subcategory: body_features
+    confidence: high
+  fox_tail:
+    category: body
+    subcategory: body_features
+    confidence: high
+  multiple_tails:
+    category: body
+    subcategory: body_features
+    confidence: high
+  collarbone:
+    category: body
+    subcategory: body_features
+    confidence: high
+  navel:
+    category: body
+    subcategory: body_features
+    confidence: high
+  armpits:
+    category: body
+    subcategory: body_features
+    confidence: high
+
+  # ── body/face ──
+  face:
+    category: body
+    subcategory: face
+    confidence: high
+  facial_mark:
+    category: body
+    subcategory: face
+    confidence: medium
+  mole:
+    category: body
+    subcategory: face
+    confidence: high
+  freckles:
+    category: body
+    subcategory: face
+    confidence: high
+  beauty_mark:
+    category: body
+    subcategory: face
+    confidence: high
+  face_stain:
+    category: body
+    subcategory: face
+    confidence: medium
+
+  # ── body/genitalia ──
+  penis:
+    category: body
+    subcategory: genitalia
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  pussy:
+    category: body
+    subcategory: genitalia
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  testicles:
+    category: body
+    subcategory: genitalia
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  vagina:
+    category: body
+    subcategory: genitalia
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  clitoris:
+    category: body
+    subcategory: genitalia
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  anus:
+    category: body
+    subcategory: genitalia
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+
+  # ── body/breasts ──
+  breasts:
+    category: body
+    subcategory: breasts
+    confidence: high
+  small_breasts:
+    category: body
+    subcategory: breasts
+    confidence: high
+  large_breasts:
+    category: body
+    subcategory: breasts
+    confidence: high
+  huge_breasts:
+    category: body
+    subcategory: breasts
+    confidence: high
+  flat_chest:
+    category: body
+    subcategory: breasts
+    confidence: high
+  nipples:
+    category: body
+    subcategory: breasts
+    confidence: high
+    safety_route: sensitive
+    renderer_allowed: false
+  areola:
+    category: body
+    subcategory: breasts
+    confidence: high
+    safety_route: sensitive
+    renderer_allowed: false
+
+  # ── body/body_fluids ──
+  sweat:
+    category: body
+    subcategory: body_fluids
+    confidence: high
+  tears:
+    category: body
+    subcategory: body_fluids
+    confidence: high
+  saliva:
+    category: body
+    subcategory: body_fluids
+    confidence: high
+  drool:
+    category: body
+    subcategory: body_fluids
+    confidence: high
+  drooling:
+    category: body
+    subcategory: body_fluids
+    confidence: high
+  cum:
+    category: body
+    subcategory: body_fluids
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  semen:
+    category: body
+    subcategory: body_fluids
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  blood:
+    category: body
+    subcategory: body_fluids
+    confidence: high
+    safety_route: violence
+    renderer_allowed: false
+
+  # ── body/facial_hair ──
+  beard:
+    category: body
+    subcategory: facial_hair
+    confidence: high
+  mustache:
+    category: body
+    subcategory: facial_hair
+    confidence: high
+  stubble:
+    category: body
+    subcategory: facial_hair
+    confidence: high
+  sideburns:
+    category: body
+    subcategory: facial_hair
+    confidence: high
+
+  # ── body/face_anatomy ──
+  nose:
+    category: body
+    subcategory: face_anatomy
+    confidence: high
+  mouth:
+    category: body
+    subcategory: face_anatomy
+    confidence: high
+  lips:
+    category: body
+    subcategory: face_anatomy
+    confidence: high
+  teeth:
+    category: body
+    subcategory: face_anatomy
+    confidence: high
+  ears:
+    category: body
+    subcategory: face_anatomy
+    confidence: high
+
+  # ── body/face_makeup ──
+  makeup:
+    category: body
+    subcategory: face_makeup
+    confidence: high
+  eyeliner:
+    category: body
+    subcategory: face_makeup
+    confidence: high
+  eyeshadow:
+    category: body
+    subcategory: face_makeup
+    confidence: high
+  lipstick:
+    category: body
+    subcategory: face_makeup
+    confidence: high
+  facepaint:
+    category: body
+    subcategory: face_makeup
+    confidence: high
+  blush:
+    category: body
+    subcategory: face_makeup
+    confidence: high
+
+  # ── body/face_piercing ──
+  piercing:
+    category: body
+    subcategory: face_piercing
+    confidence: medium
+  lip_piercing:
+    category: body
+    subcategory: face_piercing
+    confidence: high
+  eyebrow_piercing:
+    category: body
+    subcategory: face_piercing
+    confidence: high
+  nose_piercing:
+    category: body
+    subcategory: face_piercing
+    confidence: high
+  ear_piercing:
+    category: body
+    subcategory: face_piercing
+    confidence: high
+
+  # ── body/face_injury ──
+  bruise_on_face:
+    category: body
+    subcategory: face_injury
+    confidence: high
+    safety_route: violence
+  bandage_on_face:
+    category: body
+    subcategory: face_injury
+    confidence: high
+  bandaid_on_face:
+    category: body
+    subcategory: face_injury
+    confidence: high
+  stitched_face:
+    category: body
+    subcategory: face_injury
+    confidence: high
+    safety_route: violence
+
+  # ── clothing/handwear ──
+  gloves:
+    category: clothing
+    subcategory: handwear
+    confidence: high
+  fingerless_gloves:
+    category: clothing
+    subcategory: handwear
+    confidence: high
+  elbow_gloves:
+    category: clothing
+    subcategory: handwear
+    confidence: high
+  bridal_gauntlets:
+    category: clothing
+    subcategory: handwear
+    confidence: high
+  wrist_cuffs:
+    category: clothing
+    subcategory: handwear
+    confidence: medium
+  arm_warmers:
+    category: clothing
+    subcategory: handwear
+    confidence: high
+
+  # ── clothing/footwear ──
+  shoes:
+    category: clothing
+    subcategory: footwear
+    confidence: high
+  mary_janes:
+    category: clothing
+    subcategory: footwear
+    confidence: high
+    parent: shoes
+  boots:
+    category: clothing
+    subcategory: footwear
+    confidence: high
+  heels:
+    category: clothing
+    subcategory: footwear
+    confidence: high
+  high_heels:
+    category: clothing
+    subcategory: footwear
+    confidence: high
+    parent: heels
+  sandals:
+    category: clothing
+    subcategory: footwear
+    confidence: high
+  sneakers:
+    category: clothing
+    subcategory: footwear
+    confidence: high
+  loafers:
+    category: clothing
+    subcategory: footwear
+    confidence: high
+  barefoot:
+    category: clothing
+    subcategory: footwear
+    confidence: high
+
+  # ── clothing/legwear ──
+  socks:
+    category: clothing
+    subcategory: legwear
+    confidence: high
+  thighhighs:
+    category: clothing
+    subcategory: legwear
+    confidence: high
+  stockings:
+    category: clothing
+    subcategory: legwear
+    confidence: high
+  pantyhose:
+    category: clothing
+    subcategory: legwear
+    confidence: high
+  fishnets:
+    category: clothing
+    subcategory: legwear
+    confidence: high
+  leg_garter:
+    category: clothing
+    subcategory: legwear
+    confidence: high
+
+  # ── clothing/headwear ──
+  hat:
+    category: clothing
+    subcategory: headwear
+    confidence: high
+  beret:
+    category: clothing
+    subcategory: headwear
+    confidence: high
+  crown:
+    category: clothing
+    subcategory: headwear
+    confidence: high
+  helmet:
+    category: clothing
+    subcategory: headwear
+    confidence: high
+  hairband:
+    category: clothing
+    subcategory: headwear
+    confidence: high
+  hair_ribbon:
+    category: clothing
+    subcategory: headwear
+    confidence: high
+  hair_ornament:
+    category: clothing
+    subcategory: headwear
+    confidence: high
+  veil:
+    category: clothing
+    subcategory: headwear
+    confidence: high
+
+  # ── clothing/upper_body ──
+  shirt:
+    category: clothing
+    subcategory: upper_body
+    confidence: high
+  blouse:
+    category: clothing
+    subcategory: upper_body
+    confidence: high
+  tank_top:
+    category: clothing
+    subcategory: upper_body
+    confidence: high
+  hoodie:
+    category: clothing
+    subcategory: upper_body
+    confidence: high
+  sweater:
+    category: clothing
+    subcategory: upper_body
+    confidence: high
+  jacket:
+    category: clothing
+    subcategory: upper_body
+    confidence: high
+  vest:
+    category: clothing
+    subcategory: upper_body
+    confidence: high
+  t-shirt:
+    category: clothing
+    subcategory: upper_body
+    confidence: high
+
+  # ── clothing/lower_body ──
+  pants:
+    category: clothing
+    subcategory: lower_body
+    confidence: high
+  shorts:
+    category: clothing
+    subcategory: lower_body
+    confidence: high
+  jeans:
+    category: clothing
+    subcategory: lower_body
+    confidence: high
+  skirt:
+    category: clothing
+    subcategory: lower_body
+    confidence: high
+  pleated_skirt:
+    category: clothing
+    subcategory: lower_body
+    confidence: high
+    parent: skirt
+
+  # ── clothing/dress ──
+  dress:
+    category: clothing
+    subcategory: dress
+    confidence: high
+  china_dress:
+    category: clothing
+    subcategory: dress
+    confidence: high
+  cheongsam:
+    category: clothing
+    subcategory: dress
+    confidence: high
+  kimono:
+    category: clothing
+    subcategory: dress
+    confidence: high
+  yukata:
+    category: clothing
+    subcategory: dress
+    confidence: high
+  wedding_dress:
+    category: clothing
+    subcategory: dress
+    confidence: high
+  sailor_dress:
+    category: clothing
+    subcategory: dress
+    confidence: high
+
+  # ── clothing/outerwear ──
+  coat:
+    category: clothing
+    subcategory: outerwear
+    confidence: high
+  trench_coat:
+    category: clothing
+    subcategory: outerwear
+    confidence: high
+  cape:
+    category: clothing
+    subcategory: outerwear
+    confidence: high
+  cloak:
+    category: clothing
+    subcategory: outerwear
+    confidence: high
+  cardigan:
+    category: clothing
+    subcategory: outerwear
+    confidence: high
+  blazer:
+    category: clothing
+    subcategory: outerwear
+    confidence: high
+  overcoat:
+    category: clothing
+    subcategory: outerwear
+    confidence: high
+  poncho:
+    category: clothing
+    subcategory: outerwear
+    confidence: high
+
+  # ── clothing/underwear ──
+  underwear:
+    category: clothing
+    subcategory: underwear
+    confidence: high
+  panties:
+    category: clothing
+    subcategory: underwear
+    confidence: high
+  bra:
+    category: clothing
+    subcategory: underwear
+    confidence: high
+  lingerie:
+    category: clothing
+    subcategory: underwear
+    confidence: high
+  camisole:
+    category: clothing
+    subcategory: underwear
+    confidence: high
+  boxers:
+    category: clothing
+    subcategory: underwear
+    confidence: high
+  briefs:
+    category: clothing
+    subcategory: underwear
+    confidence: high
+  fundoshi:
+    category: clothing
+    subcategory: underwear
+    confidence: high
+
+  # ── clothing/accessory ──
+  necklace:
+    category: clothing
+    subcategory: accessory
+    confidence: high
+  earrings:
+    category: clothing
+    subcategory: accessory
+    confidence: high
+  ring:
+    category: clothing
+    subcategory: accessory
+    confidence: high
+  bracelet:
+    category: clothing
+    subcategory: accessory
+    confidence: high
+  watch:
+    category: clothing
+    subcategory: accessory
+    confidence: high
+  choker:
+    category: clothing
+    subcategory: accessory
+    confidence: high
+  belt:
+    category: clothing
+    subcategory: accessory
+    confidence: high
+  scarf:
+    category: clothing
+    subcategory: accessory
+    confidence: high
+  bowtie:
+    category: clothing
+    subcategory: accessory
+    confidence: high
+  necktie:
+    category: clothing
+    subcategory: accessory
+    confidence: high
+  ribbon:
+    category: clothing
+    subcategory: accessory
+    confidence: high
+
+  # ── clothing/fetish_wear ──
+  latex:
+    category: clothing
+    subcategory: fetish_wear
+    confidence: high
+  harness:
+    category: clothing
+    subcategory: fetish_wear
+    confidence: high
+  collar:
+    category: clothing
+    subcategory: fetish_wear
+    confidence: high
+  leash:
+    category: clothing
+    subcategory: fetish_wear
+    confidence: high
+  bodystocking:
+    category: clothing
+    subcategory: fetish_wear
+    confidence: high
+  leotard:
+    category: clothing
+    subcategory: fetish_wear
+    confidence: medium
+    note: "体操/舞蹈服 vs fetish 向，需 context 判断"
+  blindfold:
+    category: clothing
+    subcategory: fetish_wear
+    confidence: high
+  gag:
+    category: clothing
+    subcategory: fetish_wear
+    confidence: high
+  handcuffs:
+    category: clothing
+    subcategory: fetish_wear
+    confidence: high
+
+  # ── clothing/clothing_state ──
+  open_clothes:
+    category: clothing
+    subcategory: clothing_state
+    confidence: high
+  torn_clothes:
+    category: clothing
+    subcategory: clothing_state
+    confidence: high
+  clothes_lift:
+    category: clothing
+    subcategory: clothing_state
+    confidence: high
+  pulled_down:
+    category: clothing
+    subcategory: clothing_state
+    confidence: medium
+  shirt_lift:
+    category: clothing
+    subcategory: clothing_state
+    confidence: high
+  underwear_only:
+    category: clothing
+    subcategory: clothing_state
+    confidence: high
+  topless:
+    category: clothing
+    subcategory: clothing_state
+    confidence: high
+    safety_route: sensitive
+  bottomless:
+    category: clothing
+    subcategory: clothing_state
+    confidence: high
+    safety_route: sensitive
+  nude:
+    category: clothing
+    subcategory: clothing_state
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  partially_clothed:
+    category: clothing
+    subcategory: clothing_state
+    confidence: medium
+
+  # ── clothing/uniform ──
+  school_uniform:
+    category: clothing
+    subcategory: uniform
+    confidence: high
+  serafuku:
+    category: clothing
+    subcategory: uniform
+    confidence: high
+  sailor_uniform:
+    category: clothing
+    subcategory: uniform
+    confidence: high
+  military_uniform:
+    category: clothing
+    subcategory: uniform
+    confidence: high
+  police_uniform:
+    category: clothing
+    subcategory: uniform
+    confidence: high
+  nurse_uniform:
+    category: clothing
+    subcategory: uniform
+    confidence: high
+  gym_uniform:
+    category: clothing
+    subcategory: uniform
+    confidence: high
+  maid_uniform:
+    category: clothing
+    subcategory: uniform
+    confidence: high
+
+  # ── clothing/swimwear ──
+  swimsuit:
+    category: clothing
+    subcategory: swimwear
+    confidence: high
+  bikini:
+    category: clothing
+    subcategory: swimwear
+    confidence: high
+  one-piece_swimsuit:
+    category: clothing
+    subcategory: swimwear
+    confidence: high
+  competition_swimsuit:
+    category: clothing
+    subcategory: swimwear
+    confidence: high
+  school_swimsuit:
+    category: clothing
+    subcategory: swimwear
+    confidence: high
+  micro_bikini:
+    category: clothing
+    subcategory: swimwear
+    confidence: high
+  string_bikini:
+    category: clothing
+    subcategory: swimwear
+    confidence: high
+
+  # ── clothing/skin_exposure ──
+  bare_shoulders:
+    category: clothing
+    subcategory: skin_exposure
+    confidence: high
+  bare_back:
+    category: clothing
+    subcategory: skin_exposure
+    confidence: high
+  bare_arms:
+    category: clothing
+    subcategory: skin_exposure
+    confidence: high
+  bare_legs:
+    category: clothing
+    subcategory: skin_exposure
+    confidence: high
+  bare_midriff:
+    category: clothing
+    subcategory: skin_exposure
+    confidence: high
+  bare_thighs:
+    category: clothing
+    subcategory: skin_exposure
+    confidence: high
+
+  # ── clothing/sleeves ──
+  sleeves:
+    category: clothing
+    subcategory: sleeves
+    confidence: high
+  long_sleeves:
+    category: clothing
+    subcategory: sleeves
+    confidence: high
+  short_sleeves:
+    category: clothing
+    subcategory: sleeves
+    confidence: high
+  sleeveless:
+    category: clothing
+    subcategory: sleeves
+    confidence: high
+  detached_sleeves:
+    category: clothing
+    subcategory: sleeves
+    confidence: high
+  puffy_sleeves:
+    category: clothing
+    subcategory: sleeves
+    confidence: high
+  sleeves_past_wrists:
+    category: clothing
+    subcategory: sleeves
+    confidence: high
+  wide_sleeves:
+    category: clothing
+    subcategory: sleeves
+    confidence: high
+
+  # ── clothing/garment_detail ──
+  buttons:
+    category: clothing
+    subcategory: garment_detail
+    confidence: high
+  frilled:
+    category: clothing
+    subcategory: garment_detail
+    confidence: high
+  lace:
+    category: clothing
+    subcategory: garment_detail
+    confidence: high
+  zipper:
+    category: clothing
+    subcategory: garment_detail
+    confidence: high
+  pocket:
+    category: clothing
+    subcategory: garment_detail
+    confidence: high
+  collar:
+    category: clothing
+    subcategory: garment_detail
+    confidence: high
+  buckle:
+    category: clothing
+    subcategory: garment_detail
+    confidence: high
+  bow:
+    category: clothing
+    subcategory: garment_detail
+    confidence: high
+  embroidery:
+    category: clothing
+    subcategory: garment_detail
+    confidence: high
+  hood:
+    category: clothing
+    subcategory: garment_detail
+    confidence: high
+  ribbon_trim:
+    category: clothing
+    subcategory: garment_detail
+    confidence: medium
+
+  # ── clothing/pattern ──
+  striped:
+    category: clothing
+    subcategory: pattern
+    confidence: high
+  plaid:
+    category: clothing
+    subcategory: pattern
+    confidence: high
+  polka_dot:
+    category: clothing
+    subcategory: pattern
+    confidence: high
+  argyle:
+    category: clothing
+    subcategory: pattern
+    confidence: high
+  animal_print:
+    category: clothing
+    subcategory: pattern
+    confidence: high
+  camouflage:
+    category: clothing
+    subcategory: pattern
+    confidence: high
+  floral_print:
+    category: clothing
+    subcategory: pattern
+    confidence: high
+  checkered:
+    category: clothing
+    subcategory: pattern
+    confidence: high
+  star_pattern:
+    category: clothing
+    subcategory: pattern
+    confidence: high
+  heart_pattern:
+    category: clothing
+    subcategory: pattern
+    confidence: high
+
+  # ── clothing/armor ──
+  armor:
+    category: clothing
+    subcategory: armor
+    confidence: high
+  breastplate:
+    category: clothing
+    subcategory: armor
+    confidence: high
+  shoulder_armor:
+    category: clothing
+    subcategory: armor
+    confidence: high
+  gauntlets:
+    category: clothing
+    subcategory: armor
+    confidence: high
+  greaves:
+    category: clothing
+    subcategory: armor
+    confidence: high
+  armored_boots:
+    category: clothing
+    subcategory: armor
+    confidence: high
+  bikini_armor:
+    category: clothing
+    subcategory: armor
+    confidence: high
+
+  # ── clothing/costume ──
+  costume:
+    category: clothing
+    subcategory: costume
+    confidence: medium
+  bunny_suit:
+    category: clothing
+    subcategory: costume
+    confidence: high
+  santa_costume:
+    category: clothing
+    subcategory: costume
+    confidence: high
+  halloween_costume:
+    category: clothing
+    subcategory: costume
+    confidence: high
+  magical_girl_outfit:
+    category: clothing
+    subcategory: costume
+    confidence: high
+  idol_costume:
+    category: clothing
+    subcategory: costume
+    confidence: high
+  cheerleader:
+    category: clothing
+    subcategory: costume
+    confidence: high
+
+  # ── clothing/suit ──
+  suit:
+    category: clothing
+    subcategory: suit
+    confidence: high
+  tuxedo:
+    category: clothing
+    subcategory: suit
+    confidence: high
+  pantsuit:
+    category: clothing
+    subcategory: suit
+    confidence: high
+
+  # ── character ──
+  solo:
+    category: character
+    subcategory: subject_count
+    confidence: high
+  1girl:
+    category: character
+    subcategory: subject_count
+    confidence: high
+  1boy:
+    category: character
+    subcategory: subject_count
+    confidence: high
+  2girls:
+    category: character
+    subcategory: subject_count
+    confidence: high
+  2boys:
+    category: character
+    subcategory: subject_count
+    confidence: high
+  multiple_girls:
+    category: character
+    subcategory: subject_count
+    confidence: high
+  multiple_boys:
+    category: character
+    subcategory: subject_count
+    confidence: high
+  crowd:
+    category: character
+    subcategory: subject_count
+    confidence: high
+  no_humans:
+    category: character
+    subcategory: subject_count
+    confidence: high
+
+  elf:
+    category: character
+    subcategory: species
+    confidence: high
+  catgirl:
+    category: character
+    subcategory: species
+    confidence: high
+  robot:
+    category: character
+    subcategory: species
+    confidence: high
+  kitsune:
+    category: character
+    subcategory: species
+    confidence: high
+  mermaid:
+    category: character
+    subcategory: species
+    confidence: high
+  fairy:
+    category: character
+    subcategory: species
+    confidence: high
+  angel:
+    category: character
+    subcategory: species
+    confidence: high
+  demon:
+    category: character
+    subcategory: species
+    confidence: high
+  succubus:
+    category: character
+    subcategory: species
+    confidence: high
+  vampire:
+    category: character
+    subcategory: species
+    confidence: high
+  werewolf:
+    category: character
+    subcategory: species
+    confidence: high
+  zombie:
+    category: character
+    subcategory: species
+    confidence: high
+  slime:
+    category: character
+    subcategory: species
+    confidence: high
+  centaur:
+    category: character
+    subcategory: species
+    confidence: high
+  lamia:
+    category: character
+    subcategory: species
+    confidence: high
+  harpy:
+    category: character
+    subcategory: species
+    confidence: high
+  dragon_girl:
+    category: character
+    subcategory: species
+    confidence: high
+  nekomimi:
+    category: character
+    subcategory: species
+    confidence: high
+  inumimi:
+    category: character
+    subcategory: species
+    confidence: high
+  kitsunemimi:
+    category: character
+    subcategory: species
+    confidence: high
+
+  maid:
+    category: character
+    subcategory: role
+    confidence: high
+  knight:
+    category: character
+    subcategory: role
+    confidence: high
+  idol:
+    category: character
+    subcategory: role
+    confidence: high
+  doctor:
+    category: character
+    subcategory: role
+    confidence: high
+  teacher:
+    category: character
+    subcategory: role
+    confidence: high
+  student:
+    category: character
+    subcategory: role
+    confidence: high
+  nurse:
+    category: character
+    subcategory: role
+    confidence: high
+  police:
+    category: character
+    subcategory: role
+    confidence: high
+  nun:
+    category: character
+    subcategory: role
+    confidence: high
+  witch:
+    category: character
+    subcategory: role
+    confidence: high
+  wizard:
+    category: character
+    subcategory: role
+    confidence: high
+  princess:
+    category: character
+    subcategory: role
+    confidence: high
+  queen:
+    category: character
+    subcategory: role
+    confidence: high
+  king:
+    category: character
+    subcategory: role
+    confidence: high
+  warrior:
+    category: character
+    subcategory: role
+    confidence: high
+  samurai:
+    category: character
+    subcategory: role
+    confidence: high
+  ninja:
+    category: character
+    subcategory: role
+    confidence: high
+  pirate:
+    category: character
+    subcategory: role
+    confidence: high
+  waitress:
+    category: character
+    subcategory: role
+    confidence: high
+  secretary:
+    category: character
+    subcategory: role
+    confidence: high
+
+  child:
+    category: character
+    subcategory: age_group
+    confidence: high
+  loli:
+    category: character
+    subcategory: age_group
+    confidence: high
+  shota:
+    category: character
+    subcategory: age_group
+    confidence: high
+  teenager:
+    category: character
+    subcategory: age_group
+    confidence: high
+  adult:
+    category: character
+    subcategory: age_group
+    confidence: high
+  mature:
+    category: character
+    subcategory: age_group
+    confidence: high
+  elder:
+    category: character
+    subcategory: age_group
+    confidence: high
+
+  male:
+    category: character
+    subcategory: gender
+    confidence: high
+  female:
+    category: character
+    subcategory: gender
+    confidence: high
+  otoko_no_ko:
+    category: character
+    subcategory: gender
+    confidence: high
+  crossdressing:
+    category: character
+    subcategory: gender
+    confidence: high
+  futanari:
+    category: character
+    subcategory: gender
+    confidence: high
+
+  couple:
+    category: character
+    subcategory: relationship
+    confidence: high
+  brother_and_sister:
+    category: character
+    subcategory: relationship
+    confidence: high
+  brothers:
+    category: character
+    subcategory: relationship
+    confidence: high
+  sisters:
+    category: character
+    subcategory: relationship
+    confidence: high
+  twins:
+    category: character
+    subcategory: relationship
+    confidence: high
+  harem:
+    category: character
+    subcategory: relationship
+    confidence: high
+  family:
+    category: character
+    subcategory: relationship
+    confidence: high
+
+  # ── pose ──
+  standing:
+    category: pose
+    subcategory: body_pose
+    confidence: high
+  sitting:
+    category: pose
+    subcategory: body_pose
+    confidence: high
+  lying:
+    category: pose
+    subcategory: body_pose
+    confidence: high
+  kneeling:
+    category: pose
+    subcategory: body_pose
+    confidence: high
+  crouching:
+    category: pose
+    subcategory: body_pose
+    confidence: high
+  on_back:
+    category: pose
+    subcategory: body_pose
+    confidence: high
+  on_stomach:
+    category: pose
+    subcategory: body_pose
+    confidence: high
+  all_fours:
+    category: pose
+    subcategory: body_pose
+    confidence: high
+  spread_legs:
+    category: pose
+    subcategory: body_pose
+    confidence: high
+  crossed_legs:
+    category: pose
+    subcategory: body_pose
+    confidence: high
+
+  hand_on_hip:
+    category: pose
+    subcategory: gesture
+    confidence: high
+  peace_sign:
+    category: pose
+    subcategory: gesture
+    confidence: high
+  thumbs_up:
+    category: pose
+    subcategory: gesture
+    confidence: high
+  arms_crossed:
+    category: pose
+    subcategory: gesture
+    confidence: high
+  arms_behind_back:
+    category: pose
+    subcategory: gesture
+    confidence: high
+  hand_up:
+    category: pose
+    subcategory: gesture
+    confidence: high
+  pointing:
+    category: pose
+    subcategory: gesture
+    confidence: high
+  waving:
+    category: pose
+    subcategory: gesture
+    confidence: high
+  v_sign:
+    category: pose
+    subcategory: gesture
+    confidence: high
+
+  hug:
+    category: pose
+    subcategory: interaction
+    confidence: high
+  holding_hands:
+    category: pose
+    subcategory: interaction
+    confidence: high
+  carrying:
+    category: pose
+    subcategory: interaction
+    confidence: high
+  piggyback:
+    category: pose
+    subcategory: interaction
+    confidence: high
+  princess_carry:
+    category: pose
+    subcategory: interaction
+    confidence: high
+  handshake:
+    category: pose
+    subcategory: interaction
+    confidence: high
+  highfive:
+    category: pose
+    subcategory: interaction
+    confidence: high
+  embrace:
+    category: pose
+    subcategory: interaction
+    confidence: high
+  cuddling:
+    category: pose
+    subcategory: interaction
+    confidence: high
+
+  running:
+    category: pose
+    subcategory: action
+    confidence: high
+  walking:
+    category: pose
+    subcategory: action
+    confidence: high
+  jumping:
+    category: pose
+    subcategory: action
+    confidence: high
+  flying:
+    category: pose
+    subcategory: action
+    confidence: high
+  holding:
+    category: pose
+    subcategory: action
+    confidence: high
+  grabbing:
+    category: pose
+    subcategory: action
+    confidence: high
+  reaching:
+    category: pose
+    subcategory: action
+    confidence: high
+  adjusting_clothing:
+    category: pose
+    subcategory: action
+    confidence: high
+  kicking:
+    category: pose
+    subcategory: action
+    confidence: high
+  punching:
+    category: pose
+    subcategory: action
+    confidence: high
+  stretching:
+    category: pose
+    subcategory: action
+    confidence: high
+  climbing:
+    category: pose
+    subcategory: action
+    confidence: high
+
+  looking_at_viewer:
+    category: pose
+    subcategory: gaze
+    confidence: high
+  looking_away:
+    category: pose
+    subcategory: gaze
+    confidence: high
+  looking_back:
+    category: pose
+    subcategory: gaze
+    confidence: high
+  looking_up:
+    category: pose
+    subcategory: gaze
+    confidence: high
+  looking_down:
+    category: pose
+    subcategory: gaze
+    confidence: high
+  eye_contact:
+    category: pose
+    subcategory: gaze
+    confidence: high
+  closed_eyes:
+    category: pose
+    subcategory: gaze
+    confidence: high
+
+  sex:
+    category: pose
+    subcategory: sexual_act
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  fellatio:
+    category: pose
+    subcategory: sexual_act
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  cunnilingus:
+    category: pose
+    subcategory: sexual_act
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  paizuri:
+    category: pose
+    subcategory: sexual_act
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  masturbation:
+    category: pose
+    subcategory: sexual_act
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  creampie:
+    category: pose
+    subcategory: sexual_act
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  anal:
+    category: pose
+    subcategory: sexual_act
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  vaginal:
+    category: pose
+    subcategory: sexual_act
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+
+  bondage:
+    category: pose
+    subcategory: restraint
+    confidence: high
+    safety_route: sensitive
+  tied_up:
+    category: pose
+    subcategory: restraint
+    confidence: high
+    safety_route: sensitive
+  shibari:
+    category: pose
+    subcategory: restraint
+    confidence: high
+    safety_route: adult
+
+  # ── expression ──
+  smile:
+    category: expression
+    subcategory: emotion
+    confidence: high
+  angry:
+    category: expression
+    subcategory: emotion
+    confidence: high
+  crying:
+    category: expression
+    subcategory: emotion
+    confidence: high
+  sad:
+    category: expression
+    subcategory: emotion
+    confidence: high
+  surprised:
+    category: expression
+    subcategory: emotion
+    confidence: high
+  embarrassed:
+    category: expression
+    subcategory: emotion
+    confidence: high
+  nervous:
+    category: expression
+    subcategory: emotion
+    confidence: high
+  scared:
+    category: expression
+    subcategory: emotion
+    confidence: high
+  expressionless:
+    category: expression
+    subcategory: emotion
+    confidence: high
+  blush:
+    category: expression
+    subcategory: emotion
+    confidence: high
+
+  open_mouth:
+    category: expression
+    subcategory: mouth
+    confidence: high
+  closed_mouth:
+    category: expression
+    subcategory: mouth
+    confidence: high
+  grin:
+    category: expression
+    subcategory: mouth
+    confidence: high
+  pout:
+    category: expression
+    subcategory: mouth
+    confidence: high
+  parted_lips:
+    category: expression
+    subcategory: mouth
+    confidence: high
+  lip_bite:
+    category: expression
+    subcategory: mouth
+    confidence: high
+  tongue_out:
+    category: expression
+    subcategory: mouth
+    confidence: high
+
+  half-closed_eyes:
+    category: expression
+    subcategory: eye_expression
+    confidence: high
+  wink:
+    category: expression
+    subcategory: eye_expression
+    confidence: high
+  narrowed_eyes:
+    category: expression
+    subcategory: eye_expression
+    confidence: high
+  rolling_eyes:
+    category: expression
+    subcategory: eye_expression
+    confidence: high
+  heart-shaped_eyes:
+    category: expression
+    subcategory: eye_expression
+    confidence: high
+  crying_with_eyes_open:
+    category: expression
+    subcategory: eye_expression
+    confidence: high
+
+  ahegao:
+    category: expression
+    subcategory: ahegao
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+
+  # ── composition ──
+  full_body:
+    category: composition
+    subcategory: framing
+    confidence: high
+  upper_body:
+    category: composition
+    subcategory: framing
+    confidence: high
+  cowboy_shot:
+    category: composition
+    subcategory: framing
+    confidence: high
+  close-up:
+    category: composition
+    subcategory: framing
+    confidence: high
+  portrait:
+    category: composition
+    subcategory: framing
+    confidence: high
+  headshot:
+    category: composition
+    subcategory: framing
+    confidence: high
+
+  from_above:
+    category: composition
+    subcategory: camera_angle
+    confidence: high
+  from_below:
+    category: composition
+    subcategory: camera_angle
+    confidence: high
+  from_side:
+    category: composition
+    subcategory: camera_angle
+    confidence: high
+  from_behind:
+    category: composition
+    subcategory: camera_angle
+    confidence: high
+  dutch_angle:
+    category: composition
+    subcategory: camera_angle
+    confidence: high
+  bird's_eye_view:
+    category: composition
+    subcategory: camera_angle
+    confidence: high
+  worm's_eye_view:
+    category: composition
+    subcategory: camera_angle
+    confidence: high
+
+  wide_shot:
+    category: composition
+    subcategory: shot_type
+    confidence: high
+  panorama:
+    category: composition
+    subcategory: shot_type
+    confidence: high
+  split_screen:
+    category: composition
+    subcategory: shot_type
+    confidence: high
+  multiple_views:
+    category: composition
+    subcategory: shot_type
+    confidence: high
+
+  solo_focus:
+    category: composition
+    subcategory: focus
+    confidence: high
+  male_focus:
+    category: composition
+    subcategory: focus
+    confidence: high
+  female_focus:
+    category: composition
+    subcategory: focus
+    confidence: high
+  centered:
+    category: composition
+    subcategory: focus
+    confidence: high
+  rule_of_thirds:
+    category: composition
+    subcategory: focus
+    confidence: medium
+  symmetrical_composition:
+    category: composition
+    subcategory: focus
+    confidence: medium
+
+  pov:
+    category: composition
+    subcategory: viewpoint
+    confidence: high
+  profile:
+    category: composition
+    subcategory: viewpoint
+    confidence: high
+  facing_viewer:
+    category: composition
+    subcategory: viewpoint
+    confidence: high
+
+  chinese_text:
+    category: composition
+    subcategory: text
+    confidence: high
+  english_text:
+    category: composition
+    subcategory: text
+    confidence: high
+  logo:
+    category: composition
+    subcategory: text
+    confidence: high
+  watermark:
+    category: composition
+    subcategory: text
+    confidence: high
+  signature:
+    category: composition
+    subcategory: text
+    confidence: high
+
+  hair_censor:
+    category: composition
+    subcategory: censor
+    confidence: high
+  steam_censor:
+    category: composition
+    subcategory: censor
+    confidence: high
+  light_censor:
+    category: composition
+    subcategory: censor
+    confidence: high
+  mosaic:
+    category: composition
+    subcategory: censor
+    confidence: high
+  pixelated:
+    category: composition
+    subcategory: censor
+    confidence: high
+  black_bar:
+    category: composition
+    subcategory: censor
+    confidence: high
+  white_bar:
+    category: composition
+    subcategory: censor
+    confidence: high
+
+  # ── scene ──
+  bedroom:
+    category: scene
+    subcategory: location
+    confidence: high
+  classroom:
+    category: scene
+    subcategory: location
+    confidence: high
+  kitchen:
+    category: scene
+    subcategory: location
+    confidence: high
+  city_street:
+    category: scene
+    subcategory: location
+    confidence: high
+  forest:
+    category: scene
+    subcategory: location
+    confidence: high
+  beach:
+    category: scene
+    subcategory: location
+    confidence: high
+  rooftop:
+    category: scene
+    subcategory: location
+    confidence: high
+  library:
+    category: scene
+    subcategory: location
+    confidence: high
+  cafe:
+    category: scene
+    subcategory: location
+    confidence: high
+  hospital:
+    category: scene
+    subcategory: location
+    confidence: high
+  dungeon:
+    category: scene
+    subcategory: location
+    confidence: high
+  bathroom:
+    category: scene
+    subcategory: location
+    confidence: high
+  office:
+    category: scene
+    subcategory: location
+    confidence: high
+  park:
+    category: scene
+    subcategory: location
+    confidence: high
+  temple:
+    category: scene
+    subcategory: location
+    confidence: high
+  shrine:
+    category: scene
+    subcategory: location
+    confidence: high
+  garden:
+    category: scene
+    subcategory: location
+    confidence: high
+  pool:
+    category: scene
+    subcategory: location
+    confidence: high
+  street:
+    category: scene
+    subcategory: location
+    confidence: high
+  alley:
+    category: scene
+    subcategory: location
+    confidence: high
+
+  simple_background:
+    category: scene
+    subcategory: background
+    confidence: high
+  detailed_background:
+    category: scene
+    subcategory: background
+    confidence: high
+  gradient_background:
+    category: scene
+    subcategory: background
+    confidence: high
+  transparent_background:
+    category: scene
+    subcategory: background
+    confidence: high
+  white_background:
+    category: scene
+    subcategory: background
+    confidence: high
+  black_background:
+    category: scene
+    subcategory: background
+    confidence: high
+
+  rain:
+    category: scene
+    subcategory: weather
+    confidence: high
+  snow:
+    category: scene
+    subcategory: weather
+    confidence: high
+  fog:
+    category: scene
+    subcategory: weather
+    confidence: high
+  cloudy:
+    category: scene
+    subcategory: weather
+    confidence: high
+  thunderstorm:
+    category: scene
+    subcategory: weather
+    confidence: high
+  rainbow:
+    category: scene
+    subcategory: weather
+    confidence: high
+
+  day:
+    category: scene
+    subcategory: time_of_day
+    confidence: high
+  night:
+    category: scene
+    subcategory: time_of_day
+    confidence: high
+  sunset:
+    category: scene
+    subcategory: time_of_day
+    confidence: high
+  sunrise:
+    category: scene
+    subcategory: time_of_day
+    confidence: high
+  twilight:
+    category: scene
+    subcategory: time_of_day
+    confidence: high
+  dawn:
+    category: scene
+    subcategory: time_of_day
+    confidence: high
+  dusk:
+    category: scene
+    subcategory: time_of_day
+    confidence: high
+  golden_hour:
+    category: scene
+    subcategory: time_of_day
+    confidence: high
+
+  window:
+    category: scene
+    subcategory: setting_detail
+    confidence: high
+  door:
+    category: scene
+    subcategory: setting_detail
+    confidence: high
+  mirror:
+    category: scene
+    subcategory: setting_detail
+    confidence: high
+  bed:
+    category: scene
+    subcategory: setting_detail
+    confidence: high
+  desk:
+    category: scene
+    subcategory: setting_detail
+    confidence: high
+  bookshelf:
+    category: scene
+    subcategory: setting_detail
+    confidence: high
+  stairs:
+    category: scene
+    subcategory: setting_detail
+    confidence: high
+  graffiti:
+    category: scene
+    subcategory: setting_detail
+    confidence: high
+  cobblestone:
+    category: scene
+    subcategory: setting_detail
+    confidence: high
+
+  indoors:
+    category: scene
+    subcategory: indoor_outdoor
+    confidence: high
+  outdoors:
+    category: scene
+    subcategory: indoor_outdoor
+    confidence: high
+  outside:
+    category: scene
+    subcategory: indoor_outdoor
+    confidence: high
+  inside:
+    category: scene
+    subcategory: indoor_outdoor
+    confidence: high
+
+  festival:
+    category: scene
+    subcategory: event
+    confidence: high
+  party:
+    category: scene
+    subcategory: event
+    confidence: high
+  wedding:
+    category: scene
+    subcategory: event
+    confidence: high
+  concert:
+    category: scene
+    subcategory: event
+    confidence: high
+  battle:
+    category: scene
+    subcategory: event
+    confidence: high
+  ceremony:
+    category: scene
+    subcategory: event
+    confidence: high
+  school_festival:
+    category: scene
+    subcategory: event
+    confidence: high
+
+  # ── lighting ──
+  sunlight:
+    category: lighting
+    subcategory: natural_light
+    confidence: high
+  moonlight:
+    category: lighting
+    subcategory: natural_light
+    confidence: high
+  starlight:
+    category: lighting
+    subcategory: natural_light
+    confidence: high
+  firelight:
+    category: lighting
+    subcategory: natural_light
+    confidence: high
+  candlelight:
+    category: lighting
+    subcategory: natural_light
+    confidence: high
+
+  neon_lights:
+    category: lighting
+    subcategory: artificial_light
+    confidence: high
+  fluorescent:
+    category: lighting
+    subcategory: artificial_light
+    confidence: high
+  lamp:
+    category: lighting
+    subcategory: artificial_light
+    confidence: high
+  spotlight:
+    category: lighting
+    subcategory: artificial_light
+    confidence: high
+  stage_light:
+    category: lighting
+    subcategory: artificial_light
+    confidence: high
+  monitor_glow:
+    category: lighting
+    subcategory: artificial_light
+    confidence: high
+
+  soft_lighting:
+    category: lighting
+    subcategory: light_quality
+    confidence: high
+  harsh_lighting:
+    category: lighting
+    subcategory: light_quality
+    confidence: high
+  rim_light:
+    category: lighting
+    subcategory: light_quality
+    confidence: high
+  backlighting:
+    category: lighting
+    subcategory: light_quality
+    confidence: high
+  dim_lighting:
+    category: lighting
+    subcategory: light_quality
+    confidence: high
+  bright:
+    category: lighting
+    subcategory: light_quality
+    confidence: high
+  dark:
+    category: lighting
+    subcategory: light_quality
+    confidence: high
+  cinematic_lighting:
+    category: lighting
+    subcategory: light_quality
+    confidence: medium
+  chiaroscuro:
+    category: lighting
+    subcategory: light_quality
+    confidence: medium
+  volumetric_lighting:
+    category: lighting
+    subcategory: light_quality
+    confidence: medium
+
+  lens_flare:
+    category: lighting
+    subcategory: light_effect
+    confidence: high
+  god_rays:
+    category: lighting
+    subcategory: light_effect
+    confidence: high
+  bloom:
+    category: lighting
+    subcategory: light_effect
+    confidence: high
+  sparkle:
+    category: lighting
+    subcategory: light_effect
+    confidence: high
+  reflection:
+    category: lighting
+    subcategory: light_effect
+    confidence: high
+  caustics:
+    category: lighting
+    subcategory: light_effect
+    confidence: high
+  light_particles:
+    category: lighting
+    subcategory: light_effect
+    confidence: high
+  dappled_light:
+    category: lighting
+    subcategory: light_effect
+    confidence: high
+
+  shadow:
+    category: lighting
+    subcategory: shadow
+    confidence: high
+  dark_shadow:
+    category: lighting
+    subcategory: shadow
+    confidence: high
+  ambient_occlusion:
+    category: lighting
+    subcategory: shadow
+    confidence: high
+  cast_shadow:
+    category: lighting
+    subcategory: shadow
+    confidence: high
+  silhouette:
+    category: lighting
+    subcategory: shadow
+    confidence: high
+
+  # ── object ──
+  book:
+    category: object
+    subcategory: held_item
+    confidence: high
+  umbrella:
+    category: object
+    subcategory: held_item
+    confidence: high
+  cup:
+    category: object
+    subcategory: held_item
+    confidence: high
+  bag:
+    category: object
+    subcategory: held_item
+    confidence: high
+  pen:
+    category: object
+    subcategory: held_item
+    confidence: high
+  fan:
+    category: object
+    subcategory: held_item
+    confidence: high
+  letter:
+    category: object
+    subcategory: held_item
+    confidence: high
+  flower_bouquet:
+    category: object
+    subcategory: held_item
+    confidence: high
+
+  vase:
+    category: object
+    subcategory: prop
+    confidence: high
+  clock:
+    category: object
+    subcategory: prop
+    confidence: high
+  painting:
+    category: object
+    subcategory: prop
+    confidence: high
+  cushion:
+    category: object
+    subcategory: prop
+    confidence: high
+  bottle:
+    category: object
+    subcategory: prop
+    confidence: high
+  plate:
+    category: object
+    subcategory: prop
+    confidence: high
+
+  rice:
+    category: object
+    subcategory: food
+    confidence: high
+  cake:
+    category: object
+    subcategory: food
+    confidence: high
+  ice_cream:
+    category: object
+    subcategory: food
+    confidence: high
+  coffee:
+    category: object
+    subcategory: food
+    confidence: high
+  tea:
+    category: object
+    subcategory: food
+    confidence: high
+  ramen:
+    category: object
+    subcategory: food
+    confidence: high
+  fruit:
+    category: object
+    subcategory: food
+    confidence: high
+  meat:
+    category: object
+    subcategory: food
+    confidence: high
+  bread:
+    category: object
+    subcategory: food
+    confidence: high
+
+  car:
+    category: object
+    subcategory: vehicle
+    confidence: high
+  bicycle:
+    category: object
+    subcategory: vehicle
+    confidence: high
+  train:
+    category: object
+    subcategory: vehicle
+    confidence: high
+  ship:
+    category: object
+    subcategory: vehicle
+    confidence: high
+  airplane:
+    category: object
+    subcategory: vehicle
+    confidence: high
+  motorcycle:
+    category: object
+    subcategory: vehicle
+    confidence: high
+
+  flower:
+    category: object
+    subcategory: nature_element
+    confidence: high
+  tree:
+    category: object
+    subcategory: nature_element
+    confidence: high
+  water:
+    category: object
+    subcategory: nature_element
+    confidence: high
+  rock:
+    category: object
+    subcategory: nature_element
+    confidence: high
+  grass:
+    category: object
+    subcategory: nature_element
+    confidence: high
+  cloud:
+    category: object
+    subcategory: nature_element
+    confidence: high
+  leaf:
+    category: object
+    subcategory: nature_element
+    confidence: high
+  petal:
+    category: object
+    subcategory: nature_element
+    confidence: high
+
+  sword:
+    category: object
+    subcategory: weapon
+    confidence: high
+  katana:
+    category: object
+    subcategory: weapon
+    confidence: high
+  gun:
+    category: object
+    subcategory: weapon
+    confidence: high
+  rifle:
+    category: object
+    subcategory: weapon
+    confidence: high
+  bow:
+    category: object
+    subcategory: weapon
+    confidence: high
+    note: "bow_(weapon); not to be confused with bow (ribbon)"
+  arrow:
+    category: object
+    subcategory: weapon
+    confidence: high
+  spear:
+    category: object
+    subcategory: weapon
+    confidence: high
+  shield:
+    category: object
+    subcategory: weapon
+    confidence: high
+  dagger:
+    category: object
+    subcategory: weapon
+    confidence: high
+  axe:
+    category: object
+    subcategory: weapon
+    confidence: high
+  scythe:
+    category: object
+    subcategory: weapon
+    confidence: high
+
+  guitar:
+    category: object
+    subcategory: instrument
+    confidence: high
+  piano:
+    category: object
+    subcategory: instrument
+    confidence: high
+  violin:
+    category: object
+    subcategory: instrument
+    confidence: high
+  flute:
+    category: object
+    subcategory: instrument
+    confidence: high
+  drum:
+    category: object
+    subcategory: instrument
+    confidence: high
+  trumpet:
+    category: object
+    subcategory: instrument
+    confidence: high
+  microphone:
+    category: object
+    subcategory: instrument
+    confidence: high
+
+  glass:
+    category: object
+    subcategory: material
+    confidence: medium
+    note: "纯材质标签; glass_bottle/glass_window 按其功能归 prop/setting_detail"
+  wood:
+    category: object
+    subcategory: material
+    confidence: medium
+  metal:
+    category: object
+    subcategory: material
+    confidence: medium
+  stone:
+    category: object
+    subcategory: material
+    confidence: medium
+
+  phone:
+    category: object
+    subcategory: electronics
+    confidence: high
+  smartphone:
+    category: object
+    subcategory: electronics
+    confidence: high
+  laptop:
+    category: object
+    subcategory: electronics
+    confidence: high
+  tablet:
+    category: object
+    subcategory: electronics
+    confidence: high
+  monitor:
+    category: object
+    subcategory: electronics
+    confidence: high
+  tv:
+    category: object
+    subcategory: electronics
+    confidence: high
+  headphones:
+    category: object
+    subcategory: electronics
+    confidence: high
+  camera:
+    category: object
+    subcategory: electronics
+    confidence: high
+
+  dildo:
+    category: object
+    subcategory: sex_toy
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  vibrator:
+    category: object
+    subcategory: sex_toy
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  onahole:
+    category: object
+    subcategory: sex_toy
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  anal_beads:
+    category: object
+    subcategory: sex_toy
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+  condom:
+    category: object
+    subcategory: sex_toy
+    confidence: high
+    safety_route: adult
+    renderer_allowed: false
+
+  cat:
+    category: object
+    subcategory: animal
+    confidence: high
+  dog:
+    category: object
+    subcategory: animal
+    confidence: high
+  bird:
+    category: object
+    subcategory: animal
+    confidence: high
+  fish:
+    category: object
+    subcategory: animal
+    confidence: high
+  butterfly:
+    category: object
+    subcategory: animal
+    confidence: high
+  rabbit:
+    category: object
+    subcategory: animal
+    confidence: high
+  horse:
+    category: object
+    subcategory: animal
+    confidence: high
+  dragon:
+    category: object
+    subcategory: animal
+    confidence: high
+
+  # ── style ──
+  watercolor:
+    category: style
+    subcategory: art_medium
+    confidence: high
+  oil_painting:
+    category: style
+    subcategory: art_medium
+    confidence: high
+  sketch:
+    category: style
+    subcategory: art_medium
+    confidence: high
+  "3d":
+    category: style
+    subcategory: art_medium
+    confidence: high
+  photograph:
+    category: style
+    subcategory: art_medium
+    confidence: high
+  digital_painting:
+    category: style
+    subcategory: art_medium
+    confidence: high
+  ink:
+    category: style
+    subcategory: art_medium
+    confidence: high
+  pencil:
+    category: style
+    subcategory: art_medium
+    confidence: high
+
+  anime_style:
+    category: style
+    subcategory: art_style
+    confidence: high
+  realistic:
+    category: style
+    subcategory: art_style
+    confidence: high
+  semi-realistic:
+    category: style
+    subcategory: art_style
+    confidence: high
+  chibi:
+    category: style
+    subcategory: art_style
+    confidence: high
+    note: "chibi as art style; chibi body_type is separate"
+  pixel_art:
+    category: style
+    subcategory: art_style
+    confidence: high
+  manga_style:
+    category: style
+    subcategory: art_style
+    confidence: high
+  ukiyo-e:
+    category: style
+    subcategory: art_style
+    confidence: high
+
+  cel_shading:
+    category: style
+    subcategory: rendering
+    confidence: high
+  flat_color:
+    category: style
+    subcategory: rendering
+    confidence: high
+  gradient_shading:
+    category: style
+    subcategory: rendering
+    confidence: medium
+  thick_lines:
+    category: style
+    subcategory: rendering
+    confidence: high
+  thin_lines:
+    category: style
+    subcategory: rendering
+    confidence: high
+  no_lines:
+    category: style
+    subcategory: rendering
+    confidence: high
+
+  cyberpunk:
+    category: style
+    subcategory: aesthetic
+    confidence: high
+  steampunk:
+    category: style
+    subcategory: aesthetic
+    confidence: high
+  gothic:
+    category: style
+    subcategory: aesthetic
+    confidence: high
+  fantasy:
+    category: style
+    subcategory: aesthetic
+    confidence: high
+  sci-fi:
+    category: style
+    subcategory: aesthetic
+    confidence: high
+  kawaii:
+    category: style
+    subcategory: aesthetic
+    confidence: high
+  minimalist:
+    category: style
+    subcategory: aesthetic
+    confidence: high
+  baroque:
+    category: style
+    subcategory: aesthetic
+    confidence: high
+
+  vivid_colors:
+    category: style
+    subcategory: color_palette
+    confidence: high
+  muted_colors:
+    category: style
+    subcategory: color_palette
+    confidence: high
+  monochrome:
+    category: style
+    subcategory: color_palette
+    confidence: high
+  greyscale:
+    category: style
+    subcategory: color_palette
+    confidence: high
+  warm_colors:
+    category: style
+    subcategory: color_palette
+    confidence: high
+  cool_colors:
+    category: style
+    subcategory: color_palette
+    confidence: high
+  neon_palette:
+    category: style
+    subcategory: color_palette
+    confidence: high
+  pastel_colors:
+    category: style
+    subcategory: color_palette
+    confidence: high
+
+  magic:
+    category: style
+    subcategory: theme
+    confidence: medium
+  military:
+    category: style
+    subcategory: theme
+    confidence: medium
+  medieval:
+    category: style
+    subcategory: theme
+    confidence: medium
+  meme:
+    category: style
+    subcategory: theme
+    confidence: medium
+  mind_control:
+    category: style
+    subcategory: theme
+    confidence: medium
+    safety_route: sensitive
+
+  # ── quality ──
+  masterpiece:
+    category: quality
+    subcategory: quality_booster
+    confidence: high
+  best_quality:
+    category: quality
+    subcategory: quality_booster
+    confidence: high
+  highres:
+    category: quality
+    subcategory: quality_booster
+    confidence: high
+  absurdres:
+    category: quality
+    subcategory: quality_booster
+    confidence: high
+  "8k":
+    category: quality
+    subcategory: quality_booster
+    confidence: high
+  hdr:
+    category: quality
+    subcategory: quality_booster
+    confidence: high
+
+  detailed:
+    category: quality
+    subcategory: detail_level
+    confidence: high
+  highly_detailed:
+    category: quality
+    subcategory: detail_level
+    confidence: high
+  intricate_details:
+    category: quality
+    subcategory: detail_level
+    confidence: high
+  sharp_focus:
+    category: quality
+    subcategory: detail_level
+    confidence: high
+  soft_focus:
+    category: quality
+    subcategory: detail_level
+    confidence: high
+
+  depth_of_field:
+    category: quality
+    subcategory: technical
+    confidence: high
+  bokeh:
+    category: quality
+    subcategory: technical
+    confidence: high
+  chromatic_aberration:
+    category: quality
+    subcategory: technical
+    confidence: high
+  motion_blur:
+    category: quality
+    subcategory: technical
+    confidence: high
+  film_grain:
+    category: quality
+    subcategory: technical
+    confidence: high
+  vignetting:
+    category: quality
+    subcategory: technical
+    confidence: high
+
+  blurry:
+    category: quality
+    subcategory: quality_defect
+    confidence: high
+  lowres:
+    category: quality
+    subcategory: quality_defect
+    confidence: high
+  jpeg_artifacts:
+    category: quality
+    subcategory: quality_defect
+    confidence: high
+  noise:
+    category: quality
+    subcategory: quality_defect
+    confidence: high
+  grain:
+    category: quality
+    subcategory: quality_defect
+    confidence: high
+  overexposed:
+    category: quality
+    subcategory: quality_defect
+    confidence: high
+  underexposed:
+    category: quality
+    subcategory: quality_defect
+    confidence: high
+
+  # ── entity (不进 visual glossary) ──
+  hatsune_miku:
+    category: entity
+    subcategory: identity
+    confidence: high
+    note: "具名角色 → entity quarantine exact_only"
+  kamisato_ayaka:
+    category: entity
+    subcategory: identity
+    confidence: high
+  genshin_impact:
+    category: entity
+    subcategory: franchise
+    confidence: high
+  touhou:
+    category: entity
+    subcategory: franchise
+    confidence: high
+  fate/grand_order:
+    category: entity
+    subcategory: franchise
+    confidence: high
+  vocaloid:
+    category: entity
+    subcategory: franchise
+    confidence: high

@@ -1,0 +1,85 @@
+{
+  "run_id": "fc_20260601_185327_be5c7d",
+  "node_id": "linter",
+  "node_type": "linter",
+  "model": "",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "positive_g_len": 427,
+    "positive_l_len": 287
+  },
+  "raw_output": "",
+  "parsed_output": {
+    "passed": true,
+    "violation_count": 0,
+    "warning_count": 2,
+    "violations": [],
+    "warnings": [
+      {
+        "rule": "PROTECTED_TOKEN_ABSENT",
+        "severity": "warn",
+        "message": "Protected token 'absurdres' not found in positive prompt (may be auto_inject)",
+        "location": "absurdres"
+      },
+      {
+        "rule": "PROTECTED_TOKEN_ABSENT",
+        "severity": "warn",
+        "message": "Protected token 'highres' not found in positive prompt (may be auto_inject)",
+        "location": "highres"
+      }
+    ],
+    "exclude_from_ab_normal_pool": false
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [
+      {
+        "rule": "PROTECTED_TOKEN_ABSENT",
+        "severity": "warn",
+        "message": "Protected token 'absurdres' not found in positive prompt (may be auto_inject)"
+      },
+      {
+        "rule": "PROTECTED_TOKEN_ABSENT",
+        "severity": "warn",
+        "message": "Protected token 'highres' not found in positive prompt (may be auto_inject)"
+      }
+    ],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": []
+  },
+  "diagnostics": {
+    "passed": true,
+    "violations": 0,
+    "warnings": 2,
+    "exclude_from_ab": false
+  },
+  "elapsed_seconds": 0.107,
+  "llm_call": {
+    "called": false,
+    "endpoint": "",
+    "model": "",
+    "provider": "",
+    "skill_file": "",
+    "skill_name": "",
+    "system_prompt_chars": 0
+  },
+  "concept_trace": {
+    "upstream_node": "",
+    "upstream_concepts_in_count": 0,
+    "concepts_in": [],
+    "concepts_out": [],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0,
+    "version": "v2",
+    "detailed_traces": []
+  },
+  "core_concept_overflow": false
+}

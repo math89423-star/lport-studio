@@ -1,0 +1,124 @@
+{
+  "schema_version": "anima_asset_registry_v0.1.1",
+  "asset_id": "artist.kantoku",
+  "asset_type": "artist_anchor",
+  "created_at": "2026-06-02T00:00:00Z",
+  "updated_at": "2026-06-02T00:00:00Z",
+  "version": "1.0.0",
+  "review": {
+    "status": "candidate",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Initial candidate entry. Requires local A/B testing before activation."
+  },
+  "names": {
+    "display_zh": "监督",
+    "display_en": "Kantoku",
+    "display_jp": "カントク",
+    "romanized": "Kantoku"
+  },
+  "aliases": {
+    "zh": ["监督"],
+    "en": ["Kantoku"],
+    "jp": ["カントク"],
+    "romanized": ["Kantoku"],
+    "historical": [],
+    "nicknames": []
+  },
+  "prompt_tokens": {
+    "anima_preferred": "@kantoku",
+    "anima_candidates": ["@kantoku"],
+    "required_prefix": "@",
+    "danbooru_current": "kantoku",
+    "danbooru_historical": [],
+    "gelbooru_preferred": "kantoku",
+    "comfy_escaped": "@kantoku",
+    "token_status": "current_danbooru",
+    "token_notes": "Well-known illustrator. Danbooru tag is 'kantoku'. Anima requires @ prefix for artist slot."
+  },
+  "token_policy": {
+    "exact_match_only": true,
+    "semantic_recall_allowed": false,
+    "renderer_slot": "artist",
+    "default_position": "after_series_before_general",
+    "max_combo_count": 2,
+    "weight_allowed": false,
+    "default_weight": null
+  },
+  "visual_signature": {
+    "style": ["soft lighting", "delicate linework", "pastel color palette", "cute girl characters"],
+    "common_motifs": ["school uniforms", "cherry blossoms", "soft gradients"],
+    "era": ["2010s", "2020s"]
+  },
+  "suitable_for": {
+    "genres": ["cute", "moe", "school life", "romance", "slice of life"],
+    "character_types": ["female", "young", "cute"],
+    "moods": ["gentle", "sweet", "nostalgic", "dreamy"]
+  },
+  "unsuitable_for": {
+    "genres": ["horror", "mecha", "realistic", "dark fantasy"],
+    "moods": ["dark", "aggressive", "gritty", "grotesque"]
+  },
+  "risks": {
+    "living_artist_sensitive": true,
+    "nsfw_association": false,
+    "overdominance_risk": "medium",
+    "style_drift_risk": "low",
+    "multi_artist_drift_risk": "medium",
+    "lora_conflict_risk": "low",
+    "legal_review_required": false
+  },
+  "benchmark": {
+    "aesthetic_score": null,
+    "style_strength_score": null,
+    "prompt_adherence_score": null,
+    "character_stability_score": null,
+    "background_quality_score": null,
+    "pm_wow_score": null,
+    "sample_count": 0
+  },
+  "evidence": {
+    "source_ids": [],
+    "local_test_ids": [],
+    "example_image_paths": [],
+    "example_prompt_paths": [],
+    "evidence_level": "candidate"
+  },
+  "recognition_profile": {
+    "representative_works": [],
+    "associated_franchises": [],
+    "notable_character_designs": [],
+    "commercial_roles": [],
+    "user_recognition_cues": [],
+    "external_profiles": {
+      "danbooru_wiki_url": null,
+      "pixiv_id": null,
+      "twitter_handle": null,
+      "personal_site": null,
+      "wikipedia_url": null
+    },
+    "recognition_notes": null
+  },
+  "selection_policy": {
+    "auto_select_allowed": false,
+    "user_select_allowed": true,
+    "pm_recommended": false,
+    "requires_user_confirmation": true,
+    "allowed_generation_modes": ["char_single"],
+    "blocked_generation_modes": [],
+    "fallback_policy": null
+  },
+  "local_behavior_profile": {
+    "tested": false,
+    "tested_model_versions": [],
+    "tested_workflow_ids": [],
+    "preferred_subject_scale": null,
+    "composition_bias": null,
+    "style_strength_observed": null,
+    "character_identity_interference": null,
+    "background_interference": null,
+    "works_best_with": [],
+    "fails_on": [],
+    "notes": null
+  }
+}

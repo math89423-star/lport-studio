@@ -1,0 +1,73 @@
+{
+  "name": "SDXL 直出 (Style Reference)",
+  "description": "上传参考图片，Vision Blueprint 以 style_reference 模式抽取画风信息，再由 SDXL Translator 转写为英文标签提示词（含强制风险词扫描）。适用于 SDXL 模型。",
+  "icon": "🏷️",
+  "engine_scope": "local",
+  "media_type": "image",
+  "task_type": "img2img",
+  "version": "1.0",
+  "pipeline": {
+    "nodes": [
+      {
+        "id": "image_input_1",
+        "type": "image_input",
+        "position": { "x": 0, "y": 0 },
+        "data": {
+          "label": "风格参考图",
+          "params": {
+            "image_path": null
+          }
+        }
+      },
+      {
+        "id": "vision_blueprint_1",
+        "type": "vision_blueprint",
+        "position": { "x": 300, "y": 0 },
+        "data": {
+          "label": "视觉蓝图 (画风)",
+          "params": {
+            "image_path": null,
+            "task_mode": "style_reference",
+            "language": "zh",
+            "strict_face_guard": true,
+            "allow_style_abstraction": true,
+            "enable_image_resize": false,
+            "enable_post_check": true,
+            "llm_config_id": ""
+          }
+        }
+      },
+      {
+        "id": "blueprint_to_sdxl_1",
+        "type": "blueprint_to_sdxl",
+        "position": { "x": 600, "y": 0 },
+        "data": {
+          "label": "SDXL 标签提示词",
+          "params": {
+            "visual_blueprint": {},
+            "language": "zh",
+            "task_mode_override": "",
+            "enable_post_check": true,
+            "llm_config_id": ""
+          }
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e_image_vision",
+        "source": "image_input_1",
+        "target": "vision_blueprint_1",
+        "sourceHandle": "image_path",
+        "targetHandle": "image_path"
+      },
+      {
+        "id": "e_vision_sdxl",
+        "source": "vision_blueprint_1",
+        "target": "blueprint_to_sdxl_1",
+        "sourceHandle": "visual_blueprint",
+        "targetHandle": "visual_blueprint"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+Env A: .venv-character-probe
+Python: 3.13.0
+Created: 2026-06-03
+
+Core packages:
+  gchar 0.1.1              — game character multi-lang query + Danbooru tags
+  huggingface_hub 1.17.0   — HF dataset download (snapshot_download)
+  pandas 3.0.3             — parquet/csv parsing
+  pyarrow 24.0.0           — parquet backend
+  fastapi 0.136.3          — REST sidecar framework
+  uvicorn 0.48.0           — ASGI server
+  httpx 0.28.1             — live booru API client
+  pydantic 2.13.4          — schema validation
+  orjson 3.11.9            — fast JSON serialization
+  tqdm 4.67.3              — progress bars
+  python-dotenv 1.2.2      — env config
+
+Known issue:
+  editdistance — MSVC build required, not installed.
+  gchar functions correctly without it (rapidfuzz fallback).
+
+Env B: .venv-imgutils-probe
+  dghs-imgutils[gpu] — FAILED (numpy compat, Python 3.13)
+  GPU: NVIDIA GeForce RTX 4070 Ti (available)

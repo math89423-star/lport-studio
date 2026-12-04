@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Task Core Lab · L-Port Studio</title>
+<meta name="description" content="L-Port Studio 公开任务队列核心：11 条测试、可复现 SQLite 基准，以及 RTX 4070 Ti 上的真实 ComfyUI 端到端数据。" />
+<meta name="theme-color" content="#050b09" />
+<link rel="canonical" href="https://math89423-star.github.io/lport-studio/task-core/" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2353e2c6'/%3E%3Cpath d='M18 20h28M18 32h20M18 44h28' stroke='%23050b09' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Task Core Lab · 一个敢在失败时说实话的队列" />
+<meta property="og:description" content="11 条测试、SQLite 可复现基准，以及 RTX 4070 Ti 上的真实 ComfyUI 端到端数据。L-Port Studio 公开核心。" />
+<meta property="og:url" content="https://math89423-star.github.io/lport-studio/task-core/" />
+<meta property="og:image" content="https://math89423-star.github.io/lport-studio/task-core/assets/gpu-output.webp" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<style>
+:root {
+  --bg: #040a08;
+  --bg-2: #07130f;
+  --panel: rgba(10, 27, 21, .74);
+  --ink: #edf8f1;
+  --muted: #94ab9e;
+  --dim: #60776a;
+  --line: rgba(188, 239, 220, .14);
+  --line-strong: rgba(188, 239, 220, .28);
+  --teal: #53e2c6;
+  --teal-2: #18b6a2;
+  --amber: #ffc36b;
+  --red: #ff7d6b;
+  --sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  --mono: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --max: 1180px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  overflow-x: hidden;
+  color: var(--ink);
+  background:
+    radial-gradient(900px 620px at 7% -4%, rgba(27, 129, 108, .18), transparent 70%),
+    radial-gradient(760px 520px at 96% 23%, rgba(83, 226, 198, .08), transparent 72%),
+    linear-gradient(180deg, #040a08 0%, #06110d 48%, #040907 100%);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+::selection { background: var(--teal); color: #04100d; }
+.wrap { width: min(calc(100% - 44px), var(--max)); margin-inline: auto; }
+.nav {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(4, 10, 8, .72);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 11px; font-size: 13px; letter-spacing: .12em; color: var(--muted); }
+.mark { width: 26px; height: 26px; border: 1px solid var(--line-strong); display: grid; place-items: center; border-radius: 50%; color: var(--teal); font-family: var(--mono); font-size: 11px; }
+.nav-links { display: flex; gap: 20px; font-size: 12px; color: var(--muted); }
+.nav-links a:hover { color: var(--teal); }
+.hero { padding: clamp(74px, 11vw, 130px) 0 58px; }
+.kicker { margin: 0 0 20px; color: var(--teal); font-family: var(--mono); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; }
+h1 {
+  margin: 0;
+  max-width: 900px;
+  font-size: clamp(43px, 7.2vw, 92px);
+  line-height: 1.04;
+  letter-spacing: -.055em;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+h1 em { font-style: normal; color: var(--teal); }
+.lede { max-width: 690px; margin: 28px 0 0; color: var(--muted); font-size: clamp(16px, 1.7vw, 19px); line-height: 1.82; }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.badge { border: 1px solid var(--line); border-radius: 99px; padding: 6px 11px; font-family: var(--mono); font-size: 10px; letter-spacing: .06em; color: var(--muted); }
+.badge.hot { border-color: rgba(83,226,198,.38); color: var(--teal); background: rgba(83,226,198,.07); }
+.hero-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: 54px; border: 1px solid var(--line); background: var(--line); }
+.hero-stat { background: rgba(4,10,8,.72); padding: 22px 20px 20px; }
+.hero-stat .num { display: block; font-family: var(--mono); font-weight: 600; font-size: clamp(23px, 3vw, 34px); letter-spacing: -.06em; color: var(--ink); }
+.hero-stat .unit { color: var(--teal); font-size: 14px; }
+.hero-stat .label { display: block; margin-top: 8px; color: var(--dim); font-size: 11px; letter-spacing: .08em; }
+section { padding: clamp(64px, 8vw, 108px) 0; border-top: 1px solid var(--line); }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 28px; margin-bottom: 40px; }
+.section-no { color: var(--teal); font-family: var(--mono); font-size: 11px; letter-spacing: .14em; }
+h2 { margin: 0; font-size: clamp(29px, 4.4vw, 52px); line-height: 1.08; letter-spacing: -.04em; font-weight: 700; }
+.section-head p { max-width: 480px; margin: 0; color: var(--muted); font-size: 14px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.card { border: 1px solid var(--line); background: var(--panel); padding: 25px 24px; min-height: 190px; }
+.card .idx { color: var(--teal); font-family: var(--mono); font-size: 10px; letter-spacing: .12em; }
+.card h3 { margin: 18px 0 10px; font-size: 20px; letter-spacing: -.02em; }
+.card p { margin: 0; color: var(--muted); font-size: 13.5px; line-height: 1.72; }
+.card code { color: var(--amber); font-family: var(--mono); font-size: 12px; }
+.metric-band { display: grid; grid-template-columns: 1.1fr .9fr; gap: 34px; align-items: start; }
+.big-metric { border-left: 2px solid var(--teal); padding: 8px 0 8px 24px; }
+.big-metric strong { display: block; font-family: var(--mono); font-size: clamp(44px, 7vw, 78px); line-height: .98; letter-spacing: -.09em; }
+.big-metric span { display: block; margin-top: 10px; color: var(--muted); font-size: 14px; }
+.bars { display: grid; gap: 14px; }
+.bar-row { display: grid; grid-template-columns: 142px 1fr 52px; align-items: center; gap: 13px; font-family: var(--mono); font-size: 10px; color: var(--dim); }
+.bar-track { display: block; height: 9px; background: rgba(188,239,220,.06); border: 1px solid rgba(188,239,220,.07); overflow: hidden; }
+.bar-fill { display: block; height: 100%; background: linear-gradient(90deg, var(--teal-2), var(--teal)); }
+.bar-fill.amber { background: linear-gradient(90deg, #c98e4f, var(--amber)); }
+.bar-fill.red { background: linear-gradient(90deg, #9c5147, var(--red)); }
+.bar-val { text-align: right; color: var(--ink); font-size: 10px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); margin-top: 30px; }
+table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 13px; }
+th, td { text-align: left; padding: 13px 16px; border-bottom: 1px solid rgba(188,239,220,.09); }
+th { color: var(--dim); font-family: var(--mono); font-size: 10px; letter-spacing: .1em; font-weight: 500; background: rgba(83,226,198,.035); }
+td { color: var(--muted); }
+td b { color: var(--ink); font-weight: 500; }
+td.num { font-family: var(--mono); color: var(--ink); font-size: 12px; }
+tr:last-child td { border-bottom: 0; }
+.gpu-grid { display: grid; grid-template-columns: .92fr 1.08fr; gap: 40px; align-items: start; }
+.gpu-figure { margin: 0; border: 1px solid var(--line-strong); background: #07120e; padding: 10px; position: relative; }
+.gpu-figure img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.gpu-figure figcaption { display: flex; justify-content: space-between; gap: 12px; padding: 12px 4px 2px; color: var(--dim); font-size: 10px; font-family: var(--mono); }
+.gpu-metric { display: flex; align-items: flex-end; gap: 14px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.gpu-metric strong { font-family: var(--mono); font-size: clamp(42px, 6vw, 68px); line-height: 1; letter-spacing: -.08em; color: var(--teal); }
+.gpu-metric span { color: var(--muted); font-size: 12px; line-height: 1.5; padding-bottom: 7px; }
+.spec-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 0; border-left: 1px solid var(--line); border-top: 1px solid var(--line); }
+.spec-list div { padding: 12px 15px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.spec-list dt { margin: 0; color: var(--dim); font-family: var(--mono); font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
+.spec-list dd { margin: 5px 0 0; color: var(--ink); font-size: 12.5px; }
+.note { border-left: 2px solid var(--amber); background: rgba(255,195,107,.045); padding: 14px 18px; color: var(--muted); font-size: 12.5px; line-height: 1.7; margin-top: 24px; }
+.cost-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 26px; border: 1px solid var(--line); background: var(--line); }
+.cost-cell { background: rgba(5, 14, 11, .72); padding: 18px 20px; }
+.cost-cell strong { display: block; font-family: var(--mono); font-size: clamp(22px, 3vw, 30px); line-height: 1; letter-spacing: -.05em; color: var(--teal); }
+.cost-cell strong em { font-style: normal; font-size: .55em; color: var(--muted); }
+.cost-cell small { display: block; margin-top: 8px; color: var(--dim); font-size: 10px; line-height: 1.55; }
+.fault-strip { margin-top: 18px; border: 1px solid rgba(255,125,107,.22); background: rgba(255,125,107,.035); padding: 24px; }
+.fault-head { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.fault-head strong { font-family: var(--mono); font-size: clamp(28px, 4vw, 40px); line-height: 1; letter-spacing: -.06em; color: var(--red); }
+.fault-head span { color: var(--dim); font-family: var(--mono); font-size: 10px; letter-spacing: .1em; }
+.fault-flow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 18px; color: var(--muted); font-family: var(--mono); font-size: 10px; }
+.fault-flow b { color: var(--ink); font-weight: 500; }
+.fault-flow i { color: var(--teal); font-style: normal; }
+.fault-strip p { max-width: 900px; margin: 16px 0 0; color: var(--muted); font-size: 12.5px; line-height: 1.75; }
+.fault-strip a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+.pipeline { border: 1px solid var(--line); background: rgba(5,14,11,.6); padding: 28px 24px; overflow-x: auto; }
+.pipe-row { display: flex; align-items: center; gap: 9px; min-width: 740px; }
+.node { flex: 1; min-width: 106px; border: 1px solid var(--line-strong); background: rgba(83,226,198,.045); padding: 13px 12px; text-align: center; font-family: var(--mono); font-size: 10px; letter-spacing: .04em; color: var(--ink); }
+.node small { display: block; margin-top: 4px; color: var(--dim); font-family: var(--sans); font-size: 10px; letter-spacing: 0; }
+.node.bad { border-color: rgba(255,125,107,.42); background: rgba(255,125,107,.05); }
+.node.skip { border-color: rgba(255,195,107,.35); background: rgba(255,195,107,.045); }
+.arrow { color: var(--teal); font-family: var(--mono); font-size: 13px; }
+.fork { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; min-width: 740px; }
+.fork .node { text-align: left; }
+.code { margin-top: 26px; border: 1px solid var(--line); background: #030806; padding: 20px 22px; overflow-x: auto; color: #b9d7c7; font-family: var(--mono); font-size: 12px; line-height: 1.9; }
+.code .c { color: var(--dim); }
+.code .g { color: var(--teal); }
+.code .a { color: var(--amber); }
+.footer { padding: 40px 0 58px; color: var(--dim); font-size: 11px; }
+.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); padding-top: 22px; }
+.footer a { color: var(--muted); }
+.footer a:hover { color: var(--teal); }
+@media (max-width: 820px) {
+  .nav-links { display: none; }
+  .hero-stats { grid-template-columns: 1fr 1fr; }
+  .grid-3 { grid-template-columns: 1fr; }
+  .metric-band, .gpu-grid { grid-template-columns: 1fr; }
+  .section-head { display: block; }
+  .section-head p { margin-top: 14px; }
+  .spec-list { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  h1 { font-size: 39px; }
+  .lede { font-size: 15px; }
+  .hero-stat { padding: 18px 13px; }
+  .bar-row { grid-template-columns: 102px minmax(0, 1fr) 48px; gap: 8px; }
+  .section-head p { font-size: 13px; }
+  .cost-strip { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="https://math89423-star.github.io/lport-studio/"><span class="mark">L</span> L-PORT STUDIO / TASK CORE</a>
+    <div class="nav-links">
+      <a href="#synthetic">合成基准</a>
+      <a href="#gpu">真实 GPU</a>
+      <a href="#semantics">失败语义</a>
+      <a href="#repro">复现</a>
+      <a href="https://github.com/math89423-star/lport-studio/tree/main/packages/task-core">GitHub ↗</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <header class="hero wrap">
+    <p class="kicker">L-PORT / PUBLIC CORE / 2026.11.30</p>
+    <h1>一个敢在<br /><em>失败时说实话</em>的队列。</h1>
+    <p class="lede">
+      <b>lport-task-core</b> 把 L-Port 的持久任务队列从平台里拆出来：一个 SQLite 文件、一个 worker、11 条测试。
+      它不做全能引擎，只把 submit / claim / lease / retry / skip 这几件事做到可运行、可观察、可复核。
+    </p>
+    <div class="badges">
+      <span class="badge hot">MIT</span>
+      <span class="badge">Python 3.13</span>
+      <span class="badge">SQLite only</span>
+      <span class="badge">no Flask / Redis / MySQL</span>
+      <span class="badge">no GPU dependency</span>
+    </div>
+
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="num">4,821<span class="unit">/s</span></span><span class="label">合成队列吞吐 / 1,000 tasks</span></div>
+      <div class="hero-stat"><span class="num">9.19<span class="unit">s</span></span><span class="label">真实 GPU 端到端 P50</span></div>
+      <div class="hero-stat"><span class="num">1<span class="unit"> failed</span></span><span class="label">100 任务故障链 / 99 skipped</span></div>
+      <div class="hero-stat"><span class="num">11<span class="unit"> tests</span></span><span class="label">通过 / 0 外部依赖</span></div>
+    </div>
+  </header>
+
+  <section id="synthetic">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="section-no">01 / SYNTHETIC QUEUE</div><h2>先证明队列本身。</h2></div>
+        <p>无 handler、无网络、无 GPU。只测持久化、领取、重试、依赖和恢复，排除模型噪声。</p>
+      </div>
+
+      <div class="metric-band">
+        <div>
+          <div class="big-metric"><strong>4,821</strong><span>tasks / second · 1,000 次 enqueue + drain + complete</span></div>
+          <div class="note">基准环境：WSL2 / Linux 6.18 / Python 3.13.16 / SQLite 3.46.1，单进程单 worker。它是本地工程数字，不是生产吞吐承诺。</div>
+        </div>
+        <div class="bars">
+          <div class="bar-row"><span>enqueue 1k</span><span class="bar-track"><span class="bar-fill" style="width:18%"></span></span><span class="bar-val">76.86ms</span></div>
+          <div class="bar-row"><span>drain 1k</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-val">207.42ms</span></div>
+          <div class="bar-row"><span>failure chain</span><span class="bar-track"><span class="bar-fill red" style="width:6%"></span></span><span class="bar-val">12.94ms</span></div>
+          <div class="bar-row"><span>lease recover</span><span class="bar-track"><span class="bar-fill amber" style="width:1%"></span></span><span class="bar-val">0.64ms</span></div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Workload</th><th>Result</th><th>What it proves</th></tr></thead>
+          <tbody>
+            <tr><td><b>1,000 tasks</b> / enqueue</td><td class=num>76.86 ms · p95 0.065 ms/task</td><td>submission is persistence, not execution</td></tr>
+            <tr><td><b>1,000 tasks</b> / claim + complete</td><td class=num>207.42 ms · 4,821 tasks/s</td><td>one claim per task under a single worker</td></tr>
+            <tr><td><b>100-task</b> dependency chain / root fails</td><td class=num>12.94 ms · 1 failed / 99 skipped</td><td>upstream failure is not silently executed downstream</td></tr>
+            <tr><td><b>100 tasks</b> / lease expires</td><td class=num>0.64 ms · 100 requeued</td><td>a crashed worker does not lose work</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="gpu">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="section-no">02 / REAL GPU E2E</div><h2>再把它接到真实执行面。</h2></div>
+        <p>同一套 L-Port API → 持久队列 → ComfyUI：不是 mock，是 1024×1024、28 steps、真实出图。</p>
+      </div>
+
+      <div class="gpu-grid">
+        <figure class="gpu-figure">
+          <img src="assets/gpu-output.webp" alt="真实 ComfyUI 输出：银发蓝眼少女，白色连帽衫，夜景街道" />
+          <figcaption><span>RTX 4070 Ti · Illustrious-XL v2.0</span><span>seed 20261134</span></figcaption>
+        </figure>
+        <div>
+          <div class="gpu-metric"><strong>9.19<span style="font-size:.42em">s</span></strong><span>端到端 P50<br />7 次热态，全部完成</span></div>
+          <dl class="spec-list">
+            <div><dt>GPU</dt><dd>NVIDIA RTX 4070 Ti 12GB</dt></div>
+            <div><dt>CUDA / PyTorch</dt><dd>cu130 / 2.11.0</dd></div>
+            <div><dt>Runtime</dt><dd>ComfyUI 0.46.0</dd></div>
+            <div><dt>Checkpoint</dt><dd>Illustrious-XL v2.0</dd></div>
+            <div><dt>Image</dt><dd>1024 × 1024 · batch 1</dd></div>
+            <div><dt>Sampler</dt><dd>Euler a · 28 steps · CFG 6</dd></div>
+          </dl>
+          <div class="note"><b>口径：</b>端到端 = HTTP submit + 排队 + ComfyUI 执行 + 产物落盘；执行段由 <code>task_logs.execution_time_ms</code> 单独记录。冷启动 16.39s（含模型加载），热态 P50 9.19s / P95 9.77s。1 次相同 seed 的缓存命中（3.17s）已从热态样本剔除。</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Seed</th><th>Submit</th><th>Execution</th><th>End-to-end</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>01</td><td class=num>20261131</td><td class=num>24 ms</td><td class=num>8.70 s</td><td class=num>9.67 s</td><td><b>completed</b></td></tr>
+            <tr><td>02</td><td class=num>20261132</td><td class=num>26 ms</td><td class=num>8.02 s</td><td class=num>9.17 s</td><td><b>completed</b></td></tr>
+            <tr><td>03</td><td class=num>20261133</td><td class=num>26 ms</td><td class=num>8.32 s</td><td class=num>9.19 s</td><td><b>completed</b></td></tr>
+            <tr><td>04</td><td class=num>20261134</td><td class=num>29 ms</td><td class=num>8.84 s</td><td class=num>9.64 s</td><td><b>completed</b></td></tr>
+            <tr><td>05</td><td class=num>20261135</td><td class=num>118 ms</td><td class=num>7.89 s</td><td class=num>9.77 s</td><td><b>completed</b></td></tr>
+            <tr><td>06</td><td class=num>20261136</td><td class=num>28 ms</td><td class=num>8.59 s</td><td class=num>9.15 s</td><td><b>completed</b></td></tr>
+            <tr><td>07</td><td class=num>20261137</td><td class=num>26 ms</td><td class=num>8.27 s</td><td class=num>9.17 s</td><td><b>completed</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note">7 个不同 seed、3 组 prompt，串行提交，单 worker。不是并发吞吐测试，也不是生产 SLA；它证明的是这条链路在真实模型上能完整跑通并且数据可复核。</div>
+
+      <div class="cost-strip">
+        <div class="cost-cell"><strong>8.3<em>s</em></strong><small>单图 GPU 执行 P50</small></div>
+        <div class="cost-cell"><strong>391.7<em> 张/h</em></strong><small>串行端到端口径</small></div>
+        <div class="cost-cell"><strong>¥0.0051<em>/ 张</em></strong><small>按 ¥2 / GPU·h 的租用成本；不含存储、网络、闲置</small></div>
+      </div>
+      <div class="note">成本公式：<code>cost_per_image = GPU_hour_price / 391.7</code>。这是由实测 GPU 时间推导的成本口径，不是云端 API 报价；重试、冷启动、模型下载均不计。</div>
+    </div>
+  </section>
+
+  <section id="semantics">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="section-no">03 / FAILURE SEMANTICS</div><h2>失败不是异常，是状态。</h2></div>
+        <p>队列最有价值的不是“跑得快”，而是“坏了以后，下游不会假装没事”。</p>
+      </div>
+      <div class="pipeline">
+        <div class="pipe-row">
+          <div class="node">submit<small>write only</small></div><span class="arrow">→</span>
+          <div class="node">queued<small>SQLite row</small></div><span class="arrow">→</span>
+          <div class="node">claim<small>BEGIN IMMEDIATE</small></div><span class="arrow">→</span>
+          <div class="node">running<small>lease_until</small></div><span class="arrow">→</span>
+          <div class="node">complete<small>idempotent</small></div>
+        </div>
+        <div class="fork">
+          <div class="node bad">worker crash<small>lease expires → recover_expired → queued</small></div>
+          <div class="node skip">retry exhausted<small>failed → dependents skipped</small></div>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:14px">
+        <div class="card"><div class="idx">CLAIM</div><h3>只领一次</h3><p><code>BEGIN IMMEDIATE</code> 加 <code>status='queued'</code> 条件，单消费者下不会出现两个 worker 领同一条。</p></div>
+        <div class="card"><div class="idx">LEASE</div><h3>崩了能回来</h3><p>领取即写 <code>lease_until</code>；超时任务由 <code>recover_expired()</code> 重新入队，预算未耗尽才重试。</p></div>
+        <div class="card"><div class="idx">PROPAGATION</div><h3>不替上游撒谎</h3><p>依赖任务在 submit 和每次终态迁移时检查上游；失败 / 取消 / 跳过只产生 <code>skipped</code>，不会悄悄执行。</p></div>
+      </div>
+
+      <div class="fault-strip">
+        <div class="fault-head"><span>PROCESS CRASH / SIGKILL</span><strong>2.08s</strong><span>从 kill 到重新入队</span></div>
+        <div class="fault-flow"><b>running</b><i>→</i><b>queued</b><i>→</i><b>completed</b><span>　同一 task id · attempts 2 / 3</span></div>
+        <p>worker 在 handler 中途被 SIGKILL：lease 到期后任务回到队列，由第二个 worker 完成。handler 实际执行了 2 次，所以这里是 <b>at-least-once</b>，不是 exactly-once；外部副作用仍需幂等键。原始记录见 <a href="https://github.com/math89423-star/lport-studio/blob/main/packages/task-core/bench/FAULT-INJECTION.md">FAULT-INJECTION.md</a>。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="repro">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="section-no">04 / REPRODUCE</div><h2>不需要 GPU，就能复核。</h2></div>
+        <p>合成基准只依赖 Python 和 SQLite；真实 GPU 部分提供原始 JSON 与运行脚本，不把结果写成不可追溯的截图。</p>
+      </div>
+      <div class="code"><span class="c"># 11 tests, no external services</span><br />cd packages/task-core<br />python -m pytest tests -q<br /><br /><span class="c"># 1,000-task queue benchmark</span><br />python bench/queue_bench.py<br /><br /><span class="c"># optional: real L-Port + ComfyUI, after the stack is up</span><br />LPORT_BASE_URL=http://127.0.0.1:8080 \<br />LPORT_TEMPLATE_ID=&lt;template-id&gt; \<br />python bench/gpu_e2e.py</div>
+      <div class="grid-3" style="margin-top:14px">
+        <a class="card" href="https://github.com/math89423-star/lport-studio/tree/main/packages/task-core"><div class="idx">SOURCE ↗</div><h3>packages/task-core</h3><p>models / store / queue / worker + 11 tests。</p></a>
+        <a class="card" href="https://github.com/math89423-star/lport-studio/blob/main/packages/task-core/bench/RESULTS.md"><div class="idx">DATA ↗</div><h3>bench/RESULTS.md</h3><p>合成基准原始表与复现命令。</p></a>
+        <a class="card" href="https://github.com/math89423-star/lport-studio/blob/main/packages/task-core/bench/GPU-E2E.md"><div class="idx">GPU ↗</div><h3>bench/GPU-E2E.md</h3><p>真实 ComfyUI 任务、环境、分位数与边界。</p></a>
+      </div>
+      <div class="note"><b>边界：</b>task-core 不是 L-Port 生产队列的替代品。生产侧是 MySQL + 独立 queue worker；这里保留的是可独立评审的状态机与失败契约。它是工程证据，不是收入、用户量或 SLA 的替代品。</div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>L-Port Studio · Task Core Lab · MIT · 2026.11.30</span>
+    <span><a href="https://math89423-star.github.io/lport-studio/">← 返回 L-Port 展示页</a>　·　<a href="https://github.com/math89423-star/lport-studio">GitHub ↗</a></span>
+  </div>
+</footer>
+</body>
+</html>

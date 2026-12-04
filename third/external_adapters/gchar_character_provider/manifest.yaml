@@ -1,0 +1,44 @@
+# gchar character provider
+# =========================
+# External optional adapter — NOT bundled with L-Port
+
+name: gchar_character_provider
+version: 0.1.0
+type: rest_sidecar
+status: external_optional_not_bundled
+
+description: >
+  REST sidecar wrapping narugo1992/gchar for game character name lookup,
+  fuzzy search, and disambiguation. Provides E1 (name-only) evidence.
+  NEVER provides token_verified=true.
+
+upstream:
+  library: narugo1992/gchar
+  license: Apache-2.0
+  url: https://github.com/narugo1992/gchar
+
+api:
+  port: 9101
+  endpoints:
+    - GET  /health
+    - POST /api/character/name-lookup
+    - POST /api/character/fuzzy-search
+    - POST /api/character/disambiguation
+
+integration:
+  l_port_adapter: anima_family/external_asset_resolver/providers/gchar_provider.py
+  protocol: HTTP
+  timeout_ms: 2000
+
+limitations:
+  - Evidence level capped at E1 (name only)
+  - Never sets token_verified=true
+  - Cannot be canonical token source
+  - Not required for pipeline operation
+
+dependencies:
+  python: ">=3.10"
+  packages:
+    - fastapi
+    - uvicorn
+    - gchar

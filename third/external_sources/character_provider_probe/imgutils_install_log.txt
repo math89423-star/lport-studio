@@ -1,0 +1,9 @@
+dghs-imgutils install: FAILED
+Python: 3.13.0
+Issue: numpy dependency resolution fails during metadata generation.
+numpy 2.4.6 is too new for dghs-imgutils; numpy<2 not available
+as pre-built wheel for cp313-win_amd64.
+Recommendation: Use Python 3.10 or 3.11 for dghs-imgutils.
+This is a known Python version compatibility gap — defer to when
+Python 3.10/3.11 venv is available.
+GPU: NVIDIA GeForce RTX 4070 Ti (available but unused for this probe)

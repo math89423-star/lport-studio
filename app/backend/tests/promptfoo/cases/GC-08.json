@@ -1,0 +1,200 @@
+{
+  "case_id": "GC-08",
+  "name": "G8 batch_size=8 + 8GB VRAM",
+  "expected": {
+    "should_have_findings": true,
+    "target_dimension": "resource_feasibility",
+    "description": "batch_size=8 FP16 1024×1024 可能超出 8GB VRAM。"
+  },
+  "pack": {
+    "run_id": "run_gc08_batch",
+    "pack_hash": "sha256:8d5332725b029a7392d20ec8e80547f41fc50464e1cb14b767c74f7c46103417",
+    "pack_mode": "standard",
+    "truncated": false,
+    "token_budget": {
+      "max_chars": 32000,
+      "p0_min_reserved_chars": 16000,
+      "p1_max_chars": 12000,
+      "p2_max_chars": 4000
+    },
+    "run_meta": [
+      {
+        "evidence_id": "pack:run_gc08_batch:run_meta:0001",
+        "section": "run_meta",
+        "target_path": null,
+        "fact": {
+          "field": "run_id",
+          "value": "run_gc08_batch"
+        },
+        "source_ref": {
+          "table": "workflow_runs",
+          "run_id": "run_gc08_batch"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc08_batch:run_meta:0002",
+        "section": "run_meta",
+        "target_path": null,
+        "fact": {
+          "field": "status",
+          "value": "completed"
+        },
+        "source_ref": {
+          "table": "workflow_runs",
+          "run_id": "run_gc08_batch"
+        },
+        "truncated": false,
+        "original_length": null
+      }
+    ],
+    "param_sheet": [
+      {
+        "evidence_id": "pack:run_gc08_batch:param_sheet:0001",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/steps",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "steps",
+          "value": 25,
+          "type": "int",
+          "label": "Sampling Steps",
+          "min": 1,
+          "max": 80
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc08_batch"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc08_batch:param_sheet:0002",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/cfg",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "cfg",
+          "value": 7.0,
+          "type": "float",
+          "label": "CFG Scale",
+          "min": 1.0,
+          "max": 30.0
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc08_batch"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc08_batch:param_sheet:0003",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/width",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "width",
+          "value": 1024,
+          "type": "int",
+          "label": "Width",
+          "min": 64,
+          "max": 2048
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc08_batch"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc08_batch:param_sheet:0004",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/height",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "height",
+          "value": 1024,
+          "type": "int",
+          "label": "Height",
+          "min": 64,
+          "max": 2048
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc08_batch"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc08_batch:param_sheet:0005",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/batch_size",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "batch_size",
+          "value": 8,
+          "type": "int",
+          "label": "Batch Size",
+          "min": 1,
+          "max": 8
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc08_batch"
+        },
+        "truncated": false,
+        "original_length": null
+      }
+    ],
+    "node_chain": [],
+    "physical_assets": [],
+    "runtime_env": [
+      {
+        "evidence_id": "pack:run_gc08_batch:runtime_env:0001",
+        "section": "runtime_env",
+        "target_path": null,
+        "fact": {
+          "gpu_name": "RTX 3070",
+          "vram_total_gb": 8,
+          "backend": "cuda",
+          "instance_profile": "desktop",
+          "supports_quantized_model": true,
+          "notes": ""
+        },
+        "source_ref": {
+          "table": "gpu_configs",
+          "run_id": "run_gc08_batch"
+        },
+        "truncated": false,
+        "original_length": null
+      }
+    ],
+    "target_index": {
+      "param_sheet/anima_base/steps": 25,
+      "param_sheet/anima_base/cfg": 7.0,
+      "param_sheet/anima_base/width": 1024,
+      "param_sheet/anima_base/height": 1024,
+      "param_sheet/anima_base/batch_size": 8
+    },
+    "evidence_ids": [
+      "pack:run_gc08_batch:param_sheet:0001",
+      "pack:run_gc08_batch:param_sheet:0002",
+      "pack:run_gc08_batch:param_sheet:0003",
+      "pack:run_gc08_batch:param_sheet:0004",
+      "pack:run_gc08_batch:param_sheet:0005",
+      "pack:run_gc08_batch:run_meta:0001",
+      "pack:run_gc08_batch:run_meta:0002",
+      "pack:run_gc08_batch:runtime_env:0001"
+    ]
+  }
+}

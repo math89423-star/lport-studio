@@ -1,0 +1,700 @@
+{
+  "run_id": "fc_20260601_210557_5fcc68",
+  "node_id": "prompt_assemble",
+  "node_type": "llm",
+  "model": "model-instruct.gguf",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "accepted_tags_count": 8,
+    "creative_carryover_count": 5,
+    "dropped_count": 5,
+    "rejected_count": 4,
+    "miss_count": 6
+  },
+  "raw_output": "{\n  \"meta\": {\n    \"producer_node\": \"prompt_assemble_thin_llm\",\n    \"version\": \"3.0.0\",\n    \"checkpoint_profile\": \"vanilla_sdxl\"\n  },\n  \"concept_units\": [\n    {\n      \"unit_id\": \"cu_001\",\n      \"source\": \"accepted_tag\",\n      \"source_ref\": \"tag:1girl\",\n      \"text\": \"1girl\",\n      \"unit_type\": \"canonical_tag\",\n      \"dimension\": \"character\",\n      \"block\": \"subject\",\n      \"importance\": \"core\",\n      \"salience\": 140,\n      \"canonical\": true,\n      \"allow_text_l\": true,\n      \"allow_text_g\": true,\n      \"must_keep\": true,\n      \"forbidden_conflicts\": [],\n      \"reason\": \"accepted tag covering user-stated subject\"\n    },\n    {\n      \"unit_id\": \"cu_002\",\n      \"source\": \"accepted_tag\",\n      \"source_ref\": \"tag:pink_hair\",\n      \"text\": \"pink_hair\",\n      \"unit_type\": \"canonical_tag\",\n      \"dimension\": \"body\",\n      \"block\": \"appearance\",\n      \"importance\": \"core\",\n      \"salience\": 140,\n      \"canonical\": true,\n      \"allow_text_l\": true,\n      \"allow_text_g\": true,\n      \"must_keep\": true,\n      \"forbidden_conflicts\": [],\n      \"reason\": \"accepted tag covering user-stated subject\"\n    },\n    {\n      \"unit_id\": \"cu_003\",\n      \"source\": \"accepted_tag\",\n      \"source_ref\": \"tag:oil-paper_umbrella\",\n      \"text\": \"oil-paper_umbrella\",\n      \"unit_type\": \"canonical_tag\",\n      \"dimension\": \"object\",\n      \"block\": \"object_details\",\n      \"importance\": \"core\",\n      \"salience\": 140,\n      \"canonical\": true,\n      \"allow_text_l\": true,\n      \"allow_text_g\": true,\n      \"must_keep\": true,\n      \"forbidden_conflicts\": [],\n      \"reason\": \"accepted tag covering user-stated subject\"\n    },\n    {\n      \"unit_id\": \"cu_004\",\n      \"source\": \"accepted_tag\",\n      \"source_ref\": \"tag:yokozuwari\",\n      \"text\": \"yokozuwari\",\n      \"unit_type\": \"canonical_tag\",\n      \"dimension\": \"pose\",\n      \"block\": \"pose_action\",\n      \"importance\": \"core\",\n      \"salience\": 140,\n      \"canonical\": true,\n      \"allow_text_l\": true,\n      \"allow_text_g\": true,\n      \"must_keep\": true,\n      \"forbidden_conflicts\": [],\n      \"reason\": \"accepted tag covering user-stated subject\"\n    },\n    {\n      \"unit_id\": \"cu_005\",\n      \"source\": \"accepted_tag\",\n      \"source_ref\": \"tag:night_sky\",\n      \"text\": \"night_sky\",\n      \"unit_type\": \"canonical_tag\",\n      \"dimension\": \"scene\",\n      \"block\": \"scene\",\n      \"importance\": \"core\",\n      \"salience\": 140,\n      \"canonical\": true,\n      \"allow_text_l\": true,\n      \"allow_text_g\": true,\n      \"must_keep\": true,\n      \"forbidden_conflicts\": [],\n      \"reason\": \"accepted tag covering user-stated subject\"\n    },\n    {\n      \"unit_id\": \"cu_006\",\n      \"source\": \"accepted_tag\",\n      \"source_ref\": \"tag:lantern\",\n      \"text\": \"lantern\",\n      \"unit_type\": \"canonical_tag\",\n      \"dimension\": \"scene\",\n      \"block\": \"scene\",\n      \"importance\": \"core\",\n      \"salience\": 140,\n      \"canonical\": true,\n      \"allow_text_l\": true,\n      \"allow_text_g\": true,\n      \"must_keep\": true,\n      \"forbidden_conflicts\": [],\n      \"reason\": \"accepted tag covering user-stated subject\"\n    },\n    {\n      \"unit_id\": \"cu_007\",\n      \"source\": \"accepted_tag\",\n      \"source_ref\": \"tag:reflection\",\n      \"text\": \"reflection\",\n      \"unit_type\": \"canonical_tag\",\n      \"dimension\": \"scene\",\n      \"block\": \"scene\",\n      \"importance\": \"core\",\n      \"salience\": 140,\n      \"canonical\": true,\n      \"allow_text_l\": true,\n      \"allow_text_g\": true,\n      \"must_keep\": true,\n      \"forbidden_conflicts\": [],\n      \"reason\": \"accepted tag covering user-stated subject\"\n    },\n    {\n      \"unit_id\": \"cu_008\",\n      \"source\": \"accepted_tag\",\n      \"source_ref\": \"tag:outline\",\n      \"text\": \"outline\",\n      \"unit_type\": \"canonical_tag\",\n      \"dimension\": \"style\",\n      \"block\": \"style\",\n      \"importance\": \"core\",\n      \"salience\": 140,\n      \"canonical\": true,\n      \"allow_text_l\": true,\n      \"allow_text_g\": true,\n      \"must_keep\": true,\n      \"forbidden_conflicts\": [],\n      \"reason\": \"accepted tag covering user-stated subject\"\n    }\n  ],\n  \"unresolved_concepts\": [\n    {\n      \"concept_cn\": \"Fateful encounter under the grand night sky\",\n      \"concept_en\": \"Fateful encounter under the grand night sky\",\n      \"dimension\": \"composition\",\n      \"source_concept_id\": \"kc_001\",\n      \"direction\": \"search hint, not canonical tag\",\n      \"resolution_attempted\": false,\n      \"fallback_text\": \"\",\n      \"reason\": \"too vague for safe natural-language expression\"\n    },\n    {\n      \"concept_cn\": \"Shimmering river surface\",\n      \"concept_en\": \"Shimmering river surface\",\n      \"dimension\": \"scene\",\n      \"source_concept_id\": \"kc_007\",\n      \"direction\": \"search hint, not canonical tag\",\n      \"resolution_attempted\": false,\n      \"fallback_text\": \"\",\n      \"reason\": \"too vague for safe natural-language expression\"\n    },\n    {\n      \"concept_cn\": \"Full city of river lanterns\",\n      \"concept_en\": \"Full city of river lanterns\",\n      \"dimension\": \"scene\",\n      \"source_concept_id\": \"kc_008\",\n      \"direction\": \"search hint, not canonical tag\",\n      \"resolution_attempted\": false,\n      \"fallback_text\": \"\",\n      \"reason\": \"too vague for safe natural-language expression\"\n    },\n    {\n      \"concept_cn\": \"Sky lanterns drifting everywhere\",\n      \"concept_en\": \"Sky lanterns drifting everywhere\",\n      \"dimension\": \"scene\",\n      \"source_concept_id\": \"kc_009\",\n      \"direction\": \"search hint, not canonical tag\",\n      \"resolution_attempted\": false,\n      \"fallback_text\": \"\",\n      \"reason\": \"too vague for safe natural-language expression\"\n    },\n    {\n      \"concept_cn\": \"Warm palace lantern glow surrounding\",\n      \"concept_en\": \"Warm palace lantern glow surrounding\",\n      \"dimension\": \"lighting\",\n      \"source_concept_id\": \"kc_010\",\n      \"direction\": \"search hint, not canonical tag\",\n      \"resolution_attempted\": false,\n      \"fallback_text\": \"\",\n      \"reason\": \"too vague for safe natural-language expression\"\n    },\n    {\n      \"concept_cn\": \"Red ribbons floating\",\n      \"concept_en\": \"Red ribbons floating\",\n      \"dimension\": \"object\",\n      \"source_concept_id\": \"kc_011\",\n      \"direction\": \"search hint, not canonical tag\",\n      \"resolution_attempted\": false,\n      \"fallback_text\": \"\",\n      \"reason\": \"too vague for safe natural-language expression\"\n    }\n  ],\n  \"assembly_warnings\": [],\n  \"diagnostics\": {\n    \"total_concept_units\": 8,\n    \"accepted_tag_units\": 8,\n    \"creative_carryover_units\": 0,\n    \"miss_fallback_units\": 0,\n    \"blueprint_units\": 0,\n    \"profile_units\": 0,\n    \"unresolved_count\": 6,\n    \"warning_count\": 0,\n    \"forbidden_leakage_detected\": true,\n    \"forbidden_leakage_details\": [\n      \"FORBIDDEN: Maiden with pink hair and amber eyes (reason=unspecified_attribute)\",\n      \"FORBIDDEN: Red-and-white paper umbrella (reason=unspecified_attribute)\",\n      \"FORBIDDEN: Seated sideways on riverboat (reason=unspecified_attribute)\",\n      \"FORBIDDEN: Fingertip gently touching lips (reason=unspecified_attribute)\",\n      \"FORBIDDEN: Eyes tender and mysterious (reason=unspecified_attribute)\",\n      \"FORBIDDEN: blurry (reason=pollution)\",\n      \"FORBIDDEN: eating (reason=intent_irrelevant)\",\n      \"FORBIDDEN: holding (reason=intent_irrelevant)\",\n      \"FORBIDDEN: sideways (reason=intent_irrelevant)\"\n    ]\n  }\n}",
+  "parsed_output": {
+    "meta": {
+      "producer_node": "prompt_assemble_thin_llm_split",
+      "version": "3.0.0",
+      "checkpoint_profile": "vanilla_sdxl",
+      "call1_units": 8,
+      "call2_llm_carryover_units": 4,
+      "call2_fallback_carryover_units": 1
+    },
+    "concept_units": [
+      {
+        "unit_id": "cu_001",
+        "source": "accepted_tag",
+        "source_ref": "tag:1girl",
+        "text": "1girl",
+        "unit_type": "canonical_tag",
+        "dimension": "character",
+        "block": "subject",
+        "importance": "core",
+        "salience": 140,
+        "canonical": true,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": true,
+        "allow_text_g": true,
+        "must_keep": true,
+        "forbidden_conflicts": [],
+        "reason": "accepted tag covering user-stated subject"
+      },
+      {
+        "unit_id": "cu_002",
+        "source": "accepted_tag",
+        "source_ref": "tag:pink_hair",
+        "text": "pink_hair",
+        "unit_type": "canonical_tag",
+        "dimension": "body",
+        "block": "appearance",
+        "importance": "core",
+        "salience": 140,
+        "canonical": true,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": true,
+        "allow_text_g": true,
+        "must_keep": true,
+        "forbidden_conflicts": [],
+        "reason": "accepted tag covering user-stated subject"
+      },
+      {
+        "unit_id": "cu_003",
+        "source": "accepted_tag",
+        "source_ref": "tag:oil-paper_umbrella",
+        "text": "oil-paper_umbrella",
+        "unit_type": "canonical_tag",
+        "dimension": "object",
+        "block": "object_details",
+        "importance": "core",
+        "salience": 140,
+        "canonical": true,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": true,
+        "allow_text_g": true,
+        "must_keep": true,
+        "forbidden_conflicts": [],
+        "reason": "accepted tag covering user-stated subject"
+      },
+      {
+        "unit_id": "cu_004",
+        "source": "accepted_tag",
+        "source_ref": "tag:yokozuwari",
+        "text": "yokozuwari",
+        "unit_type": "canonical_tag",
+        "dimension": "pose",
+        "block": "pose_action",
+        "importance": "core",
+        "salience": 140,
+        "canonical": true,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": true,
+        "allow_text_g": true,
+        "must_keep": true,
+        "forbidden_conflicts": [],
+        "reason": "accepted tag covering user-stated subject"
+      },
+      {
+        "unit_id": "cu_005",
+        "source": "accepted_tag",
+        "source_ref": "tag:night_sky",
+        "text": "night_sky",
+        "unit_type": "canonical_tag",
+        "dimension": "scene",
+        "block": "scene",
+        "importance": "core",
+        "salience": 140,
+        "canonical": true,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": true,
+        "allow_text_g": true,
+        "must_keep": true,
+        "forbidden_conflicts": [],
+        "reason": "accepted tag covering user-stated subject"
+      },
+      {
+        "unit_id": "cu_006",
+        "source": "accepted_tag",
+        "source_ref": "tag:lantern",
+        "text": "lantern",
+        "unit_type": "canonical_tag",
+        "dimension": "scene",
+        "block": "scene",
+        "importance": "core",
+        "salience": 140,
+        "canonical": true,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": true,
+        "allow_text_g": true,
+        "must_keep": true,
+        "forbidden_conflicts": [],
+        "reason": "accepted tag covering user-stated subject"
+      },
+      {
+        "unit_id": "cu_007",
+        "source": "accepted_tag",
+        "source_ref": "tag:reflection",
+        "text": "reflection",
+        "unit_type": "canonical_tag",
+        "dimension": "scene",
+        "block": "scene",
+        "importance": "core",
+        "salience": 140,
+        "canonical": true,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": true,
+        "allow_text_g": true,
+        "must_keep": true,
+        "forbidden_conflicts": [],
+        "reason": "accepted tag covering user-stated subject"
+      },
+      {
+        "unit_id": "cu_008",
+        "source": "accepted_tag",
+        "source_ref": "tag:outline",
+        "text": "outline",
+        "unit_type": "canonical_tag",
+        "dimension": "style",
+        "block": "style",
+        "importance": "core",
+        "salience": 140,
+        "canonical": true,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": true,
+        "allow_text_g": true,
+        "must_keep": true,
+        "forbidden_conflicts": [],
+        "reason": "accepted tag covering user-stated subject"
+      },
+      {
+        "unit_id": "cu_009",
+        "source": "creative_carryover",
+        "source_ref": "carryover:kc_016",
+        "text": "water reflections and sky lanterns interweaving",
+        "unit_type": "composition_modifier",
+        "dimension": "scene",
+        "block": "composition",
+        "importance": "supporting",
+        "salience": 100,
+        "canonical": false,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": false,
+        "allow_text_g": true,
+        "must_keep": false,
+        "forbidden_conflicts": [],
+        "reason": "translated from creative_carryover as a non-canonical descriptive unit"
+      },
+      {
+        "unit_id": "cu_010",
+        "source": "creative_carryover",
+        "source_ref": "carryover:kc_017",
+        "text": "clean outlines soft cel shading",
+        "unit_type": "style_modifier",
+        "dimension": "style",
+        "block": "style",
+        "importance": "supporting",
+        "salience": 100,
+        "canonical": false,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": true,
+        "allow_text_g": true,
+        "must_keep": false,
+        "forbidden_conflicts": [],
+        "reason": "translated from creative_carryover as a non-canonical descriptive unit"
+      },
+      {
+        "unit_id": "cu_011",
+        "source": "creative_carryover",
+        "source_ref": "carryover:kc_013",
+        "text": "low-key value structure",
+        "unit_type": "lighting_modifier",
+        "dimension": "lighting",
+        "block": "lighting",
+        "importance": "supporting",
+        "salience": 100,
+        "canonical": false,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": false,
+        "allow_text_g": true,
+        "must_keep": false,
+        "forbidden_conflicts": [],
+        "reason": "translated from creative_carryover as a non-canonical descriptive unit"
+      },
+      {
+        "unit_id": "cu_012",
+        "source": "creative_carryover",
+        "source_ref": "carryover:kc_014",
+        "text": "warm palace lanterns vs cool night sky",
+        "unit_type": "lighting_modifier",
+        "dimension": "lighting",
+        "block": "lighting",
+        "importance": "supporting",
+        "salience": 100,
+        "canonical": false,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": false,
+        "allow_text_g": true,
+        "must_keep": false,
+        "forbidden_conflicts": [],
+        "reason": "translated from creative_carryover as a non-canonical descriptive unit"
+      },
+      {
+        "unit_id": "cu_013",
+        "source": "creative_carryover",
+        "source_ref": "carryover:kc_015",
+        "text": "Red ribbons guiding gaze",
+        "unit_type": "descriptive_modifier",
+        "dimension": "composition",
+        "block": "style",
+        "importance": "supporting",
+        "salience": 100,
+        "canonical": false,
+        "covers_concept_ids": [],
+        "coverage_status": null,
+        "allow_text_l": false,
+        "allow_text_g": true,
+        "must_keep": false,
+        "forbidden_conflicts": [],
+        "reason": "CARRYOVER_FALLBACK_RAW: untranslated carryover — deterministic injection (LLM did not produce this item). strength=medium, type=art_direction"
+      }
+    ],
+    "unresolved_concepts": [
+      {
+        "concept_cn": "Fateful encounter under the grand night sky",
+        "concept_en": "Fateful encounter under the grand night sky",
+        "dimension": "composition",
+        "source_concept_id": "kc_001",
+        "direction": "search hint, not canonical tag",
+        "resolution_attempted": false,
+        "fallback_text": "",
+        "reason": "too vague for safe natural-language expression"
+      },
+      {
+        "concept_cn": "Shimmering river surface",
+        "concept_en": "Shimmering river surface",
+        "dimension": "scene",
+        "source_concept_id": "kc_007",
+        "direction": "search hint, not canonical tag",
+        "resolution_attempted": false,
+        "fallback_text": "",
+        "reason": "too vague for safe natural-language expression"
+      },
+      {
+        "concept_cn": "Full city of river lanterns",
+        "concept_en": "Full city of river lanterns",
+        "dimension": "scene",
+        "source_concept_id": "kc_008",
+        "direction": "search hint, not canonical tag",
+        "resolution_attempted": false,
+        "fallback_text": "",
+        "reason": "too vague for safe natural-language expression"
+      },
+      {
+        "concept_cn": "Sky lanterns drifting everywhere",
+        "concept_en": "Sky lanterns drifting everywhere",
+        "dimension": "scene",
+        "source_concept_id": "kc_009",
+        "direction": "search hint, not canonical tag",
+        "resolution_attempted": false,
+        "fallback_text": "",
+        "reason": "too vague for safe natural-language expression"
+      },
+      {
+        "concept_cn": "Warm palace lantern glow surrounding",
+        "concept_en": "Warm palace lantern glow surrounding",
+        "dimension": "lighting",
+        "source_concept_id": "kc_010",
+        "direction": "search hint, not canonical tag",
+        "resolution_attempted": false,
+        "fallback_text": "",
+        "reason": "too vague for safe natural-language expression"
+      },
+      {
+        "concept_cn": "Red ribbons floating",
+        "concept_en": "Red ribbons floating",
+        "dimension": "object",
+        "source_concept_id": "kc_011",
+        "direction": "search hint, not canonical tag",
+        "resolution_attempted": false,
+        "fallback_text": "",
+        "reason": "too vague for safe natural-language expression"
+      }
+    ],
+    "assembly_warnings": [],
+    "diagnostics": {
+      "total_concept_units": 13,
+      "accepted_tag_units": 8,
+      "creative_carryover_units": 5,
+      "miss_fallback_units": 0,
+      "blueprint_units": 0,
+      "profile_units": 0,
+      "unresolved_count": 6,
+      "warning_count": 0,
+      "forbidden_leakage_detected": true,
+      "forbidden_leakage_details": [
+        "FORBIDDEN: Maiden with pink hair and amber eyes (reason=unspecified_attribute)",
+        "FORBIDDEN: Red-and-white paper umbrella (reason=unspecified_attribute)",
+        "FORBIDDEN: Seated sideways on riverboat (reason=unspecified_attribute)",
+        "FORBIDDEN: Fingertip gently touching lips (reason=unspecified_attribute)",
+        "FORBIDDEN: Eyes tender and mysterious (reason=unspecified_attribute)",
+        "FORBIDDEN: blurry (reason=pollution)",
+        "FORBIDDEN: eating (reason=intent_irrelevant)",
+        "FORBIDDEN: holding (reason=intent_irrelevant)",
+        "FORBIDDEN: sideways (reason=intent_irrelevant)"
+      ]
+    }
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [
+      "lite_to_full_expansion: TagReviewIRLiteOutput → TagReviewIRV2 via LiteToFullAdapter"
+    ],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": []
+  },
+  "diagnostics": {
+    "format": "lite",
+    "call1_raw_len": 7209,
+    "call1_concept_units": 8,
+    "call1_carryover_units": 0,
+    "call2_raw_len": 3146,
+    "call2_elapsed": 27.768,
+    "call2_raw_head": "{\n  \"meta\": {\n    \"producer_node\": \"carryover_translator\",\n    \"version\": \"3.0.0\"\n  },\n  \"concept_units\": [\n    {\n      \"unit_id\": \"cu_carry_001\",\n      \"source\": \"creative_carryover\",\n      \"source_ref\": \"carryover:kc_015\",\n      \"text\": \"red ribbons guiding gaze\",\n      \"unit_type\": \"art_direction",
+    "call2_validation_errors": [
+      "1 validation error for ConceptUnit\nunit_type\n  Input should be 'canonical_tag', 'descriptive_modifier', 'style_modifier' | data={'unit_id': 'cu_carry_001', 'source': 'creative_carryover', 'source_ref': 'carryover:kc_015', 'text': 'red ribbons guiding gaze', 'unit_type': 'art_direction', 'dimension': 'composition', 'block': 'co"
+    ],
+    "call2_llm_units": 4,
+    "carryover_fallback_count": 1,
+    "concept_units_count": 13,
+    "accepted_tag_units": 8,
+    "creative_carryover_units": 5,
+    "carryover_llm_units": 4,
+    "carryover_fallback_units": 1,
+    "schema_valid": true
+  },
+  "elapsed_seconds": 102.658,
+  "llm_call": {
+    "called": true,
+    "endpoint": "http://192.168.0.103:8080",
+    "model": "model-instruct.gguf",
+    "provider": "llama",
+    "skill_file": "prompt_assemble.lite.en.md",
+    "skill_name": "prompt_assemble",
+    "system_prompt_chars": 7694
+  },
+  "concept_trace": {
+    "upstream_node": "",
+    "upstream_concepts_in_count": 0,
+    "concepts_in": [],
+    "concepts_out": [],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0,
+    "version": "v2",
+    "detailed_traces": []
+  },
+  "core_concept_overflow": false,
+  "assembly_input_snapshot": {
+    "accepted_tags": [
+      {
+        "tag": "1girl",
+        "dimension": "",
+        "confidence": "medium",
+        "source": "tool_verified",
+        "covers_concept_ids": [],
+        "reason": "Accepted by TagReviewIR (lite-to-full expansion, basis=semantic_match)"
+      },
+      {
+        "tag": "pink_hair",
+        "dimension": "",
+        "confidence": "medium",
+        "source": "tool_verified",
+        "covers_concept_ids": [
+          "kc_002"
+        ],
+        "reason": "Accepted by TagReviewIR (lite-to-full expansion, basis=semantic_match)"
+      },
+      {
+        "tag": "oil-paper_umbrella",
+        "dimension": "",
+        "confidence": "medium",
+        "source": "tool_verified",
+        "covers_concept_ids": [],
+        "reason": "Accepted by TagReviewIR (lite-to-full expansion, basis=semantic_match)"
+      },
+      {
+        "tag": "yokozuwari",
+        "dimension": "",
+        "confidence": "medium",
+        "source": "tool_verified",
+        "covers_concept_ids": [],
+        "reason": "Accepted by TagReviewIR (lite-to-full expansion, basis=semantic_match)"
+      },
+      {
+        "tag": "night_sky",
+        "dimension": "",
+        "confidence": "medium",
+        "source": "tool_verified",
+        "covers_concept_ids": [
+          "kc_001",
+          "kc_014"
+        ],
+        "reason": "Accepted by TagReviewIR (lite-to-full expansion, basis=semantic_match)"
+      },
+      {
+        "tag": "lantern",
+        "dimension": "",
+        "confidence": "medium",
+        "source": "tool_verified",
+        "covers_concept_ids": [
+          "kc_008",
+          "kc_009",
+          "kc_010",
+          "kc_014",
+          "kc_016",
+          "kc_020"
+        ],
+        "reason": "Accepted by TagReviewIR (lite-to-full expansion, basis=semantic_match)"
+      },
+      {
+        "tag": "reflection",
+        "dimension": "",
+        "confidence": "medium",
+        "source": "tool_verified",
+        "covers_concept_ids": [
+          "kc_016"
+        ],
+        "reason": "Accepted by TagReviewIR (lite-to-full expansion, basis=semantic_match)"
+      },
+      {
+        "tag": "outline",
+        "dimension": "",
+        "confidence": "medium",
+        "source": "tool_verified",
+        "covers_concept_ids": [
+          "kc_017"
+        ],
+        "reason": "Accepted by TagReviewIR (lite-to-full expansion, basis=semantic_match)"
+      }
+    ],
+    "creative_carryover": [
+      {
+        "concept_cn": "红丝带引导视线",
+        "concept_en": "Red ribbons guiding gaze",
+        "dimension": "composition",
+        "source": "key_concept_inferred",
+        "source_concept_id": "kc_015",
+        "carryover_type": "art_direction",
+        "canonical_tag_required": false,
+        "allowed_for_prompt_assemble": true,
+        "strength": "medium",
+        "reason": "Art-direction concept from key_concept_inferred"
+      },
+      {
+        "concept_cn": "水面倒影与孔明灯交织",
+        "concept_en": "Water reflections and sky lanterns interweaving",
+        "dimension": "scene",
+        "source": "key_concept_inferred",
+        "source_concept_id": "kc_016",
+        "carryover_type": "composition_hint",
+        "canonical_tag_required": false,
+        "allowed_for_prompt_assemble": true,
+        "strength": "medium",
+        "reason": "Art-direction concept from key_concept_inferred"
+      },
+      {
+        "concept_cn": "干净轮廓线、soft cel shading",
+        "concept_en": "Clean outlines, soft cel shading",
+        "dimension": "style",
+        "source": "key_concept_inferred",
+        "source_concept_id": "kc_017",
+        "carryover_type": "style_hint",
+        "canonical_tag_required": false,
+        "allowed_for_prompt_assemble": true,
+        "strength": "medium",
+        "reason": "Art-direction concept from key_concept_inferred"
+      },
+      {
+        "concept_cn": "low-key 明暗结构",
+        "concept_en": "Low-key value structure",
+        "dimension": "lighting",
+        "source": "key_concept_inferred",
+        "source_concept_id": "kc_013",
+        "carryover_type": "lighting_hint",
+        "canonical_tag_required": false,
+        "allowed_for_prompt_assemble": true,
+        "strength": "medium",
+        "reason": "Art-direction concept from key_concept_inferred"
+      },
+      {
+        "concept_cn": "暖宫灯与冷夜空的冷暖对比",
+        "concept_en": "Warm palace lanterns vs. cool night sky",
+        "dimension": "lighting",
+        "source": "key_concept_inferred",
+        "source_concept_id": "kc_014",
+        "carryover_type": "art_direction",
+        "canonical_tag_required": false,
+        "allowed_for_prompt_assemble": true,
+        "strength": "medium",
+        "reason": "Art-direction concept from key_concept_inferred"
+      }
+    ],
+    "dropped_inferred_details": [
+      {
+        "concept_cn": "粉发琥珀眸佳人",
+        "concept_en": "Maiden with pink hair and amber eyes",
+        "dimension": "character",
+        "source_concept_id": "kc_002",
+        "reason_type": "unspecified_attribute",
+        "reason": "Decorative inferred detail — dropped explicitly",
+        "allowed_for_prompt_assemble": false
+      },
+      {
+        "concept_cn": "红白相间油纸伞",
+        "concept_en": "Red-and-white paper umbrella",
+        "dimension": "object",
+        "source_concept_id": "kc_003",
+        "reason_type": "unspecified_attribute",
+        "reason": "Decorative inferred detail — dropped explicitly",
+        "allowed_for_prompt_assemble": false
+      },
+      {
+        "concept_cn": "侧坐于画舫之畔",
+        "concept_en": "Seated sideways on riverboat",
+        "dimension": "pose",
+        "source_concept_id": "kc_004",
+        "reason_type": "unspecified_attribute",
+        "reason": "Decorative inferred detail — dropped explicitly",
+        "allowed_for_prompt_assemble": false
+      },
+      {
+        "concept_cn": "指尖轻抵唇畔",
+        "concept_en": "Fingertip gently touching lips",
+        "dimension": "pose",
+        "source_concept_id": "kc_005",
+        "reason_type": "unspecified_attribute",
+        "reason": "Decorative inferred detail — dropped explicitly",
+        "allowed_for_prompt_assemble": false
+      },
+      {
+        "concept_cn": "眼神温柔神秘",
+        "concept_en": "Eyes tender and mysterious",
+        "dimension": "expression",
+        "source_concept_id": "kc_006",
+        "reason_type": "unspecified_attribute",
+        "reason": "Decorative inferred detail — dropped explicitly",
+        "allowed_for_prompt_assemble": false
+      }
+    ],
+    "rejected_tags": [
+      {
+        "tag": "blurry",
+        "reason_type": "pollution",
+        "reason": "Rejected by TagReviewIR",
+        "related_concept_ids": []
+      },
+      {
+        "tag": "eating",
+        "reason_type": "intent_irrelevant",
+        "reason": "not related to user intent",
+        "related_concept_ids": []
+      },
+      {
+        "tag": "holding",
+        "reason_type": "intent_irrelevant",
+        "reason": "Rejected by TagReviewIR",
+        "related_concept_ids": []
+      },
+      {
+        "tag": "sideways",
+        "reason_type": "intent_irrelevant",
+        "reason": "Rejected by TagReviewIR",
+        "related_concept_ids": []
+      }
+    ],
+    "miss_tags": [
+      {
+        "concept_cn": "盛世夜空下的宿命邂逅",
+        "concept_en": "Fateful encounter under the grand night sky",
+        "dimension": "composition",
+        "source_concept_id": "kc_001",
+        "direction": "search hint, not canonical tag",
+        "tool_attempted": false,
+        "tool_result": "not_called",
+        "reason": "Missing canonical tag for concept"
+      },
+      {
+        "concept_cn": "波光粼粼的江面",
+        "concept_en": "Shimmering river surface",
+        "dimension": "scene",
+        "source_concept_id": "kc_007",
+        "direction": "search hint, not canonical tag",
+        "tool_attempted": false,
+        "tool_result": "not_called",
+        "reason": "Missing canonical tag for concept"
+      },
+      {
+        "concept_cn": "满城河灯",
+        "concept_en": "Full city of river lanterns",
+        "dimension": "scene",
+        "source_concept_id": "kc_008",
+        "direction": "search hint, not canonical tag",
+        "tool_attempted": false,
+        "tool_result": "not_called",
+        "reason": "Missing canonical tag for concept"
+      },
+      {
+        "concept_cn": "漫天孔明灯",
+        "concept_en": "Sky lanterns drifting everywhere",
+        "dimension": "scene",
+        "source_concept_id": "kc_009",
+        "direction": "search hint, not canonical tag",
+        "tool_attempted": false,
+        "tool_result": "not_called",
+        "reason": "Missing canonical tag for concept"
+      },
+      {
+        "concept_cn": "宫灯暖光晕染",
+        "concept_en": "Warm palace lantern glow surrounding",
+        "dimension": "lighting",
+        "source_concept_id": "kc_010",
+        "direction": "search hint, not canonical tag",
+        "tool_attempted": false,
+        "tool_result": "not_called",
+        "reason": "Missing canonical tag for concept"
+      },
+      {
+        "concept_cn": "红丝带飘散",
+        "concept_en": "Red ribbons floating",
+        "dimension": "object",
+        "source_concept_id": "kc_011",
+        "direction": "search hint, not canonical tag",
+        "tool_attempted": false,
+        "tool_result": "not_called",
+        "reason": "Missing canonical tag for concept"
+      }
+    ],
+    "checkpoint_profile": "vanilla_sdxl",
+    "positive_word_budget_max": 260,
+    "selected_loras": []
+  }
+}

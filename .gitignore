@@ -1,0 +1,225 @@
+# =========================
+# 0a. Third-party external sources (cloned repos, not L-Port assets)
+# =========================
+third/external_sources/Anima-Style-Explorer/
+
+# =========================
+# 1. Python 编译与缓存文件
+# =========================
+
+# =========================
+# 0. Large glossary data files exceeding GitHub limits
+# =========================
+app/plugins/functional/visual_blueprint_system/sdxl_family/glossary/data/llm_fixes_applied.json
+app/plugins/functional/visual_blueprint_system/sdxl_family/glossary/data/llm_fixes_applied_longtail.json
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# =========================
+# 2. 运行输出与结果文件
+# =========================
+# 忽略 data 目录下的所有运行时数据
+data/outputs/*
+!data/outputs/.gitkeep
+data/temp/*
+!data/temp/.gitkeep
+data/mysql/
+data/rabbitmq/
+data/redis/
+data/backend/
+data/thumbnails/
+data/asset-thumbnails/
+data/mysql_dump_*.sql
+data/uploads/*
+!data/uploads/.gitkeep
+data/.comfyui.pid
+
+# 运行输出目录
+runs/
+
+# =========================
+# 3. 数据库文件
+# =========================
+# 本地生成的 SQLite 数据库包含测试数据，不应提交到远端
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# =========================
+# 4. 环境变量与机密信息
+# =========================
+# 绝对不能提交 .env 文件，里面包含你的 LLM API Key 等敏感配置！
+config/*.env
+config/backend.env
+config/frontend.env
+config/searxng/settings.yml
+.env
+.env.local
+.env.*.local
+# 生产凭据 (由 config/.env.production 模板复制生成, 含真实密钥)
+config/.env.prod.local
+# 后端开发环境变量 (含 LLM API Key, 禁止提交)
+app/backend/.env
+
+
+# =========================
+# 5. 虚拟环境依赖包
+# =========================
+venv/
+env/
+.venv/
+.venv-gchar-probe/
+.venv-character-probe/
+.venv-imgutils-probe/
+# Third-party probe caches and downloads
+third/external_sources/character_provider_probe/hf_cache/
+third/external_sources/character_provider_probe/deepghs_site_tags/
+third/external_sources/character_provider_probe/deepghs_character_index/
+third/external_sources/character_provider_probe/deepghs_game_character_skins/
+
+# =========================
+# 6. IDE / 编辑器配置文件
+# =========================
+.vscode/
+.idea/
+
+
+frontend/node_modules/
+node_modules/
+
+# 2. 生产环境构建输出目录 (编译后的压缩代码，不需要进版本库)
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# 3. 日志文件 (npm 报错产生的临时文件)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 后端应用日志文件
+logs/*.log
+logs/**/*.log
+app/backend/logs/*.log
+
+# 后端上传文件目录
+app/backend/uploads/
+# 后端本地数据库实例
+app/backend/instance/
+
+# 4. 前端环境与缓存文件
+frontend/.env.local
+frontend/.env.*.local
+frontend/.eslintcache
+frontend/tsconfig.tsbuildinfo
+
+# 5. 编辑器与系统生成文件 (防止不同操作系统的配置冲突)
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# 日志文件
+app/backend/logs/*.log
+app/backend.log
+app/backend/*.log
+
+# 临时文件
+*.png
+# Agent 角色资源（运行时静态资产，需入库）
+!app/frontend/public/agent-aoshio.png
+!app/frontend/public/agent-aoshio-full.png
+# 品牌图标资源（运行时静态资产，需入库）
+!app/frontend/public/brand/*.png
+!app/frontend/public/favicon-16x16.png
+!app/frontend/public/favicon-32x32.png
+!app/frontend/public/apple-touch-icon.png
+!app/frontend/public/android-chrome-192x192.png
+!app/frontend/public/android-chrome-512x512.png
+
+# =========================
+# 8. 本地运行时目录 / 紧急备份
+# =========================
+# DSH runtime（约 509MB，按部署机安装，不入库）
+dsh-runtime/
+app/backend/logs/
+emergency_db_backup/
+
+# Agent 审计包 (合成产物, 不入库)
+agent_quick_read/
+agent_quick_read.zip
+
+# 本地 IDE 配置 (Claude Code)
+.claude/settings.local.json
+# Claude Code 工作树 (临时隔离环境)
+.claude/worktrees/
+# 第三方 Claude Code skills (非项目自有)
+.claude/skills/harness/
+.claude/skills/potion-skill-generator/
+
+# 生产部署配置 (部署侧独立维护, 每次 pull 会被覆盖)
+docker-compose.prod.yml
+
+# =========================
+# 9. 项目文档与运行时数据 (本地生成，不入库)
+# =========================
+app/backend/data/
+
+# Potion skill-gen 中间产物 (可重新生成)
+.skill-gen-workspace/phase2-*/
+.skill-gen-workspace/phase3-*/
+.skill-gen-workspace/phase4-*/
+.skill-gen-workspace/phase5-*/
+
+# =========================
+# 7. Glossary 检索系统生成文件 (详见 glossary/.gitignore)
+# =========================
+# FAISS 向量索引 (运行时重建, 现位于 glossary/cache/)
+app/plugins/functional/visual_blueprint_system/blueprint_to_sdxl/glossary/cache/faiss_*.bin
+app/plugins/functional/visual_blueprint_system/blueprint_to_sdxl/glossary/cache/faiss_*_meta.json
+# 词库备份文件
+app/plugins/functional/visual_blueprint_system/blueprint_to_sdxl/glossary/tags.json.bak_*
+# 评测临时报告
+app/plugins/functional/visual_blueprint_system/blueprint_to_sdxl/glossary/_eval_*.txt
+# 构建临时 dump
+app/plugins/functional/visual_blueprint_system/blueprint_to_sdxl/glossary/_index_dump.json
+.pids/
+
+# =========================
+# 10. 测试工具缓存
+# =========================
+# promptfoo 评测缓存与本地状态
+.promptfoo/
+
+# =========================
+# 11. 大体积二进制资产 / 本地备份（不入库）
+# =========================
+# SOM 分割模型权重（som_worker 运行期放置，可重新下载）
+app/backend/som_worker/mobile_sam.pt
+# h3_prompt 中文字体（Noto Sans CJK，公开可下载）
+app/plugins/functional/h3_prompt/assets/NotoSansCJK-Regular.ttc
+# 第三方视频项目克隆（自带 .git，另置）
+third/FreeVideo/
+# 本地改动备份
+*.bak-*
+
+# 2026-11-13 安全清理：真实凭据只留本机
+config/backend.env
+config/.env.production
+
+# =========================
+# 12. 开源发布排除（内部内容不随公开仓分发）
+# =========================
+# 内部工作记忆：架构裁定、交接、踩坑与个人画像
+memory/
+# 另一私有项目 SuliAnimeCreator 的只读副本（canonical 在 Suli 侧）
+app/plugins/functional/_suli_staging/

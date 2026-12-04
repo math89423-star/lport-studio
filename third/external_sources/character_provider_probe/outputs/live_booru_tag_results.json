@@ -1,0 +1,254 @@
+[
+  {
+    "query_tag": "the_herta_(honkai:_star_rail)",
+    "timestamp": "2026-06-03T13:54:29.289006+00:00",
+    "http_status": 200,
+    "latency_ms": 751,
+    "found": true,
+    "canonical_name": "the_herta_(honkai:_star_rail)",
+    "post_count": 3346,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "the_herta_(honkai:_star_rail)",
+        "post_count": 3346,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "herta_(honkai:_star_rail)",
+    "timestamp": "2026-06-03T13:54:31.040540+00:00",
+    "http_status": 200,
+    "latency_ms": 325,
+    "found": true,
+    "canonical_name": "herta_(honkai:_star_rail)",
+    "post_count": 4577,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "herta_(honkai:_star_rail)",
+        "post_count": 4577,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "herta_(puppet)_(honkai:_star_rail)",
+    "timestamp": "2026-06-03T13:54:32.366342+00:00",
+    "http_status": 200,
+    "latency_ms": 325,
+    "found": true,
+    "canonical_name": "herta_(puppet)_(honkai:_star_rail)",
+    "post_count": 1454,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "herta_(puppet)_(honkai:_star_rail)",
+        "post_count": 1454,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "march_7th_(honkai:_star_rail)",
+    "timestamp": "2026-06-03T13:54:33.691758+00:00",
+    "http_status": 200,
+    "latency_ms": 324,
+    "found": true,
+    "canonical_name": "march_7th_(honkai:_star_rail)",
+    "post_count": 9156,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "march_7th_(honkai:_star_rail)",
+        "post_count": 9156,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "huohuo_(honkai:_star_rail)",
+    "timestamp": "2026-06-03T13:54:35.015873+00:00",
+    "http_status": 200,
+    "latency_ms": 326,
+    "found": true,
+    "canonical_name": "huohuo_(honkai:_star_rail)",
+    "post_count": 877,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "huohuo_(honkai:_star_rail)",
+        "post_count": 877,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "firefly_(honkai:_star_rail)",
+    "timestamp": "2026-06-03T13:54:36.342257+00:00",
+    "http_status": 200,
+    "latency_ms": 409,
+    "found": true,
+    "canonical_name": "firefly_(honkai:_star_rail)",
+    "post_count": 15857,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "firefly_(honkai:_star_rail)",
+        "post_count": 15857,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "ruan_mei_(honkai:_star_rail)",
+    "timestamp": "2026-06-03T13:54:37.752007+00:00",
+    "http_status": 200,
+    "latency_ms": 593,
+    "found": true,
+    "canonical_name": "ruan_mei_(honkai:_star_rail)",
+    "post_count": 2526,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "ruan_mei_(honkai:_star_rail)",
+        "post_count": 2526,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "nahida_(genshin_impact)",
+    "timestamp": "2026-06-03T13:54:39.345546+00:00",
+    "http_status": 200,
+    "latency_ms": 343,
+    "found": true,
+    "canonical_name": "nahida_(genshin_impact)",
+    "post_count": 12665,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "nahida_(genshin_impact)",
+        "post_count": 12665,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "furina_(genshin_impact)",
+    "timestamp": "2026-06-03T13:54:40.689007+00:00",
+    "http_status": 200,
+    "latency_ms": 331,
+    "found": true,
+    "canonical_name": "furina_(genshin_impact)",
+    "post_count": 13295,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "furina_(genshin_impact)",
+        "post_count": 13295,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "mavuika_(genshin_impact)",
+    "timestamp": "2026-06-03T13:54:42.020835+00:00",
+    "http_status": 200,
+    "latency_ms": 329,
+    "found": true,
+    "canonical_name": "mavuika_(genshin_impact)",
+    "post_count": 2379,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "mavuika_(genshin_impact)",
+        "post_count": 2379,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "amiya_(arknights)",
+    "timestamp": "2026-06-03T13:54:43.349699+00:00",
+    "http_status": 200,
+    "latency_ms": 350,
+    "found": true,
+    "canonical_name": "amiya_(arknights)",
+    "post_count": 11274,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "amiya_(arknights)",
+        "post_count": 11274,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "dusk_(arknights)",
+    "timestamp": "2026-06-03T13:54:44.699469+00:00",
+    "http_status": 200,
+    "latency_ms": 359,
+    "found": true,
+    "canonical_name": "dusk_(arknights)",
+    "post_count": 3924,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "dusk_(arknights)",
+        "post_count": 3924,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "jeanne_d'arc_alter_(fate)",
+    "timestamp": "2026-06-03T13:54:46.058697+00:00",
+    "http_status": 200,
+    "latency_ms": 722,
+    "found": true,
+    "canonical_name": "jeanne_d'arc_alter_(fate)",
+    "post_count": 13465,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "jeanne_d'arc_alter_(fate)",
+        "post_count": 13465,
+        "category": 4
+      }
+    ]
+  },
+  {
+    "query_tag": "hoshino_(blue_archive)",
+    "timestamp": "2026-06-03T13:54:47.780866+00:00",
+    "http_status": 200,
+    "latency_ms": 331,
+    "found": true,
+    "canonical_name": "hoshino_(blue_archive)",
+    "post_count": 14087,
+    "category": 4,
+    "is_deprecated": false,
+    "all_matches": [
+      {
+        "name": "hoshino_(blue_archive)",
+        "post_count": 14087,
+        "category": 4
+      }
+    ]
+  }
+]

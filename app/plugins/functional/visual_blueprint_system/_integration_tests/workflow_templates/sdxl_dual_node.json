@@ -1,0 +1,101 @@
+{
+  "name": "SDXL 双节点 (TagRetrieveReview → PromptAssemble)",
+  "description": "双节点架构：TagRetrieveReview (LLM-1) 分维召回 + 分类标注 → PromptAssemble (LLM-2) 组装 4 text prompt。取代旧 blueprint_to_sdxl monolith。",
+  "icon": "🏷️",
+  "engine_scope": "local",
+  "media_type": "image",
+  "task_type": "img2img",
+  "version": "2.0",
+  "pipeline": {
+    "nodes": [
+      {
+        "id": "image_input_1",
+        "type": "image_input",
+        "position": { "x": 0, "y": 0 },
+        "data": {
+          "label": "风格参考图",
+          "params": {
+            "image_path": null
+          }
+        }
+      },
+      {
+        "id": "vision_blueprint_1",
+        "type": "vision_blueprint",
+        "position": { "x": 300, "y": 0 },
+        "data": {
+          "label": "视觉蓝图 (画风)",
+          "params": {
+            "image_path": null,
+            "task_mode": "style_reference",
+            "language": "zh",
+            "strict_face_guard": true,
+            "allow_style_abstraction": true,
+            "enable_image_resize": false,
+            "enable_post_check": true,
+            "llm_config_id": ""
+          }
+        }
+      },
+      {
+        "id": "tag_retrieve_review_1",
+        "type": "tag_retrieve_review",
+        "position": { "x": 600, "y": 0 },
+        "data": {
+          "label": "Tag Retrieve + Review (LLM-1)",
+          "params": {
+            "visual_blueprint": {},
+            "llm_config_id": "",
+            "per_dimension_k": 8,
+            "vector_threshold": 0.65,
+            "panoramic_low_conf_k": 5,
+            "enable_llm_review": true
+          }
+        }
+      },
+      {
+        "id": "prompt_assemble_1",
+        "type": "prompt_assemble",
+        "position": { "x": 900, "y": 0 },
+        "data": {
+          "label": "Prompt Assemble (LLM-2)",
+          "params": {
+            "tag_review": {},
+            "selected_loras": [],
+            "llm_config_id": "",
+            "language": "en",
+            "positive_word_budget_min": 120,
+            "positive_word_budget_max": 260,
+            "negative_word_budget_min": 30,
+            "negative_word_budget_max": 80,
+            "enable_post_check": true,
+            "human_edits": {}
+          }
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e_image_vision",
+        "source": "image_input_1",
+        "target": "vision_blueprint_1",
+        "sourceHandle": "image_path",
+        "targetHandle": "image_path"
+      },
+      {
+        "id": "e_vision_retrieve",
+        "source": "vision_blueprint_1",
+        "target": "tag_retrieve_review_1",
+        "sourceHandle": "visual_blueprint",
+        "targetHandle": "visual_blueprint"
+      },
+      {
+        "id": "e_retrieve_assemble",
+        "source": "tag_retrieve_review_1",
+        "target": "prompt_assemble_1",
+        "sourceHandle": "tag_review",
+        "targetHandle": "tag_review"
+      }
+    ]
+  }
+}

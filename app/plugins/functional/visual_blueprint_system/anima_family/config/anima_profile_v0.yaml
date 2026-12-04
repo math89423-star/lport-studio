@@ -1,0 +1,55 @@
+# Anima Profile v0.1 — default generation profile for Anima pipeline
+# All values are baseline defaults; override per template param_schema or user settings.
+
+model_family: anima
+
+# Quality / meta tags prepended to every positive prompt
+default_quality_tags:
+  - masterpiece
+  - best quality
+  - score_7
+
+# Prompt assembly order (for positive)
+positive_order:
+  - quality_tags
+  - safety_tags
+  - subject_count_tags
+  - character_anchors
+  - appearance_tags
+  - global_visual_tags
+  - natural_language_caption
+
+# Prompt assembly order (for negative)
+negative_order:
+  - baseline_quality_negative
+  - user_stated_negative
+  - safety_negative
+  - technical_negative
+
+# Tag formatting rules
+tag_format:
+  lowercase_common_tags: true
+  space_instead_of_underscore_except_score_tags: true
+  prefer_gelbooru_when_conflict: true
+
+# Prompt length limits (characters)
+max_prompt_chars_soft: 1800
+max_prompt_chars_hard: 2600
+
+# Default safety mode (overridden by PM policy)
+default_safety_mode: unspecified
+
+# Deduplication
+deduplicate_tags: true
+
+# Default generation settings
+generation_defaults:
+  width: 1024
+  height: 1024
+  steps: 30
+  cfg: 4.5
+  sampler: euler
+  scheduler: normal
+
+# Default assembly mode
+assembly_mode_default: hybrid

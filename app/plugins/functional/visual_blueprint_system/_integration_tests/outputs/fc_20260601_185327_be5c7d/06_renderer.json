@@ -1,0 +1,184 @@
+{
+  "run_id": "fc_20260601_185327_be5c7d",
+  "node_id": "renderer",
+  "node_type": "renderer",
+  "model": "",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "concept_units_count": 17,
+    "checkpoint_profile": "vanilla_sdxl"
+  },
+  "raw_output": "",
+  "parsed_output": {
+    "positive_text_g": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, centered composition, foreground red ribbons guiding the eye, mid-ground boat and girl, background lanterns and night sky creating layers, mid-tone with warm bias value structure, warm lanterns vs. cool night sky color contrast, water reflections enhancing dreaminess, clean outlines, soft cel shading, low-saturation color blocks, soft gradients",
+    "positive_text_l": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, 1girl, yokozuwari, gentle yet mysterious expression, night_sky, reflection, lantern, outline, pastel_colors, clean outlines, soft cel shading, low-saturation color blocks, soft gradients, oil-paper_umbrella",
+    "negative_text_g": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text",
+    "negative_text_l": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text"
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": []
+  },
+  "diagnostics": {
+    "positive_g_chars": 427,
+    "positive_l_chars": 287,
+    "negative_g_chars": 287,
+    "renderer_blocks": 8,
+    "trimmed_units": 0,
+    "trimmed_unit_ids": [],
+    "core_overflow": false,
+    "overflow_unit_ids": [],
+    "semantic_under_materialization": false
+  },
+  "elapsed_seconds": 0.005,
+  "llm_call": {
+    "called": false,
+    "endpoint": "",
+    "model": "",
+    "provider": "",
+    "skill_file": "",
+    "skill_name": "",
+    "system_prompt_chars": 0
+  },
+  "concept_trace": {
+    "upstream_node": "",
+    "upstream_concepts_in_count": 0,
+    "concepts_in": [],
+    "concepts_out": [],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0,
+    "version": "v2",
+    "detailed_traces": []
+  },
+  "core_concept_overflow": false,
+  "render_output_snapshot": {
+    "positive_text_g": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, centered composition, foreground red ribbons guiding the eye, mid-ground boat and girl, background lanterns and night sky creating layers, mid-tone with warm bias value structure, warm lanterns vs. cool night sky color contrast, water reflections enhancing dreaminess, clean outlines, soft cel shading, low-saturation color blocks, soft gradients",
+    "positive_text_l": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, 1girl, yokozuwari, gentle yet mysterious expression, night_sky, reflection, lantern, outline, pastel_colors, clean outlines, soft cel shading, low-saturation color blocks, soft gradients, oil-paper_umbrella",
+    "negative_text_g": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text",
+    "negative_text_l": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text",
+    "renderer_diagnostics": {
+      "blocks": [
+        {
+          "block_name": "subject",
+          "tokens": [
+            "1girl"
+          ],
+          "unit_ids": [
+            "cu_001"
+          ],
+          "text": "1girl",
+          "estimated_tokens": 3
+        },
+        {
+          "block_name": "pose_action",
+          "tokens": [
+            "yokozuwari"
+          ],
+          "unit_ids": [
+            "cu_006"
+          ],
+          "text": "yokozuwari",
+          "estimated_tokens": 3
+        },
+        {
+          "block_name": "expression",
+          "tokens": [
+            "gentle yet mysterious expression"
+          ],
+          "unit_ids": [
+            "cu_017"
+          ],
+          "text": "gentle yet mysterious expression",
+          "estimated_tokens": 3
+        },
+        {
+          "block_name": "scene",
+          "tokens": [
+            "night_sky",
+            "reflection",
+            "lantern"
+          ],
+          "unit_ids": [
+            "cu_003",
+            "cu_004",
+            "cu_005"
+          ],
+          "text": "night_sky, reflection, lantern",
+          "estimated_tokens": 8
+        },
+        {
+          "block_name": "composition",
+          "tokens": [
+            "centered composition",
+            "foreground red ribbons guiding the eye",
+            "mid-ground boat and girl",
+            "background lanterns and night sky creating layers"
+          ],
+          "unit_ids": [
+            "cu_009",
+            "cu_010",
+            "cu_011",
+            "cu_012"
+          ],
+          "text": "centered composition, foreground red ribbons guiding the eye, mid-ground boat and girl, background lanterns and night sky creating layers",
+          "estimated_tokens": 12
+        },
+        {
+          "block_name": "lighting",
+          "tokens": [
+            "mid-tone with warm bias value structure",
+            "warm lanterns vs. cool night sky color contrast",
+            "water reflections enhancing dreaminess"
+          ],
+          "unit_ids": [
+            "cu_013",
+            "cu_014",
+            "cu_015"
+          ],
+          "text": "mid-tone with warm bias value structure, warm lanterns vs. cool night sky color contrast, water reflections enhancing dreaminess",
+          "estimated_tokens": 9
+        },
+        {
+          "block_name": "style",
+          "tokens": [
+            "clean outlines, soft cel shading, low-saturation color blocks, soft gradients",
+            "outline",
+            "pastel_colors"
+          ],
+          "unit_ids": [
+            "cu_016",
+            "cu_007",
+            "cu_008"
+          ],
+          "text": "clean outlines, soft cel shading, low-saturation color blocks, soft gradients, outline, pastel_colors",
+          "estimated_tokens": 16
+        },
+        {
+          "block_name": "object_details",
+          "tokens": [
+            "oil-paper_umbrella"
+          ],
+          "unit_ids": [
+            "cu_002"
+          ],
+          "text": "oil-paper_umbrella",
+          "estimated_tokens": 3
+        }
+      ],
+      "trimmed_units": [],
+      "core_concept_overflow": false,
+      "overflow_unit_ids": [],
+      "semantic_under_materialization": false
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="L-Port">
+  <rect width="64" height="64" rx="15" fill="#070a09"/>
+  <path d="M21 15v34h24" fill="none" stroke="#2dd4bf" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="47" cy="17" r="4.5" fill="#fbbf24"/>
+  <path d="M47 22.5v8" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+</svg>

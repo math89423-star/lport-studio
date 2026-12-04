@@ -1,0 +1,4 @@
+# 可选依赖 — 仅 telemetry 端点需要，资产扫描 (models_with_size/deep_scan) 无需安装
+# 不安装也不影响 Connector 加载，telemetry 会自动降级返回 0 值
+psutil>=5.9.0
+nvidia-ml-py>=11.450.51

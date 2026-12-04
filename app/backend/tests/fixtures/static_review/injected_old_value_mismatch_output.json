@@ -1,0 +1,30 @@
+{
+  "run_id": "run_injected_002",
+  "pack_hash": "sha256:injected-old-value-mismatch-fixture",
+  "findings": [
+    {
+      "finding_id": "F1",
+      "severity": "P0",
+      "dimension": "param_validity",
+      "claim": "steps=150 exceeds max=80 — old_value deliberately wrong",
+      "evidence_refs": ["pack:run_injected_002:param_sheet:0001"]
+    }
+  ],
+  "proposals": [
+    {
+      "proposal_id": "P1",
+      "finding_id": "F1",
+      "ops": [
+        {
+          "op": "replace",
+          "target": "param_sheet/anima_base/steps",
+          "old_value": 999,
+          "new_value": 36
+        }
+      ],
+      "rationale": "Reduce steps to valid range",
+      "expected_effect": "steps in [1,80]",
+      "evidence_refs": ["pack:run_injected_002:param_sheet:0001"]
+    }
+  ]
+}

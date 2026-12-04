@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lport.dev/contracts/reference_tag.schema.json",
+  "title": "Danbooru Reference Tag",
+  "description": "第一方从 Danbooru API 抓取的只读 reference 条目。LLM 不得写入 en/canonical_en/deprecated/post_count/danbooru_category/danbooru_rating 字段。",
+  "type": "object",
+  "required": ["en", "canonical_en", "danbooru_category", "source_trace"],
+  "properties": {
+    "en": {
+      "type": "string",
+      "description": "输入查询时的原始 tag 名 (可能与 canonical_en 不同)"
+    },
+    "canonical_en": {
+      "type": "string",
+      "description": "Danbooru API 返回的规范 tag 名。若 en 已是 canonical 则相同。来源: Danbooru API /tags.json 或 wiki_pages title"
+    },
+    "is_deprecated": {
+      "type": "boolean",
+      "default": false,
+      "description": "Danbooru API 标记为 deprecated"
+    },
+    "deprecated_to": {
+      "type": ["string", "null"],
+      "default": null,
+      "description": "若 deprecated，指向规范替代 tag"
+    },
+    "post_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Danbooru 帖子数量。来源: Danbooru API"
+    },
+    "danbooru_category": {
+      "type": "string",
+      "enum": ["general", "artist", "copyright", "character", "meta", "unknown"],
+      "description": "Danbooru 原生分类。0→general, 1→artist, 3→copyright, 4→character, 5→meta"
+    },
+    "danbooru_rating": {
+      "type": "string",
+      "enum": ["safe", "sensitive", "questionable", "explicit", "unknown"],
+      "description": "Danbooru 第一方内容分级。来源: Danbooru API"
+    },
+    "wiki_exists": {
+      "type": "boolean",
+      "default": false,
+      "description": "Danbooru Wiki 页面是否存在"
+    },
+    "wiki_summary_hash": {
+      "type": ["string", "null"],
+      "default": null,
+      "description": "Wiki body 的 SHA256 摘要，用于检测 wiki 变更，不存储原文"
+    },
+    "wiki_grounding_level": {
+      "type": "string",
+      "enum": ["full_wiki", "stub", "redirect_only", "none"],
+      "description": "Wiki 锚定质量: full_wiki=完整释义, stub=小作品, redirect_only=仅重定向, none=无 wiki"
+    },
+    "other_names_hash": {
+      "type": ["string", "null"],
+      "default": null,
+      "description": "other_names 数组的 SHA256 摘要"
+    },
+    "other_names_zh_candidates": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "从 other_names 确定性提取的中文候选 (extract_chinese_from_other_names 等价逻辑)"
+    },
+    "incoming_aliases": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Danbooru alias API: 指向此 tag 的其他 tag 名"
+    },
+    "outgoing_alias_target": {
+      "type": ["string", "null"],
+      "default": null,
+      "description": "Danbooru alias API: 此 tag 别名指向的目标"
+    },
+    "implication_parents": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Danbooru implication API: 此 tag 的父级 tag 列表"
+    },
+    "implication_children": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Danbooru implication API: 继承自此 tag 的子级 tag 列表"
+    },
+    "related_tags_top50": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "tag": {"type": "string"},
+          "frequency": {"type": "number"},
+          "cosine_similarity": {"type": "number"}
+        },
+        "required": ["tag", "frequency"]
+      },
+      "description": "Danbooru related_tag API Top-50 共现结果"
+    },
+    "source_trace": {
+      "type": "object",
+      "required": ["canonical", "category", "rating"],
+      "properties": {
+        "canonical": {
+          "type": "string",
+          "enum": ["danbooru_api", "manual", "unknown"]
+        },
+        "category": {
+          "type": "string",
+          "enum": ["danbooru_api", "implication", "knn", "llm_candidate", "manual"]
+        },
+        "rating": {
+          "type": "string",
+          "enum": ["danbooru_api", "llm_candidate", "manual"]
+        },
+        "wiki": {
+          "type": "string",
+          "enum": ["danbooru_api", "not_fetched", "unavailable"]
+        },
+        "alias_implication": {
+          "type": "string",
+          "enum": ["danbooru_api", "not_fetched", "unavailable"]
+        }
+      }
+    },
+    "_fetched_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "此 reference 记录抓取时间"
+    }
+  }
+}

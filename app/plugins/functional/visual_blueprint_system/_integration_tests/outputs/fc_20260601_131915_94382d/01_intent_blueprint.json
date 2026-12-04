@@ -1,0 +1,1167 @@
+{
+  "run_id": "fc_20260601_131915_94382d",
+  "node_id": "intent_blueprint",
+  "node_type": "llm",
+  "model": "model-instruct.gguf",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "raw_intent": "在千灯启明的盛世夜空下，波光粼粼的江面落满了五彩斑斓的河灯，与漫天翱翔的孔明灯交相辉映，编织出一场宏大而唯美的东方梦境。在这幅流光溢彩的画卷中心，那位粉发琥珀眸的佳人执一把红白相间的油纸伞侧坐于画舫之畔，在融融宫灯的晕染下蓦然回首，指尖轻抵唇畔，眼神中带着一丝若有似无的温柔与神秘。夜风拂过，红丝带在空气中轻盈飘散，将满城的欢腾喧嚣悄然隔绝，只余下她与你在喧闹红尘中的这场宿命邂逅，惊艳了整片时光。",
+    "language": "zh"
+  },
+  "raw_output": "{\n  \"meta\": {\n    \"source_type\": \"intent\",\n    \"task_mode\": \"general\",\n    \"language\": \"zh\",\n    \"version\": \"1.2.0\",\n    \"created_at\": \"2025-04-05T10:30:00Z\",\n    \"producer_node\": \"intent_blueprint_node\"\n  },\n  \"panoramic_narrative\": {\n    \"cn\": \"在千灯启明的盛世夜空下，江面铺满五彩河灯与漫天孔明灯交织成宏大唯美的东方梦境。画卷中心，粉发琥珀眸佳人执红白油纸伞侧坐画舫之畔，融融宫灯晕染中蓦然回首，指尖轻抵唇畔，眼神温柔神秘。夜风拂过，红丝带轻扬，隔绝喧嚣，只余宿命邂逅的惊艳时光。视觉命题：灯火与孤影在盛大夜空中的诗意对峙；情绪母题：宿命邂逅的惊艳与静谧孤独；构图策略：中心构图，主体与远景灯海形成层次；明暗结构：low-key，背景压暗，主体与灯海高光形成对比；色彩脚本：主色金橙、辅色墨绿、点缀红白，暖冷对比；光影设计：暖宫灯为主光源，边缘光勾勒轮廓，冷夜色为背景；空间调度：前景红丝带、中景佳人、后景灯海与江面；风格渲染语言：干净轮廓线、soft cel shading、低饱和色块、柔和渐变、视觉小说CG质感；克制裁剪：不加路人、不展建筑、不写可读文字。\",\n    \"en\": \"Under the grand night sky lit by thousands of lanterns, the river surface is covered with colorful river lanterns and drifting Kongming lanterns, weaving a magnificent and beautiful Eastern dream. At the center of this luminous painting, a maiden with pink hair and amber eyes sits sideways on a river boat, holding a red-and-white paper umbrella, suddenly turning her head under the warm glow of palace lanterns, her fingertip lightly touching her lips, her eyes carrying a hint of gentle mystery. The night wind blows, and the red ribbon floats gracefully, quietly isolating the bustling city's clamor, leaving only this fateful encounter between her and you, stunning the entire moment. Visual premise: a poetic confrontation between lights and solitude in a grand night sky; emotional thesis: the astonishment of fate and quiet solitude; composition: central composition, subject and distant lantern sea forming layers; value structure: low-key, background darkened, subject and lanterns high-lit for contrast; color script: main color gold-orange, secondary color ink-green, accent red-and-white, warm-cold contrast; lighting design: warm palace lanterns as main light source, rim light outlining silhouette, cold night as background; spatial staging: foreground red ribbon, midground maiden, background lantern sea and river; style rendering language: clean outlines, soft cel shading, low-saturation color blocks, soft gradients, visual novel CG texture; restraint: no pedestrians, no buildings, no readable text.\"\n  },\n  \"dimension_narratives\": {\n    \"character\": {\n      \"cn\": \"一位粉发琥珀眸的佳人，主体，数量1，与观者形成宿命邂逅关系\",\n      \"en\": \"A maiden with pink hair and amber eyes, main subject, quantity 1, forming a fateful encounter with the viewer\"\n    },\n    \"body\": {\n      \"cn\": \"身形纤细，肤色白皙，发色粉，发质柔顺，未明确眼色但琥珀眸为特征\",\n      \"en\": \"Slender figure, pale skin, pink hair, soft texture, amber eyes as feature\"\n    },\n    \"clothing\": {\n      \"cn\": \"简洁低干扰服装，红白相间油纸伞为道具，不强加具体款式\",\n      \"en\": \"Simple low-interference clothing, red-and-white paper umbrella as prop, no specific style imposed\"\n    },\n    \"pose\": {\n      \"cn\": \"侧坐于画舫之畔，指尖轻抵唇畔，身体微倾，视线蓦然回首\",\n      \"en\": \"Sitting sideways on river boat, fingertip lightly touching lips, body slightly leaning, gaze suddenly turning back\"\n    },\n    \"expression\": {\n      \"cn\": \"温柔神秘的眼神，若有似无的笑意，视线直视观者\",\n      \"en\": \"Gentle mysterious gaze, faint smile, direct gaze at viewer\"\n    },\n    \"composition\": {\n      \"cn\": \"中心构图，主体位于画卷中心，远景灯海形成层次，前景红丝带引导视线，留白适中\",\n      \"en\": \"Central composition, subject at center of painting, distant lantern sea forming layers, foreground red ribbon guiding gaze, moderate negative space\"\n    },\n    \"scene\": {\n      \"cn\": \"盛世夜空，江面，画舫之畔，五彩河灯，漫天孔明灯，宫灯晕染，夜风拂过，喧嚣被隔绝\",\n      \"en\": \"Grand night sky, river surface, river boat's edge, colorful river lanterns, drifting Kongming lanterns, palace lantern glow, night wind blowing, bustle isolated\"\n    },\n    \"lighting\": {\n      \"cn\": \"low-key明暗结构，暖宫灯为主光源，边缘光勾勒轮廓，冷夜色为背景，色彩脚本：主色金橙、辅色墨绿、点缀红白，暖冷对比\",\n      \"en\": \"Low-key value structure, warm palace lanterns as main light source, rim light outlining silhouette, cold night as background, color script: main color gold-orange, secondary color ink-green, accent red-and-white, warm-cold contrast\"\n    },\n    \"object\": {\n      \"cn\": \"红白相间油纸伞、红丝带、五彩河灯、孔明灯、宫灯\",\n      \"en\": \"Red-and-white paper umbrella, red ribbon, colorful river lanterns, Kongming lanterns, palace lanterns\"\n    },\n    \"style\": {\n      \"cn\": \"干净轮廓线、soft cel shading、低饱和色块、柔和渐变、视觉小说CG质感\",\n      \"en\": \"Clean outlines, soft cel shading, low-saturation color blocks, soft gradients, visual novel CG texture\"\n    },\n    \"quality\": {\n      \"cn\": \"高精度、抗锯齿、细节密度适中、画面清晰\",\n      \"en\": \"High precision, anti-aliasing, moderate detail density, clear image\"\n    },\n    \"director_notes\": {\n      \"cn\": \"视觉命题：灯火与孤影在盛大夜空中的诗意对峙；情绪母题：宿命邂逅的惊艳与静谧孤独；张力对比：暖灯与冷夜、喧嚣与静谧、宏大与孤影；克制裁剪：不加路人、不展建筑、不写可读文字。\",\n      \"en\": \"Visual premise: poetic confrontation between lights and solitude in a grand night sky; emotional thesis: astonishment of fate and quiet solitude; tension and contrast: warm lights vs. cold night, bustle vs. quiet, grandeur vs. solitude; restraint: no pedestrians, no buildings, no readable text.\"\n    }\n  },\n  \"key_concepts\": [\n    {\n      \"concept_id\": \"kc_001\",\n      \"text_cn\": \"千灯启明的盛世夜空\",\n      \"text_en\": \"Grand night sky lit by thousands of lanterns\",\n      \"dimension\": \"scene\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"hard_visual\",\n      \"prompt_role\": \"scene_weather\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：千灯启明的盛世夜空\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_002\",\n      \"text_cn\": \"波光粼粼的江面落满了五彩斑斓的河灯\",\n      \"text_en\": \"River surface covered with colorful river lanterns\",\n      \"dimension\": \"scene\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"hard_visual\",\n      \"prompt_role\": \"scene_weather\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：江面落满了五彩斑斓的河灯\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_003\",\n      \"text_cn\": \"漫天翱翔的孔明灯\",\n      \"text_en\": \"Drifting Kongming lanterns\",\n      \"dimension\": \"scene\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"hard_visual\",\n      \"prompt_role\": \"scene_weather\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：漫天翱翔的孔明灯\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_004\",\n      \"text_cn\": \"粉发琥珀眸的佳人\",\n      \"text_en\": \"Maiden with pink hair and amber eyes\",\n      \"dimension\": \"character\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"hard_visual\",\n      \"prompt_role\": \"main_subject\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：粉发琥珀眸的佳人\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_005\",\n      \"text_cn\": \"执一把红白相间的油纸伞\",\n      \"text_en\": \"Holding a red-and-white paper umbrella\",\n      \"dimension\": \"object\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"hard_visual\",\n      \"prompt_role\": \"object\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：执一把红白相间的油纸伞\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_006\",\n      \"text_cn\": \"侧坐于画舫之畔\",\n      \"text_en\": \"Sitting sideways on river boat\",\n      \"dimension\": \"pose\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"hard_visual\",\n      \"prompt_role\": \"pose_action\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：侧坐于画舫之畔\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_007\",\n      \"text_cn\": \"在融融宫灯的晕染下蓦然回首\",\n      \"text_en\": \"Suddenly turning head under warm palace lantern glow\",\n      \"dimension\": \"expression\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"hard_visual\",\n      \"prompt_role\": \"expression\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：在融融宫灯的晕染下蓦然回首\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_008\",\n      \"text_cn\": \"指尖轻抵唇畔\",\n      \"text_en\": \"Fingertip lightly touching lips\",\n      \"dimension\": \"pose\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"hard_visual\",\n      \"prompt_role\": \"pose_action\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：指尖轻抵唇畔\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_009\",\n      \"text_cn\": \"眼神中带着一丝若有似无的温柔与神秘\",\n      \"text_en\": \"Eyes carrying a hint of gentle mystery\",\n      \"dimension\": \"expression\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"hard_visual\",\n      \"prompt_role\": \"expression\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：眼神中带着一丝若有似无的温柔与神秘\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_010\",\n      \"text_cn\": \"红丝带在空气中轻盈飘散\",\n      \"text_en\": \"Red ribbon floating gracefully in air\",\n      \"dimension\": \"object\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"hard_visual\",\n      \"prompt_role\": \"object\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：红丝带在空气中轻盈飘散\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_011\",\n      \"text_cn\": \"将满城的欢腾喧嚣悄然隔绝\",\n      \"text_en\": \"Quietly isolating the bustling city's clamor\",\n      \"dimension\": \"scene\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"hard_visual\",\n      \"prompt_role\": \"scene_weather\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：将满城的欢腾喧嚣悄然隔绝\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_012\",\n      \"text_cn\": \"宿命邂逅\",\n      \"text_en\": \"Fateful encounter\",\n      \"dimension\": \"scene\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"soft_director\",\n      \"prompt_role\": \"scene_weather\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：宿命邂逅\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_013\",\n      \"text_cn\": \"惊艳了整片时光\",\n      \"text_en\": \"Stunning the entire moment\",\n      \"dimension\": \"scene\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"soft_director\",\n      \"prompt_role\": \"scene_weather\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：惊艳了整片时光\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_014\",\n      \"text_cn\": \"宏大而唯美的东方梦境\",\n      \"text_en\": \"Magnificent and beautiful Eastern dream\",\n      \"dimension\": \"scene\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"soft_director\",\n      \"prompt_role\": \"scene_weather\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：宏大而唯美的东方梦境\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_015\",\n      \"text_cn\": \"中心构图\",\n      \"text_en\": \"Central composition\",\n      \"dimension\": \"composition\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"composition_camera\",\n      \"must_cover\": true,\n      \"evidence\": \"为突出主体与远景灯海层次而设计的构图策略；用户未明确指定构图\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_016\",\n      \"text_cn\": \"主体位于画卷中心\",\n      \"text_en\": \"Subject at center of painting\",\n      \"dimension\": \"composition\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"composition_camera\",\n      \"must_cover\": true,\n      \"evidence\": \"为形成视觉焦点与空间平衡而设计；用户未明确主体位置\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_017\",\n      \"text_cn\": \"远景灯海形成层次\",\n      \"text_en\": \"Distant lantern sea forming layers\",\n      \"dimension\": \"composition\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"composition_camera\",\n      \"must_cover\": true,\n      \"evidence\": \"为增强画面纵深与视觉张力而设计；用户未明确空间层次\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_018\",\n      \"text_cn\": \"前景红丝带引导视线\",\n      \"text_en\": \"Foreground red ribbon guiding gaze\",\n      \"dimension\": \"composition\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"composition_camera\",\n      \"must_cover\": true,\n      \"evidence\": \"为引导观者视线至主体而设计；用户未明确视觉路径\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_019\",\n      \"text_cn\": \"留白适中\",\n      \"text_en\": \"Moderate negative space\",\n      \"dimension\": \"composition\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"composition_camera\",\n      \"must_cover\": true,\n      \"evidence\": \"为平衡画面与突出主体而设计；用户未明确留白\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_020\",\n      \"text_cn\": \"low-key明暗结构\",\n      \"text_en\": \"Low-key value structure\",\n      \"dimension\": \"lighting\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"value_structure\",\n      \"must_cover\": true,\n      \"evidence\": \"为突出主体与灯海高光而设计；用户未明确明暗结构\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_021\",\n      \"text_cn\": \"暖宫灯为主光源\",\n      \"text_en\": \"Warm palace lanterns as main light source\",\n      \"dimension\": \"lighting\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"lighting_mood\",\n      \"must_cover\": true,\n      \"evidence\": \"为营造温暖氛围与主体轮廓而设计；用户未明确光源\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_022\",\n      \"text_cn\": \"边缘光勾勒轮廓\",\n      \"text_en\": \"Rim light outlining silhouette\",\n      \"dimension\": \"lighting\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"lighting_mood\",\n      \"must_cover\": true,\n      \"evidence\": \"为增强主体立体感与画面戏剧性而设计；用户未明确光影设计\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_023\",\n      \"text_cn\": \"冷夜色为背景\",\n      \"text_en\": \"Cold night as background\",\n      \"dimension\": \"lighting\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"lighting_mood\",\n      \"must_cover\": true,\n      \"evidence\": \"为形成暖冷对比与视觉张力而设计；用户未明确背景色调\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_024\",\n      \"text_cn\": \"色彩脚本：主色金橙、辅色墨绿、点缀红白，暖冷对比\",\n      \"text_en\": \"Color script: main color gold-orange, secondary color ink-green, accent red-and-white, warm-cold contrast\",\n      \"dimension\": \"lighting\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"color_script\",\n      \"must_cover\": true,\n      \"evidence\": \"为服务情绪与视觉张力而设计；用户未明确色彩脚本\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_025\",\n      \"text_cn\": \"干净轮廓线、soft cel shading、低饱和色块、柔和渐变、视觉小说CG质感\",\n      \"text_en\": \"Clean outlines, soft cel shading, low-saturation color blocks, soft gradients, visual novel CG texture\",\n      \"dimension\": \"style\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"style_rendering\",\n      \"must_cover\": true,\n      \"evidence\": \"为服务东方梦境与神秘氛围而设计；用户未明确渲染语言\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_026\",\n      \"text_cn\": \"高精度、抗锯齿、细节密度适中、画面清晰\",\n      \"text_en\": \"High precision, anti-aliasing, moderate detail density, clear image\",\n      \"dimension\": \"quality\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"quality\",\n      \"must_cover\": true,\n      \"evidence\": \"为服务宏大场景与细腻表情而设计；用户未明确画质要求\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_027\",\n      \"text_cn\": \"红丝带作为前景动态元素\",\n      \"text_en\": \"Red ribbon as foreground dynamic element\",\n      \"dimension\": \"composition\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"composition_camera\",\n      \"must_cover\": true,\n      \"evidence\": \"为引导视线与增强画面动感而设计；用户未明确前景元素\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_028\",\n      \"text_cn\": \"不加路人、不展建筑、不写可读文字\",\n      \"text_en\": \"No pedestrians, no buildings, no readable text\",\n      \"dimension\": \"scene\",\n      \"source\": \"user_stated\",\n      \"importance\": \"core\",\n      \"concept_layer\": \"assembly_guidance\",\n      \"prompt_role\": \"negative_constraint\",\n      \"must_cover\": true,\n      \"evidence\": \"用户原文明确说：不要路人、不要建筑、不要可读文字\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_029\",\n      \"text_cn\": \"视觉命题：灯火与孤影在盛大夜空中的诗意对峙\",\n      \"text_en\": \"Visual premise: poetic confrontation between lights and solitude in a grand night sky\",\n      \"dimension\": \"scene\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"soft_director\",\n      \"prompt_role\": \"scene_weather\",\n      \"must_cover\": true,\n      \"evidence\": \"为统一画面主题与情绪而设计；用户未明确视觉命题\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_030\",\n      \"text_cn\": \"情绪母题：宿命邂逅的惊艳与静谧孤独\",\n      \"text_en\": \"Emotional thesis: astonishment of fate and quiet solitude\",\n      \"dimension\": \"scene\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"soft_director\",\n      \"prompt_role\": \"scene_weather\",\n      \"must_cover\": true,\n      \"evidence\": \"为统一画面情绪与叙事而设计；用户未明确情绪母题\",\n      \"notes\": \"\"\n    },\n    {\n      \"concept_id\": \"kc_031\",\n      \"text_cn\": \"张力对比：暖灯与冷夜、喧嚣与静谧、宏大与孤影\",\n      \"text_en\": \"Tension and contrast: warm lights vs. cold night, bustle vs. quiet, grandeur vs. solitude\",\n      \"dimension\": \"scene\",\n      \"source\": \"inferred\",\n      \"importance\": \"important\",\n      \"concept_layer\": \"soft_director\",\n      \"prompt_role\": \"scene_weather\",\n      \"must_cover\": true,\n      \"evidence\": \"为增强画面戏剧性与叙事深度而设计；用户未明确张力对比\",\n      \"notes\": \"\"\n    }\n  ],\n  \"fact_card\": null,\n  \"provenance\": {\n    \"user_stated_fields\": [\n      \"scene.type\",\n      \"scene.weather\",\n      \"character.hair_color\",\n      \"character.eye_color\",\n      \"character.gender\",\n      \"object.umbrella\",\n      \"pose.position\",\n      \"pose.action\",\n      \"expression.mood\",\n      \"object.ribbon\",\n      \"scene.atmosphere\",\n      \"scene.event\",\n      \"scene.theme\"\n    ],\n    \"visual_observed_fields\": [],\n    \"inferred_fields\": [\n      \"composition.aspect_ratio\",\n      \"composition.focal_hierarchy\",\n      \"composition.visual_path\",\n      \"lighting.value_structure\",\n      \"lighting.lighting_design\",\n      \"lighting.color_script\",\n      \"style.rendering_language\",\n      \"quality.precision\",\n      \"scene.restraint\"\n    ],\n    \"defaulted_fields\": [],\n    \"low_confidence_fields\": []\n  },\n  \"safety\": {\n    \"face_guard\": {\n      \"status\": \"pass\",\n      \"issues\": []\n    },\n    \"blur_scope_guard\": {\n      \"status\": \"pass\",\n      \"issues\": []\n    },\n    \"story_risk\": {\n      \"status\": \"pass\",\n      \"terms\": []\n    },\n    \"sdxl_pollution_risk\": {\n      \"status\": \"pass\",\n      \"terms\": []\n    }\n  },\n  \"model_targets\": {\n    \"cloud\": \"\",\n    \"flux\": \"\",\n    \"sdxl\": \"\"\n  }\n}",
+  "parsed_output": {
+    "meta": {
+      "source_type": "intent",
+      "task_mode": "general",
+      "language": "zh",
+      "version": "1.2.0",
+      "created_at": "2025-04-05T10:30:00Z",
+      "producer_node": "intent_blueprint_node"
+    },
+    "panoramic_narrative": {
+      "cn": "在千灯启明的盛世夜空下，江面铺满五彩河灯与漫天孔明灯交织成宏大唯美的东方梦境。画卷中心，粉发琥珀眸佳人执红白油纸伞侧坐画舫之畔，融融宫灯晕染中蓦然回首，指尖轻抵唇畔，眼神温柔神秘。夜风拂过，红丝带轻扬，隔绝喧嚣，只余宿命邂逅的惊艳时光。视觉命题：灯火与孤影在盛大夜空中的诗意对峙；情绪母题：宿命邂逅的惊艳与静谧孤独；构图策略：中心构图，主体与远景灯海形成层次；明暗结构：low-key，背景压暗，主体与灯海高光形成对比；色彩脚本：主色金橙、辅色墨绿、点缀红白，暖冷对比；光影设计：暖宫灯为主光源，边缘光勾勒轮廓，冷夜色为背景；空间调度：前景红丝带、中景佳人、后景灯海与江面；风格渲染语言：干净轮廓线、soft cel shading、低饱和色块、柔和渐变、视觉小说CG质感；克制裁剪：不加路人、不展建筑、不写可读文字。",
+      "en": "Under the grand night sky lit by thousands of lanterns, the river surface is covered with colorful river lanterns and drifting Kongming lanterns, weaving a magnificent and beautiful Eastern dream. At the center of this luminous painting, a maiden with pink hair and amber eyes sits sideways on a river boat, holding a red-and-white paper umbrella, suddenly turning her head under the warm glow of palace lanterns, her fingertip lightly touching her lips, her eyes carrying a hint of gentle mystery. The night wind blows, and the red ribbon floats gracefully, quietly isolating the bustling city's clamor, leaving only this fateful encounter between her and you, stunning the entire moment. Visual premise: a poetic confrontation between lights and solitude in a grand night sky; emotional thesis: the astonishment of fate and quiet solitude; composition: central composition, subject and distant lantern sea forming layers; value structure: low-key, background darkened, subject and lanterns high-lit for contrast; color script: main color gold-orange, secondary color ink-green, accent red-and-white, warm-cold contrast; lighting design: warm palace lanterns as main light source, rim light outlining silhouette, cold night as background; spatial staging: foreground red ribbon, midground maiden, background lantern sea and river; style rendering language: clean outlines, soft cel shading, low-saturation color blocks, soft gradients, visual novel CG texture; restraint: no pedestrians, no buildings, no readable text."
+    },
+    "dimension_narratives": {
+      "character": {
+        "cn": "一位粉发琥珀眸的佳人，主体，数量1，与观者形成宿命邂逅关系",
+        "en": "A maiden with pink hair and amber eyes, main subject, quantity 1, forming a fateful encounter with the viewer"
+      },
+      "body": {
+        "cn": "身形纤细，肤色白皙，发色粉，发质柔顺，未明确眼色但琥珀眸为特征",
+        "en": "Slender figure, pale skin, pink hair, soft texture, amber eyes as feature"
+      },
+      "clothing": {
+        "cn": "简洁低干扰服装，红白相间油纸伞为道具，不强加具体款式",
+        "en": "Simple low-interference clothing, red-and-white paper umbrella as prop, no specific style imposed"
+      },
+      "pose": {
+        "cn": "侧坐于画舫之畔，指尖轻抵唇畔，身体微倾，视线蓦然回首",
+        "en": "Sitting sideways on river boat, fingertip lightly touching lips, body slightly leaning, gaze suddenly turning back"
+      },
+      "expression": {
+        "cn": "温柔神秘的眼神，若有似无的笑意，视线直视观者",
+        "en": "Gentle mysterious gaze, faint smile, direct gaze at viewer"
+      },
+      "composition": {
+        "cn": "中心构图，主体位于画卷中心，远景灯海形成层次，前景红丝带引导视线，留白适中",
+        "en": "Central composition, subject at center of painting, distant lantern sea forming layers, foreground red ribbon guiding gaze, moderate negative space"
+      },
+      "scene": {
+        "cn": "盛世夜空，江面，画舫之畔，五彩河灯，漫天孔明灯，宫灯晕染，夜风拂过，喧嚣被隔绝",
+        "en": "Grand night sky, river surface, river boat's edge, colorful river lanterns, drifting Kongming lanterns, palace lantern glow, night wind blowing, bustle isolated"
+      },
+      "lighting": {
+        "cn": "low-key明暗结构，暖宫灯为主光源，边缘光勾勒轮廓，冷夜色为背景，色彩脚本：主色金橙、辅色墨绿、点缀红白，暖冷对比",
+        "en": "Low-key value structure, warm palace lanterns as main light source, rim light outlining silhouette, cold night as background, color script: main color gold-orange, secondary color ink-green, accent red-and-white, warm-cold contrast"
+      },
+      "object": {
+        "cn": "红白相间油纸伞、红丝带、五彩河灯、孔明灯、宫灯",
+        "en": "Red-and-white paper umbrella, red ribbon, colorful river lanterns, Kongming lanterns, palace lanterns"
+      },
+      "style": {
+        "cn": "干净轮廓线、soft cel shading、低饱和色块、柔和渐变、视觉小说CG质感",
+        "en": "Clean outlines, soft cel shading, low-saturation color blocks, soft gradients, visual novel CG texture"
+      },
+      "quality": {
+        "cn": "高精度、抗锯齿、细节密度适中、画面清晰",
+        "en": "High precision, anti-aliasing, moderate detail density, clear image"
+      },
+      "director_notes": {
+        "cn": "视觉命题：灯火与孤影在盛大夜空中的诗意对峙；情绪母题：宿命邂逅的惊艳与静谧孤独；张力对比：暖灯与冷夜、喧嚣与静谧、宏大与孤影；克制裁剪：不加路人、不展建筑、不写可读文字。",
+        "en": "Visual premise: poetic confrontation between lights and solitude in a grand night sky; emotional thesis: astonishment of fate and quiet solitude; tension and contrast: warm lights vs. cold night, bustle vs. quiet, grandeur vs. solitude; restraint: no pedestrians, no buildings, no readable text."
+      }
+    },
+    "key_concepts": [
+      {
+        "concept_id": "kc_001",
+        "text_cn": "千灯启明的盛世夜空",
+        "text_en": "Grand night sky lit by thousands of lanterns",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "hard_visual",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "用户原文明确说：千灯启明的盛世夜空",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_002",
+        "text_cn": "波光粼粼的江面落满了五彩斑斓的河灯",
+        "text_en": "River surface covered with colorful river lanterns",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "hard_visual",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "用户原文明确说：江面落满了五彩斑斓的河灯",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_003",
+        "text_cn": "漫天翱翔的孔明灯",
+        "text_en": "Drifting Kongming lanterns",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "hard_visual",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "用户原文明确说：漫天翱翔的孔明灯",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_004",
+        "text_cn": "粉发琥珀眸的佳人",
+        "text_en": "Maiden with pink hair and amber eyes",
+        "dimension": "character",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "hard_visual",
+        "prompt_role": "main_subject",
+        "must_cover": true,
+        "evidence": "用户原文明确说：粉发琥珀眸的佳人",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_005",
+        "text_cn": "执一把红白相间的油纸伞",
+        "text_en": "Holding a red-and-white paper umbrella",
+        "dimension": "object",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "hard_visual",
+        "prompt_role": "object",
+        "must_cover": true,
+        "evidence": "用户原文明确说：执一把红白相间的油纸伞",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_006",
+        "text_cn": "侧坐于画舫之畔",
+        "text_en": "Sitting sideways on river boat",
+        "dimension": "pose",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "hard_visual",
+        "prompt_role": "pose_action",
+        "must_cover": true,
+        "evidence": "用户原文明确说：侧坐于画舫之畔",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_007",
+        "text_cn": "在融融宫灯的晕染下蓦然回首",
+        "text_en": "Suddenly turning head under warm palace lantern glow",
+        "dimension": "expression",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "hard_visual",
+        "prompt_role": "expression",
+        "must_cover": true,
+        "evidence": "用户原文明确说：在融融宫灯的晕染下蓦然回首",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_008",
+        "text_cn": "指尖轻抵唇畔",
+        "text_en": "Fingertip lightly touching lips",
+        "dimension": "pose",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "hard_visual",
+        "prompt_role": "pose_action",
+        "must_cover": true,
+        "evidence": "用户原文明确说：指尖轻抵唇畔",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_009",
+        "text_cn": "眼神中带着一丝若有似无的温柔与神秘",
+        "text_en": "Eyes carrying a hint of gentle mystery",
+        "dimension": "expression",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "hard_visual",
+        "prompt_role": "expression",
+        "must_cover": true,
+        "evidence": "用户原文明确说：眼神中带着一丝若有似无的温柔与神秘",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_010",
+        "text_cn": "红丝带在空气中轻盈飘散",
+        "text_en": "Red ribbon floating gracefully in air",
+        "dimension": "object",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "hard_visual",
+        "prompt_role": "object",
+        "must_cover": true,
+        "evidence": "用户原文明确说：红丝带在空气中轻盈飘散",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_011",
+        "text_cn": "将满城的欢腾喧嚣悄然隔绝",
+        "text_en": "Quietly isolating the bustling city's clamor",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "hard_visual",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "用户原文明确说：将满城的欢腾喧嚣悄然隔绝",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_012",
+        "text_cn": "宿命邂逅",
+        "text_en": "Fateful encounter",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "soft_director",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "用户原文明确说：宿命邂逅",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_013",
+        "text_cn": "惊艳了整片时光",
+        "text_en": "Stunning the entire moment",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "soft_director",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "用户原文明确说：惊艳了整片时光",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_014",
+        "text_cn": "宏大而唯美的东方梦境",
+        "text_en": "Magnificent and beautiful Eastern dream",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "soft_director",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "用户原文明确说：宏大而唯美的东方梦境",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_015",
+        "text_cn": "中心构图",
+        "text_en": "Central composition",
+        "dimension": "composition",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "composition_camera",
+        "must_cover": true,
+        "evidence": "为突出主体与远景灯海层次而设计的构图策略；用户未明确指定构图",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_016",
+        "text_cn": "主体位于画卷中心",
+        "text_en": "Subject at center of painting",
+        "dimension": "composition",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "composition_camera",
+        "must_cover": true,
+        "evidence": "为形成视觉焦点与空间平衡而设计；用户未明确主体位置",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_017",
+        "text_cn": "远景灯海形成层次",
+        "text_en": "Distant lantern sea forming layers",
+        "dimension": "composition",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "composition_camera",
+        "must_cover": true,
+        "evidence": "为增强画面纵深与视觉张力而设计；用户未明确空间层次",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_018",
+        "text_cn": "前景红丝带引导视线",
+        "text_en": "Foreground red ribbon guiding gaze",
+        "dimension": "composition",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "composition_camera",
+        "must_cover": true,
+        "evidence": "为引导观者视线至主体而设计；用户未明确视觉路径",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_019",
+        "text_cn": "留白适中",
+        "text_en": "Moderate negative space",
+        "dimension": "composition",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "composition_camera",
+        "must_cover": true,
+        "evidence": "为平衡画面与突出主体而设计；用户未明确留白",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_020",
+        "text_cn": "low-key明暗结构",
+        "text_en": "Low-key value structure",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "value_structure",
+        "must_cover": true,
+        "evidence": "为突出主体与灯海高光而设计；用户未明确明暗结构",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_021",
+        "text_cn": "暖宫灯为主光源",
+        "text_en": "Warm palace lanterns as main light source",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "lighting_mood",
+        "must_cover": true,
+        "evidence": "为营造温暖氛围与主体轮廓而设计；用户未明确光源",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_022",
+        "text_cn": "边缘光勾勒轮廓",
+        "text_en": "Rim light outlining silhouette",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "lighting_mood",
+        "must_cover": true,
+        "evidence": "为增强主体立体感与画面戏剧性而设计；用户未明确光影设计",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_023",
+        "text_cn": "冷夜色为背景",
+        "text_en": "Cold night as background",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "lighting_mood",
+        "must_cover": true,
+        "evidence": "为形成暖冷对比与视觉张力而设计；用户未明确背景色调",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_024",
+        "text_cn": "色彩脚本：主色金橙、辅色墨绿、点缀红白，暖冷对比",
+        "text_en": "Color script: main color gold-orange, secondary color ink-green, accent red-and-white, warm-cold contrast",
+        "dimension": "lighting",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "color_script",
+        "must_cover": true,
+        "evidence": "为服务情绪与视觉张力而设计；用户未明确色彩脚本",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_025",
+        "text_cn": "干净轮廓线、soft cel shading、低饱和色块、柔和渐变、视觉小说CG质感",
+        "text_en": "Clean outlines, soft cel shading, low-saturation color blocks, soft gradients, visual novel CG texture",
+        "dimension": "style",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "style_rendering",
+        "must_cover": true,
+        "evidence": "为服务东方梦境与神秘氛围而设计；用户未明确渲染语言",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_026",
+        "text_cn": "高精度、抗锯齿、细节密度适中、画面清晰",
+        "text_en": "High precision, anti-aliasing, moderate detail density, clear image",
+        "dimension": "quality",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "quality",
+        "must_cover": true,
+        "evidence": "为服务宏大场景与细腻表情而设计；用户未明确画质要求",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_027",
+        "text_cn": "红丝带作为前景动态元素",
+        "text_en": "Red ribbon as foreground dynamic element",
+        "dimension": "composition",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "composition_camera",
+        "must_cover": true,
+        "evidence": "为引导视线与增强画面动感而设计；用户未明确前景元素",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_028",
+        "text_cn": "不加路人、不展建筑、不写可读文字",
+        "text_en": "No pedestrians, no buildings, no readable text",
+        "dimension": "scene",
+        "source": "user_stated",
+        "importance": "core",
+        "concept_layer": "assembly_guidance",
+        "prompt_role": "negative_constraint",
+        "must_cover": true,
+        "evidence": "用户原文明确说：不要路人、不要建筑、不要可读文字",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_029",
+        "text_cn": "视觉命题：灯火与孤影在盛大夜空中的诗意对峙",
+        "text_en": "Visual premise: poetic confrontation between lights and solitude in a grand night sky",
+        "dimension": "scene",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "soft_director",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "为统一画面主题与情绪而设计；用户未明确视觉命题",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_030",
+        "text_cn": "情绪母题：宿命邂逅的惊艳与静谧孤独",
+        "text_en": "Emotional thesis: astonishment of fate and quiet solitude",
+        "dimension": "scene",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "soft_director",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "为统一画面情绪与叙事而设计；用户未明确情绪母题",
+        "notes": ""
+      },
+      {
+        "concept_id": "kc_031",
+        "text_cn": "张力对比：暖灯与冷夜、喧嚣与静谧、宏大与孤影",
+        "text_en": "Tension and contrast: warm lights vs. cold night, bustle vs. quiet, grandeur vs. solitude",
+        "dimension": "scene",
+        "source": "inferred",
+        "importance": "important",
+        "concept_layer": "soft_director",
+        "prompt_role": "scene_weather",
+        "must_cover": true,
+        "evidence": "为增强画面戏剧性与叙事深度而设计；用户未明确张力对比",
+        "notes": ""
+      }
+    ],
+    "fact_card": null,
+    "provenance": {
+      "user_stated_fields": [
+        "scene.type",
+        "scene.weather",
+        "character.hair_color",
+        "character.eye_color",
+        "character.gender",
+        "object.umbrella",
+        "pose.position",
+        "pose.action",
+        "expression.mood",
+        "object.ribbon",
+        "scene.atmosphere",
+        "scene.event",
+        "scene.theme"
+      ],
+      "visual_observed_fields": [],
+      "inferred_fields": [
+        "composition.aspect_ratio",
+        "composition.focal_hierarchy",
+        "composition.visual_path",
+        "lighting.value_structure",
+        "lighting.lighting_design",
+        "lighting.color_script",
+        "style.rendering_language",
+        "quality.precision",
+        "scene.restraint"
+      ],
+      "defaulted_fields": [],
+      "low_confidence_fields": []
+    },
+    "safety": {
+      "face_guard": {
+        "status": "pass",
+        "issues": []
+      },
+      "blur_scope_guard": {
+        "status": "pass",
+        "issues": []
+      },
+      "story_risk": {
+        "status": "pass",
+        "terms": []
+      },
+      "sdxl_pollution_risk": {
+        "status": "pass",
+        "terms": []
+      }
+    },
+    "model_targets": {
+      "cloud": "",
+      "flux": "",
+      "sdxl": ""
+    }
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": []
+  },
+  "diagnostics": {
+    "raw_len": 18384,
+    "key_concepts_count": 31,
+    "has_director_notes": true
+  },
+  "elapsed_seconds": 195.308,
+  "llm_call": {
+    "called": true,
+    "endpoint": "http://192.168.0.103:8080",
+    "model": "model-instruct.gguf",
+    "provider": "llama",
+    "skill_file": "intent_core.zh.md",
+    "skill_name": "intent_core.zh",
+    "system_prompt_chars": 20587
+  },
+  "concept_trace": {
+    "upstream_node": "raw_intent",
+    "upstream_concepts_in_count": 0,
+    "concepts_in": [],
+    "concepts_out": [
+      "kc_001",
+      "kc_002",
+      "kc_003",
+      "kc_004",
+      "kc_005",
+      "kc_006",
+      "kc_007",
+      "kc_008",
+      "kc_009",
+      "kc_010",
+      "kc_011",
+      "kc_012",
+      "kc_013",
+      "kc_014",
+      "kc_015",
+      "kc_016",
+      "kc_017",
+      "kc_018",
+      "kc_019",
+      "kc_020",
+      "kc_021",
+      "kc_022",
+      "kc_023",
+      "kc_024",
+      "kc_025",
+      "kc_026",
+      "kc_027",
+      "kc_028",
+      "kc_029",
+      "kc_030",
+      "kc_031"
+    ],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0,
+    "version": "v2",
+    "detailed_traces": [
+      {
+        "concept_id": "kc_001",
+        "text_cn": "千灯启明的盛世夜空",
+        "concept_layer": "hard_visual",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_002",
+        "text_cn": "波光粼粼的江面落满了五彩斑斓的河灯",
+        "concept_layer": "hard_visual",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_003",
+        "text_cn": "漫天翱翔的孔明灯",
+        "concept_layer": "hard_visual",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_004",
+        "text_cn": "粉发琥珀眸的佳人",
+        "concept_layer": "hard_visual",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_005",
+        "text_cn": "执一把红白相间的油纸伞",
+        "concept_layer": "hard_visual",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_006",
+        "text_cn": "侧坐于画舫之畔",
+        "concept_layer": "hard_visual",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_007",
+        "text_cn": "在融融宫灯的晕染下蓦然回首",
+        "concept_layer": "hard_visual",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_008",
+        "text_cn": "指尖轻抵唇畔",
+        "concept_layer": "hard_visual",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_009",
+        "text_cn": "眼神中带着一丝若有似无的温柔与神秘",
+        "concept_layer": "hard_visual",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_010",
+        "text_cn": "红丝带在空气中轻盈飘散",
+        "concept_layer": "hard_visual",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_011",
+        "text_cn": "将满城的欢腾喧嚣悄然隔绝",
+        "concept_layer": "hard_visual",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_012",
+        "text_cn": "宿命邂逅",
+        "concept_layer": "soft_director",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_013",
+        "text_cn": "惊艳了整片时光",
+        "concept_layer": "soft_director",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_014",
+        "text_cn": "宏大而唯美的东方梦境",
+        "concept_layer": "soft_director",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_015",
+        "text_cn": "中心构图",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_016",
+        "text_cn": "主体位于画卷中心",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_017",
+        "text_cn": "远景灯海形成层次",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_018",
+        "text_cn": "前景红丝带引导视线",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_019",
+        "text_cn": "留白适中",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_020",
+        "text_cn": "low-key明暗结构",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_021",
+        "text_cn": "暖宫灯为主光源",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_022",
+        "text_cn": "边缘光勾勒轮廓",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_023",
+        "text_cn": "冷夜色为背景",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_024",
+        "text_cn": "色彩脚本：主色金橙、辅色墨绿、点缀红白，暖冷对比",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_025",
+        "text_cn": "干净轮廓线、soft cel shading、低饱和色块、柔和渐变、视觉小说CG质感",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_026",
+        "text_cn": "高精度、抗锯齿、细节密度适中、画面清晰",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_027",
+        "text_cn": "红丝带作为前景动态元素",
+        "concept_layer": "assembly_guidance",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_028",
+        "text_cn": "不加路人、不展建筑、不写可读文字",
+        "concept_layer": "assembly_guidance",
+        "source": "user_stated",
+        "importance": "core",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_029",
+        "text_cn": "视觉命题：灯火与孤影在盛大夜空中的诗意对峙",
+        "concept_layer": "soft_director",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_030",
+        "text_cn": "情绪母题：宿命邂逅的惊艳与静谧孤独",
+        "concept_layer": "soft_director",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      },
+      {
+        "concept_id": "kc_031",
+        "text_cn": "张力对比：暖灯与冷夜、喧嚣与静谧、宏大与孤影",
+        "concept_layer": "soft_director",
+        "source": "inferred",
+        "importance": "important",
+        "routes": [
+          {
+            "node": "intent_blueprint",
+            "status": "created",
+            "details": {
+              "must_cover": true
+            }
+          }
+        ],
+        "lost_at_node": null,
+        "loss_reason": null
+      }
+    ]
+  },
+  "core_concept_overflow": false
+}

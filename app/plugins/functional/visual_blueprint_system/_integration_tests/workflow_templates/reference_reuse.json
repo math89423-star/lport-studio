@@ -1,0 +1,73 @@
+{
+  "name": "参考图复用构图 (Reference Reuse)",
+  "description": "上传参考图片，Vision Blueprint 以 composition_pose 模式抽取构图与姿态信息，再由 Flux Translator 转写为自然语言提示词。适用于 Flux 模型。",
+  "icon": "🖼️",
+  "engine_scope": "local",
+  "media_type": "image",
+  "task_type": "img2img",
+  "version": "1.0",
+  "pipeline": {
+    "nodes": [
+      {
+        "id": "image_input_1",
+        "type": "image_input",
+        "position": { "x": 0, "y": 0 },
+        "data": {
+          "label": "参考图片",
+          "params": {
+            "image_path": null
+          }
+        }
+      },
+      {
+        "id": "vision_blueprint_1",
+        "type": "vision_blueprint",
+        "position": { "x": 300, "y": 0 },
+        "data": {
+          "label": "视觉蓝图 (构图)",
+          "params": {
+            "image_path": null,
+            "task_mode": "composition_pose",
+            "language": "zh",
+            "strict_face_guard": true,
+            "allow_style_abstraction": false,
+            "enable_image_resize": false,
+            "enable_post_check": true,
+            "llm_config_id": ""
+          }
+        }
+      },
+      {
+        "id": "blueprint_to_flux_1",
+        "type": "blueprint_to_flux",
+        "position": { "x": 600, "y": 0 },
+        "data": {
+          "label": "Flux 提示词",
+          "params": {
+            "visual_blueprint": {},
+            "language": "zh",
+            "task_mode_override": "",
+            "enable_post_check": true,
+            "llm_config_id": ""
+          }
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e_image_vision",
+        "source": "image_input_1",
+        "target": "vision_blueprint_1",
+        "sourceHandle": "image_path",
+        "targetHandle": "image_path"
+      },
+      {
+        "id": "e_vision_flux",
+        "source": "vision_blueprint_1",
+        "target": "blueprint_to_flux_1",
+        "sourceHandle": "visual_blueprint",
+        "targetHandle": "visual_blueprint"
+      }
+    ]
+  }
+}

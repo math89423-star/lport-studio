@@ -1,0 +1,1261 @@
+{
+  "checks": {
+    "deduped": true,
+    "engine": "llm",
+    "executable": true,
+    "lib_source": "lport-index(40)+episode(25)",
+    "materials_ok": true,
+    "mount_ok": true,
+    "naming_ok": true,
+    "skill": "skills/traffic/traffic-batch/SKILL.md",
+    "skill_version": 1792069555780374500,
+    "testable": true
+  },
+  "copy_draft": [
+    {
+      "cta": "点我领百元红包",
+      "hook": "冲突直给｜bbb action｜「红包摆这，谁敢不点！」",
+      "hypothesis": "测试冲突直给式挑衅开场能否提升红包点击欲望",
+      "title": "红包就在眼前抢",
+      "variant_id": "T1-V01"
+    },
+    {
+      "cta": "点开看看有惊喜",
+      "hook": "悬念提问｜jelly calma｜「这红包里藏了多少？」",
+      "hypothesis": "测试悬念提问留白能否提升红包点击好奇心",
+      "title": "红包金额你来猜",
+      "variant_id": "T1-V02"
+    },
+    {
+      "cta": "点击复制好运气",
+      "hook": "反差｜反差 图书馆微笑女孩 01｜「前一秒哭穷后秒暴富」",
+      "hypothesis": "测试反差逆袭剧情能否增强红包点击代入感",
+      "title": "穷小子逆袭领红包",
+      "variant_id": "T1-V03"
+    },
+    {
+      "cta": "跟我一起抢红包",
+      "hook": "台词爆点｜bbb fun｜「这红包，老子领定了！」",
+      "hypothesis": "测试台词爆点金句能否提升红包记忆和点击",
+      "title": "霸气领走大红包",
+      "variant_id": "T1-V04"
+    },
+    {
+      "cta": "伸手接住大红包",
+      "hook": "动作奇观｜悬念提问 女孩微笑藏着什么 21｜「满屏红包雨砸下来！」",
+      "hypothesis": "测试动作奇观红包雨能否提升视觉点击冲动",
+      "title": "红包雨来袭快接住",
+      "variant_id": "T1-V05"
+    },
+    {
+      "cta": "现在就点领红包",
+      "hook": "冲突直给｜demo 01｜「不点红包你就亏了！」",
+      "hypothesis": "测试冲突直给加损失厌恶能否提升点击转化",
+      "title": "厨房争吵也有红包",
+      "variant_id": "T1-V06"
+    },
+    {
+      "cta": "点开揭晓大红包",
+      "hook": "悬念提问｜冲突直给 厨房争吵 02｜「信封拆开会是什么？」",
+      "hypothesis": "测试悬念提问拆信封能否延长停留促点击",
+      "title": "拆信封拆出大红包",
+      "variant_id": "T1-V07"
+    },
+    {
+      "cta": "点击领取锦鲤包",
+      "hook": "反差｜sintel epic｜「洗衣小妹秒变锦鲤！」",
+      "hypothesis": "测试反差逆袭人设能否提升红包点击率",
+      "title": "洗衣也能洗出红包",
+      "variant_id": "T1-V08"
+    },
+    {
+      "cta": "赶紧点领大红包",
+      "hook": "台词爆点｜反差 女子放衣洗衣 02｜「电话里吵也要抢到！」",
+      "hypothesis": "测试台词爆点情绪张力能否带动红包点击",
+      "title": "吵架也要先领红包",
+      "variant_id": "T1-V09"
+    },
+    {
+      "cta": "抬手接住红包雨",
+      "hook": "动作奇观｜sintel face｜「夜空红包从天而降！」",
+      "hypothesis": "测试动作奇观夜空奇观能否提升红包点击欲望",
+      "title": "夜空掉下大红包雨",
+      "variant_id": "T1-V10"
+    }
+  ],
+  "created_at": 1792124690449,
+  "highlights": [
+    {
+      "desc": "bbb action",
+      "duration_s": 4,
+      "id": "H001",
+      "ref": "demo_04_bbb_action",
+      "source": "library",
+      "variant_id": "T1-V01"
+    },
+    {
+      "desc": "jelly calma",
+      "duration_s": 4,
+      "id": "H002",
+      "ref": "demo_02_jelly_calma",
+      "source": "library",
+      "variant_id": "T1-V02"
+    },
+    {
+      "desc": "反差 图书馆微笑女孩 01",
+      "duration_s": 4,
+      "id": "H003",
+      "ref": "反差_图书馆微笑女孩_01",
+      "source": "library",
+      "variant_id": "T1-V03"
+    },
+    {
+      "desc": "bbb fun",
+      "duration_s": 4,
+      "id": "H004",
+      "ref": "demo_01_bbb_fun",
+      "source": "library",
+      "variant_id": "T1-V04"
+    },
+    {
+      "desc": "悬念提问 女孩微笑藏着什么 21",
+      "duration_s": 4,
+      "id": "H005",
+      "ref": "悬念提问_女孩微笑藏着什么_21",
+      "source": "library",
+      "variant_id": "T1-V05"
+    },
+    {
+      "desc": "demo 01",
+      "duration_s": 4,
+      "id": "H006",
+      "ref": "assembled_demo_01",
+      "source": "library",
+      "variant_id": "T1-V06"
+    },
+    {
+      "desc": "冲突直给 厨房争吵 02",
+      "duration_s": 4,
+      "id": "H007",
+      "ref": "冲突直给_厨房争吵_02",
+      "source": "library",
+      "variant_id": "T1-V07"
+    },
+    {
+      "desc": "sintel epic",
+      "duration_s": 4,
+      "id": "H008",
+      "ref": "demo_03_sintel_epic",
+      "source": "library",
+      "variant_id": "T1-V08"
+    },
+    {
+      "desc": "反差 女子放衣洗衣 02",
+      "duration_s": 4,
+      "id": "H009",
+      "ref": "反差_女子放衣洗衣_02",
+      "source": "library",
+      "variant_id": "T1-V09"
+    },
+    {
+      "desc": "sintel face",
+      "duration_s": 4,
+      "id": "H010",
+      "ref": "demo_06_sintel_face",
+      "source": "library",
+      "variant_id": "T1-V10"
+    }
+  ],
+  "lib_source": "lport-index(40)+episode(25)",
+  "library": [
+    {
+      "cool": "",
+      "desc": "bbb action",
+      "dur": 10,
+      "file": "videos/demo_04_bbb_action.mp4",
+      "h": 1280,
+      "hook": "冲突直给",
+      "id": "demo_04_bbb_action",
+      "w": 720
+    },
+    {
+      "cool": "",
+      "desc": "jelly calma",
+      "dur": 10,
+      "file": "videos/demo_02_jelly_calma.mp4",
+      "h": 1280,
+      "hook": "动作奇观",
+      "id": "demo_02_jelly_calma",
+      "w": 720
+    },
+    {
+      "cool": "",
+      "desc": "反差 图书馆微笑女孩 01",
+      "dur": 5.8,
+      "file": "videos/反差_图书馆微笑女孩_01.mp4",
+      "h": 720,
+      "hook": "反差",
+      "id": "反差_图书馆微笑女孩_01",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "bbb fun",
+      "dur": 10,
+      "file": "videos/demo_01_bbb_fun.mp4",
+      "h": 1280,
+      "hook": "台词爆点",
+      "id": "demo_01_bbb_fun",
+      "w": 720
+    },
+    {
+      "cool": "",
+      "desc": "悬念提问 女孩微笑藏着什么 21",
+      "dur": 8.6,
+      "file": "videos/悬念提问_女孩微笑藏着什么_21.mp4",
+      "h": 720,
+      "hook": "悬念提问",
+      "id": "悬念提问_女孩微笑藏着什么_21",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "demo 01",
+      "dur": 10,
+      "file": "videos/assembled_demo_01.mp4",
+      "h": 1280,
+      "hook": "",
+      "id": "assembled_demo_01",
+      "w": 720
+    },
+    {
+      "cool": "",
+      "desc": "冲突直给 厨房争吵 02",
+      "dur": 19.9,
+      "file": "videos/冲突直给_厨房争吵_02.mp4",
+      "h": 720,
+      "hook": "冲突直给",
+      "id": "冲突直给_厨房争吵_02",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "sintel epic",
+      "dur": 10,
+      "file": "videos/demo_03_sintel_epic.mp4",
+      "h": 1280,
+      "hook": "动作奇观",
+      "id": "demo_03_sintel_epic",
+      "w": 720
+    },
+    {
+      "cool": "",
+      "desc": "反差 女子放衣洗衣 02",
+      "dur": 16.9,
+      "file": "videos/反差_女子放衣洗衣_02.mp4",
+      "h": 720,
+      "hook": "反差",
+      "id": "反差_女子放衣洗衣_02",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "sintel face",
+      "dur": 10,
+      "file": "videos/demo_06_sintel_face.mp4",
+      "h": 1280,
+      "hook": "台词爆点",
+      "id": "demo_06_sintel_face",
+      "w": 720
+    },
+    {
+      "cool": "",
+      "desc": "悬念提问 拆开信封 01",
+      "dur": 8.8,
+      "file": "videos/悬念提问_拆开信封_01.mp4",
+      "h": 720,
+      "hook": "悬念提问",
+      "id": "悬念提问_拆开信封_01",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "demo 02",
+      "dur": 10,
+      "file": "videos/assembled_demo_02.mp4",
+      "h": 1280,
+      "hook": "",
+      "id": "assembled_demo_02",
+      "w": 720
+    },
+    {
+      "cool": "",
+      "desc": "冲突直给 情侣激烈争吵 01",
+      "dur": 23.4,
+      "file": "videos/冲突直给_情侣激烈争吵_01.mp4",
+      "h": 720,
+      "hook": "冲突直给",
+      "id": "冲突直给_情侣激烈争吵_01",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "jelly dream",
+      "dur": 10,
+      "file": "videos/demo_05_jelly_dream.mp4",
+      "h": 1280,
+      "hook": "动作奇观",
+      "id": "demo_05_jelly_dream",
+      "w": 720
+    },
+    {
+      "cool": "打脸",
+      "desc": "反差 小猫舔爪误会揭晓 27",
+      "dur": 19.9,
+      "file": "videos/反差_小猫舔爪误会揭晓_27.mp4",
+      "h": 720,
+      "hook": "反差",
+      "id": "反差_小猫舔爪误会揭晓_27",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "台词爆点 电话里吵架 01",
+      "dur": 21.9,
+      "file": "videos/台词爆点_电话里吵架_01.mp4",
+      "h": 720,
+      "hook": "台词爆点",
+      "id": "台词爆点_电话里吵架_01",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "悬念提问 挑衣间选哪件 24",
+      "dur": 9.9,
+      "file": "videos/悬念提问_挑衣间选哪件_24.mp4",
+      "h": 720,
+      "hook": "悬念提问",
+      "id": "悬念提问_挑衣间选哪件_24",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "demo 03",
+      "dur": 10,
+      "file": "videos/assembled_demo_03.mp4",
+      "h": 1280,
+      "hook": "",
+      "id": "assembled_demo_03",
+      "w": 720
+    },
+    {
+      "cool": "",
+      "desc": "冲突直给 背对背冷战 03",
+      "dur": 11.3,
+      "file": "videos/冲突直给_背对背冷战_03.mp4",
+      "h": 720,
+      "hook": "冲突直给",
+      "id": "冲突直给_背对背冷战_03",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "动作奇观 城市夜景车流 01",
+      "dur": 25.4,
+      "file": "videos/动作奇观_城市夜景车流_01.mp4",
+      "h": 720,
+      "hook": "动作奇观",
+      "id": "动作奇观_城市夜景车流_01",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "反差 少女闻花特写 02",
+      "dur": 9.2,
+      "file": "videos/反差_少女闻花特写_02.mp4",
+      "h": 720,
+      "hook": "反差",
+      "id": "反差_少女闻花特写_02",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "台词爆点 西装创业成功时刻 23",
+      "dur": 10.5,
+      "file": "videos/台词爆点_西装创业成功时刻_23.mp4",
+      "h": 720,
+      "hook": "台词爆点",
+      "id": "台词爆点_西装创业成功时刻_23",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "悬念提问 焦虑独居女人 01",
+      "dur": 17.4,
+      "file": "videos/悬念提问_焦虑独居女人_01.mp4",
+      "h": 720,
+      "hook": "悬念提问",
+      "id": "悬念提问_焦虑独居女人_01",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "demo 04",
+      "dur": 10,
+      "file": "videos/assembled_demo_04.mp4",
+      "h": 1280,
+      "hook": "",
+      "id": "assembled_demo_04",
+      "w": 720
+    },
+    {
+      "cool": "",
+      "desc": "动作奇观 城市夜空俯瞰 03",
+      "dur": 14.6,
+      "file": "videos/动作奇观_城市夜空俯瞰_03.mp4",
+      "h": 720,
+      "hook": "动作奇观",
+      "id": "动作奇观_城市夜空俯瞰_03",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "反差 新年喜庆装饰 01",
+      "dur": 15,
+      "file": "videos/反差_新年喜庆装饰_01.mp4",
+      "h": 720,
+      "hook": "反差",
+      "id": "反差_新年喜庆装饰_01",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "悬念提问 狗狗求撸名场面 26",
+      "dur": 15.3,
+      "file": "videos/悬念提问_狗狗求撸名场面_26.mp4",
+      "h": 720,
+      "hook": "悬念提问",
+      "id": "悬念提问_狗狗求撸名场面_26",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "demo 05",
+      "dur": 10,
+      "file": "videos/assembled_demo_05.mp4",
+      "h": 1280,
+      "hook": "",
+      "id": "assembled_demo_05",
+      "w": 720
+    },
+    {
+      "cool": "",
+      "desc": "动作奇观 夜游街头 02",
+      "dur": 10.2,
+      "file": "videos/动作奇观_夜游街头_02.mp4",
+      "h": 1280,
+      "hook": "动作奇观",
+      "id": "动作奇观_夜游街头_02",
+      "w": 720
+    },
+    {
+      "cool": "",
+      "desc": "反差 早餐打蛋小确幸 20",
+      "dur": 7.2,
+      "file": "videos/反差_早餐打蛋小确幸_20.mp4",
+      "h": 720,
+      "hook": "反差",
+      "id": "反差_早餐打蛋小确幸_20",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "悬念提问 花园全家福故事 18",
+      "dur": 5.8,
+      "file": "videos/悬念提问_花园全家福故事_18.mp4",
+      "h": 720,
+      "hook": "悬念提问",
+      "id": "悬念提问_花园全家福故事_18",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "demo 06",
+      "dur": 10,
+      "file": "videos/assembled_demo_06.mp4",
+      "h": 1280,
+      "hook": "",
+      "id": "assembled_demo_06",
+      "w": 720
+    },
+    {
+      "cool": "逆袭",
+      "desc": "动作奇观 大厨爆炒火光逆袭 19",
+      "dur": 28.8,
+      "file": "videos/动作奇观_大厨爆炒火光逆袭_19.mp4",
+      "h": 720,
+      "hook": "动作奇观",
+      "id": "动作奇观_大厨爆炒火光逆袭_19",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "反差 洗衣机滚筒 01",
+      "dur": 21,
+      "file": "videos/反差_洗衣机滚筒_01.mp4",
+      "h": 720,
+      "hook": "反差",
+      "id": "反差_洗衣机滚筒_01",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "悬念提问 落日下全家去哪儿 16",
+      "dur": 24.6,
+      "file": "videos/悬念提问_落日下全家去哪儿_16.mp4",
+      "h": 720,
+      "hook": "悬念提问",
+      "id": "悬念提问_落日下全家去哪儿_16",
+      "w": 1280
+    },
+    {
+      "cool": "打脸",
+      "desc": "动作奇观 晨跑打脸懒惰 30",
+      "dur": 12.5,
+      "file": "videos/动作奇观_晨跑打脸懒惰_30.mp4",
+      "h": 720,
+      "hook": "动作奇观",
+      "id": "动作奇观_晨跑打脸懒惰_30",
+      "w": 1280
+    },
+    {
+      "cool": "反转",
+      "desc": "反差 海边落日团圆反转 17",
+      "dur": 31.7,
+      "file": "videos/反差_海边落日团圆反转_17.mp4",
+      "h": 720,
+      "hook": "反差",
+      "id": "反差_海边落日团圆反转_17",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "动作奇观 湖面雨幕来袭 28",
+      "dur": 15,
+      "file": "videos/动作奇观_湖面雨幕来袭_28.mp4",
+      "h": 720,
+      "hook": "动作奇观",
+      "id": "动作奇观_湖面雨幕来袭_28",
+      "w": 1280
+    },
+    {
+      "cool": "逆袭",
+      "desc": "反差 街头小哥微笑逆袭 22",
+      "dur": 14,
+      "file": "videos/反差_街头小哥微笑逆袭_22.mp4",
+      "h": 720,
+      "hook": "反差",
+      "id": "反差_街头小哥微笑逆袭_22",
+      "w": 1280
+    },
+    {
+      "cool": "",
+      "desc": "动作奇观 黄昏高空巡游 04",
+      "dur": 14.4,
+      "file": "videos/动作奇观_黄昏高空巡游_04.mp4",
+      "h": 720,
+      "hook": "动作奇观",
+      "id": "动作奇观_黄昏高空巡游_04",
+      "w": 1280
+    },
+    {
+      "desc": "SC001-① 圣所七盏星灯空镜：六盏亮、第七盏铜罩下是黑的，霜阶压低夜色",
+      "id": "SHOT-695F-M001"
+    },
+    {
+      "desc": "SC001-② 冷开场：薇拉跪在最高一级石阶，摊开掌心，一捧发亮的星砂混着血",
+      "id": "SHOT-695F-M002"
+    },
+    {
+      "desc": "SC001-③ 星砂漏下石阶，把刻着的铭文烫穿一个冒烟的洞（[SFX] 钟楼第一声）",
+      "id": "SHOT-695F-M003"
+    },
+    {
+      "desc": "SC001-④ 嬷嬷与两名举火炬卫兵走上星阶，当众宣布坠星夜提前",
+      "id": "SHOT-695F-M004"
+    },
+    {
+      "desc": "SC001-⑤ 嬷嬷把教条翻到末页：卡伦的资格今天注销，候补引星人已经上阶",
+      "id": "SHOT-695F-M005"
+    },
+    {
+      "desc": "SC001-⑥ 薇拉站起来质问：第七颗星核落进灯里是什么",
+      "id": "SHOT-695F-M006"
+    },
+    {
+      "desc": "SC001-⑦ 她把掌心的星砂按上教条，烧穿纸面，纸背透出被刮掉的旧条款",
+      "id": "SHOT-695F-M007"
+    },
+    {
+      "desc": "SC001-⑧ 钟楼第二声，薇拉赤足下阶，宝石鞋留在最高一级石阶上",
+      "id": "SHOT-695F-M008"
+    },
+    {
+      "desc": "SC002-① 地窖石室门上三道锁，走廊火炬光从门缝里漏进来",
+      "id": "SHOT-695F-M009"
+    },
+    {
+      "desc": "SC002-② 薇拉用掌心的星砂烫断第二道锁，推门进去（[SFX] 锁芯烧断）",
+      "id": "SHOT-695F-M010"
+    },
+    {
+      "desc": "SC002-③ 卡伦坐在石床上，右腕铁链扣在墙上；左腕六道星痕在暗处发低光",
+      "id": "SHOT-695F-M011"
+    },
+    {
+      "desc": "SC002-④ 薇拉蹲下，先看铁链再看他的脸：你去签注销书了",
+      "id": "SHOT-695F-M012"
+    },
+    {
+      "desc": "SC002-⑤ 卡伦把脸转开，把「护幕再亮七年」的账说成合算",
+      "id": "SHOT-695F-M013"
+    },
+    {
+      "desc": "SC002-⑥ 她把烧穿的教条拍在他膝上，读出纸背那行旧条款",
+      "id": "SHOT-695F-M014"
+    },
+    {
+      "desc": "SC002-⑦ 她把掌心按在他左腕第一道星痕上，星砂顺着伤口亮起来",
+      "id": "SHOT-695F-M015"
+    },
+    {
+      "desc": "SC002-⑧ 她用他腰间的钥匙开锁，铁链落在地上（[SFX] 铁链落地）",
+      "id": "SHOT-695F-M016"
+    },
+    {
+      "desc": "SC003-① 咏星殿穹顶裂开一道缝，变红的星核压下来；第七盏星灯的铜罩空着",
+      "id": "SHOT-695F-M017"
+    },
+    {
+      "desc": "SC003-② 门外嬷嬷催门，薇拉把三道锁从里面落下（[SFX] 三道锁落下）",
+      "id": "SHOT-695F-M018"
+    },
+    {
+      "desc": "SC003-③ 她把圣袍一侧肩带推下肩，宝石坠子滚落地砖；白色蕾丝过膝袜与赤足（L2）",
+      "id": "SHOT-695F-M019"
+    },
+    {
+      "desc": "SC003-④ 星核压到殿中央；她跨坐到卡伦腿上，圣袍堆在腰上，双手按住他胸口（锁位句）",
+      "id": "SHOT-695F-M020"
+    },
+    {
+      "desc": "SC003-⑤ 共辉主体：一次缓慢下沉里贴合处压深，星辉顺左腕逐道点亮六道星痕、第七道新开（L3）",
+      "id": "SHOT-695F-M021"
+    },
+    {
+      "desc": "SC003-⑥ 星核从穹顶缝砸进她后背被收进胸腔；第七盏星灯自亮、六盏灭，全城钟响（[SFX] 全城钟响）",
+      "id": "SHOT-695F-M022"
+    },
+    {
+      "desc": "SC003-⑦ 她从地砖上起身，一线白浊顺着大腿内侧滑到袜口；抬眼像看陌生人（L3）",
+      "id": "SHOT-695F-M023"
+    },
+    {
+      "desc": "SC003-⑧ 卡伦把蓝紫石珠串套到她手腕上；她的手没察觉地把他的手背扣回掌心；门外三道锁被撬开（[SFX] 门外撬锁）",
+      "id": "SHOT-695F-M024"
+    }
+  ],
+  "materials": [
+    {
+      "desc": "bbb action",
+      "file": "PKG-TRAFFIC-EP-81695F-1016_T1-V01_H001_1080x1920.mp4",
+      "highlight_id": "H001",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "ref": "demo_04_bbb_action",
+      "source": "library",
+      "src_asset": "videos/demo_04_bbb_action.mp4",
+      "variant_id": "T1-V01"
+    },
+    {
+      "desc": "jelly calma",
+      "file": "PKG-TRAFFIC-EP-81695F-1016_T1-V02_H002_1080x1920.mp4",
+      "highlight_id": "H002",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "ref": "demo_02_jelly_calma",
+      "source": "library",
+      "src_asset": "videos/demo_02_jelly_calma.mp4",
+      "variant_id": "T1-V02"
+    },
+    {
+      "desc": "反差 图书馆微笑女孩 01",
+      "file": "PKG-TRAFFIC-EP-81695F-1016_T1-V03_H003_1080x1920.mp4",
+      "highlight_id": "H003",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "ref": "反差_图书馆微笑女孩_01",
+      "source": "library",
+      "src_asset": "videos/反差_图书馆微笑女孩_01.mp4",
+      "variant_id": "T1-V03"
+    },
+    {
+      "desc": "bbb fun",
+      "file": "PKG-TRAFFIC-EP-81695F-1016_T1-V04_H004_1080x1920.mp4",
+      "highlight_id": "H004",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "ref": "demo_01_bbb_fun",
+      "source": "library",
+      "src_asset": "videos/demo_01_bbb_fun.mp4",
+      "variant_id": "T1-V04"
+    },
+    {
+      "desc": "悬念提问 女孩微笑藏着什么 21",
+      "file": "PKG-TRAFFIC-EP-81695F-1016_T1-V05_H005_1080x1920.mp4",
+      "highlight_id": "H005",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "ref": "悬念提问_女孩微笑藏着什么_21",
+      "source": "library",
+      "src_asset": "videos/悬念提问_女孩微笑藏着什么_21.mp4",
+      "variant_id": "T1-V05"
+    },
+    {
+      "desc": "demo 01",
+      "file": "PKG-TRAFFIC-EP-81695F-1016_T1-V06_H006_1080x1920.mp4",
+      "highlight_id": "H006",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "ref": "assembled_demo_01",
+      "source": "library",
+      "src_asset": "videos/assembled_demo_01.mp4",
+      "variant_id": "T1-V06"
+    },
+    {
+      "desc": "冲突直给 厨房争吵 02",
+      "file": "PKG-TRAFFIC-EP-81695F-1016_T1-V07_H007_1080x1920.mp4",
+      "highlight_id": "H007",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "ref": "冲突直给_厨房争吵_02",
+      "source": "library",
+      "src_asset": "videos/冲突直给_厨房争吵_02.mp4",
+      "variant_id": "T1-V07"
+    },
+    {
+      "desc": "sintel epic",
+      "file": "PKG-TRAFFIC-EP-81695F-1016_T1-V08_H008_1080x1920.mp4",
+      "highlight_id": "H008",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "ref": "demo_03_sintel_epic",
+      "source": "library",
+      "src_asset": "videos/demo_03_sintel_epic.mp4",
+      "variant_id": "T1-V08"
+    },
+    {
+      "desc": "反差 女子放衣洗衣 02",
+      "file": "PKG-TRAFFIC-EP-81695F-1016_T1-V09_H009_1080x1920.mp4",
+      "highlight_id": "H009",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "ref": "反差_女子放衣洗衣_02",
+      "source": "library",
+      "src_asset": "videos/反差_女子放衣洗衣_02.mp4",
+      "variant_id": "T1-V09"
+    },
+    {
+      "desc": "sintel face",
+      "file": "PKG-TRAFFIC-EP-81695F-1016_T1-V10_H010_1080x1920.mp4",
+      "highlight_id": "H010",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "ref": "demo_06_sintel_face",
+      "source": "library",
+      "src_asset": "videos/demo_06_sintel_face.mp4",
+      "variant_id": "T1-V10"
+    }
+  ],
+  "mother_id": "EP-81695F",
+  "naming_rule": "{package}_{variant}_{highlight}_1080x1920.mp4｜跑量档720x1280",
+  "package_id": "PKG-TRAFFIC-EP-81695F-1016",
+  "splice_plan": [
+    {
+      "body": "bbb action",
+      "copy_seg": "hook(4s)+body+cta(3s)",
+      "crop": "直出1080x1920",
+      "cta": "点我领百元红包",
+      "duration_s": 15,
+      "highlight_id": "H001",
+      "hook": "冲突直给",
+      "inserts": [
+        {
+          "t": "0s",
+          "what": "贴片:星灯短剧"
+        },
+        {
+          "t": "3s",
+          "what": "红包图/特写插入（钩子转场处）"
+        }
+      ],
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "order": 1,
+      "variant_id": "T1-V01"
+    },
+    {
+      "body": "jelly calma",
+      "copy_seg": "hook(4s)+body+cta(3s)",
+      "crop": "直出1080x1920",
+      "cta": "点开看看有惊喜",
+      "duration_s": 15,
+      "highlight_id": "H002",
+      "hook": "悬念提问",
+      "inserts": [
+        {
+          "t": "0s",
+          "what": "贴片:星灯短剧"
+        },
+        {
+          "t": "3s",
+          "what": "红包图/特写插入（钩子转场处）"
+        }
+      ],
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "order": 2,
+      "variant_id": "T1-V02"
+    },
+    {
+      "body": "反差 图书馆微笑女孩 01",
+      "copy_seg": "hook(4s)+body+cta(3s)",
+      "crop": "竖裁中段1080x1920",
+      "cta": "点击复制好运气",
+      "duration_s": 15,
+      "highlight_id": "H003",
+      "hook": "反差",
+      "inserts": [
+        {
+          "t": "0s",
+          "what": "贴片:星灯短剧"
+        },
+        {
+          "t": "3s",
+          "what": "红包图/特写插入（钩子转场处）"
+        }
+      ],
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "order": 3,
+      "variant_id": "T1-V03"
+    },
+    {
+      "body": "bbb fun",
+      "copy_seg": "hook(4s)+body+cta(3s)",
+      "crop": "直出1080x1920",
+      "cta": "跟我一起抢红包",
+      "duration_s": 15,
+      "highlight_id": "H004",
+      "hook": "台词爆点",
+      "inserts": [
+        {
+          "t": "0s",
+          "what": "贴片:星灯短剧"
+        },
+        {
+          "t": "3s",
+          "what": "红包图/特写插入（钩子转场处）"
+        }
+      ],
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "order": 4,
+      "variant_id": "T1-V04"
+    },
+    {
+      "body": "悬念提问 女孩微笑藏着什么 21",
+      "copy_seg": "hook(4s)+body+cta(3s)",
+      "crop": "竖裁中段1080x1920",
+      "cta": "伸手接住大红包",
+      "duration_s": 15,
+      "highlight_id": "H005",
+      "hook": "动作奇观",
+      "inserts": [
+        {
+          "t": "0s",
+          "what": "贴片:星灯短剧"
+        },
+        {
+          "t": "3s",
+          "what": "红包图/特写插入（钩子转场处）"
+        }
+      ],
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "order": 5,
+      "variant_id": "T1-V05"
+    },
+    {
+      "body": "demo 01",
+      "copy_seg": "hook(4s)+body+cta(3s)",
+      "crop": "直出1080x1920",
+      "cta": "现在就点领红包",
+      "duration_s": 15,
+      "highlight_id": "H006",
+      "hook": "冲突直给",
+      "inserts": [
+        {
+          "t": "0s",
+          "what": "贴片:星灯短剧"
+        },
+        {
+          "t": "3s",
+          "what": "红包图/特写插入（钩子转场处）"
+        }
+      ],
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "order": 6,
+      "variant_id": "T1-V06"
+    },
+    {
+      "body": "冲突直给 厨房争吵 02",
+      "copy_seg": "hook(4s)+body+cta(3s)",
+      "crop": "竖裁中段1080x1920",
+      "cta": "点开揭晓大红包",
+      "duration_s": 15,
+      "highlight_id": "H007",
+      "hook": "悬念提问",
+      "inserts": [
+        {
+          "t": "0s",
+          "what": "贴片:星灯短剧"
+        },
+        {
+          "t": "3s",
+          "what": "红包图/特写插入（钩子转场处）"
+        }
+      ],
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "order": 7,
+      "variant_id": "T1-V07"
+    },
+    {
+      "body": "sintel epic",
+      "copy_seg": "hook(4s)+body+cta(3s)",
+      "crop": "直出1080x1920",
+      "cta": "点击领取锦鲤包",
+      "duration_s": 15,
+      "highlight_id": "H008",
+      "hook": "反差",
+      "inserts": [
+        {
+          "t": "0s",
+          "what": "贴片:星灯短剧"
+        },
+        {
+          "t": "3s",
+          "what": "红包图/特写插入（钩子转场处）"
+        }
+      ],
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "order": 8,
+      "variant_id": "T1-V08"
+    },
+    {
+      "body": "反差 女子放衣洗衣 02",
+      "copy_seg": "hook(4s)+body+cta(3s)",
+      "crop": "竖裁中段1080x1920",
+      "cta": "赶紧点领大红包",
+      "duration_s": 15,
+      "highlight_id": "H009",
+      "hook": "台词爆点",
+      "inserts": [
+        {
+          "t": "0s",
+          "what": "贴片:星灯短剧"
+        },
+        {
+          "t": "3s",
+          "what": "红包图/特写插入（钩子转场处）"
+        }
+      ],
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "order": 9,
+      "variant_id": "T1-V09"
+    },
+    {
+      "body": "sintel face",
+      "copy_seg": "hook(4s)+body+cta(3s)",
+      "crop": "直出1080x1920",
+      "cta": "抬手接住红包雨",
+      "duration_s": 15,
+      "highlight_id": "H010",
+      "hook": "动作奇观",
+      "inserts": [
+        {
+          "t": "0s",
+          "what": "贴片:星灯短剧"
+        },
+        {
+          "t": "3s",
+          "what": "红包图/特写插入（钩子转场处）"
+        }
+      ],
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "order": 10,
+      "variant_id": "T1-V10"
+    }
+  ],
+  "tasks": [
+    {
+      "category": "红包点击",
+      "count": 10,
+      "desc": "红包广告投流",
+      "mode": "lib",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "refVideo": ""
+    }
+  ],
+  "variants": [
+    {
+      "asset": "videos/demo_04_bbb_action.mp4",
+      "cta_text": "点我领百元红包",
+      "file_name": "PKG-TRAFFIC-EP-81695F-1016_T1-V01_H001_1080x1920.mp4",
+      "hl_desc": "bbb action",
+      "hl_id": "H001",
+      "hook_text": "冲突直给｜bbb action｜「红包摆这，谁敢不点！」",
+      "hypothesis": "测试冲突直给式挑衅开场能否提升红包点击欲望",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "task_id": 1,
+      "title": "红包就在眼前抢",
+      "variant_id": "T1-V01"
+    },
+    {
+      "asset": "videos/demo_02_jelly_calma.mp4",
+      "cta_text": "点开看看有惊喜",
+      "file_name": "PKG-TRAFFIC-EP-81695F-1016_T1-V02_H002_1080x1920.mp4",
+      "hl_desc": "jelly calma",
+      "hl_id": "H002",
+      "hook_text": "悬念提问｜jelly calma｜「这红包里藏了多少？」",
+      "hypothesis": "测试悬念提问留白能否提升红包点击好奇心",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "task_id": 1,
+      "title": "红包金额你来猜",
+      "variant_id": "T1-V02"
+    },
+    {
+      "asset": "videos/反差_图书馆微笑女孩_01.mp4",
+      "cta_text": "点击复制好运气",
+      "file_name": "PKG-TRAFFIC-EP-81695F-1016_T1-V03_H003_1080x1920.mp4",
+      "hl_desc": "反差 图书馆微笑女孩 01",
+      "hl_id": "H003",
+      "hook_text": "反差｜反差 图书馆微笑女孩 01｜「前一秒哭穷后秒暴富」",
+      "hypothesis": "测试反差逆袭剧情能否增强红包点击代入感",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "task_id": 1,
+      "title": "穷小子逆袭领红包",
+      "variant_id": "T1-V03"
+    },
+    {
+      "asset": "videos/demo_01_bbb_fun.mp4",
+      "cta_text": "跟我一起抢红包",
+      "file_name": "PKG-TRAFFIC-EP-81695F-1016_T1-V04_H004_1080x1920.mp4",
+      "hl_desc": "bbb fun",
+      "hl_id": "H004",
+      "hook_text": "台词爆点｜bbb fun｜「这红包，老子领定了！」",
+      "hypothesis": "测试台词爆点金句能否提升红包记忆和点击",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "task_id": 1,
+      "title": "霸气领走大红包",
+      "variant_id": "T1-V04"
+    },
+    {
+      "asset": "videos/悬念提问_女孩微笑藏着什么_21.mp4",
+      "cta_text": "伸手接住大红包",
+      "file_name": "PKG-TRAFFIC-EP-81695F-1016_T1-V05_H005_1080x1920.mp4",
+      "hl_desc": "悬念提问 女孩微笑藏着什么 21",
+      "hl_id": "H005",
+      "hook_text": "动作奇观｜悬念提问 女孩微笑藏着什么 21｜「满屏红包雨砸下来！」",
+      "hypothesis": "测试动作奇观红包雨能否提升视觉点击冲动",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "task_id": 1,
+      "title": "红包雨来袭快接住",
+      "variant_id": "T1-V05"
+    },
+    {
+      "asset": "videos/assembled_demo_01.mp4",
+      "cta_text": "现在就点领红包",
+      "file_name": "PKG-TRAFFIC-EP-81695F-1016_T1-V06_H006_1080x1920.mp4",
+      "hl_desc": "demo 01",
+      "hl_id": "H006",
+      "hook_text": "冲突直给｜demo 01｜「不点红包你就亏了！」",
+      "hypothesis": "测试冲突直给加损失厌恶能否提升点击转化",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "task_id": 1,
+      "title": "厨房争吵也有红包",
+      "variant_id": "T1-V06"
+    },
+    {
+      "asset": "videos/冲突直给_厨房争吵_02.mp4",
+      "cta_text": "点开揭晓大红包",
+      "file_name": "PKG-TRAFFIC-EP-81695F-1016_T1-V07_H007_1080x1920.mp4",
+      "hl_desc": "冲突直给 厨房争吵 02",
+      "hl_id": "H007",
+      "hook_text": "悬念提问｜冲突直给 厨房争吵 02｜「信封拆开会是什么？」",
+      "hypothesis": "测试悬念提问拆信封能否延长停留促点击",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "task_id": 1,
+      "title": "拆信封拆出大红包",
+      "variant_id": "T1-V07"
+    },
+    {
+      "asset": "videos/demo_03_sintel_epic.mp4",
+      "cta_text": "点击领取锦鲤包",
+      "file_name": "PKG-TRAFFIC-EP-81695F-1016_T1-V08_H008_1080x1920.mp4",
+      "hl_desc": "sintel epic",
+      "hl_id": "H008",
+      "hook_text": "反差｜sintel epic｜「洗衣小妹秒变锦鲤！」",
+      "hypothesis": "测试反差逆袭人设能否提升红包点击率",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "task_id": 1,
+      "title": "洗衣也能洗出红包",
+      "variant_id": "T1-V08"
+    },
+    {
+      "asset": "videos/反差_女子放衣洗衣_02.mp4",
+      "cta_text": "赶紧点领大红包",
+      "file_name": "PKG-TRAFFIC-EP-81695F-1016_T1-V09_H009_1080x1920.mp4",
+      "hl_desc": "反差 女子放衣洗衣 02",
+      "hl_id": "H009",
+      "hook_text": "台词爆点｜反差 女子放衣洗衣 02｜「电话里吵也要抢到！」",
+      "hypothesis": "测试台词爆点情绪张力能否带动红包点击",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "task_id": 1,
+      "title": "吵架也要先领红包",
+      "variant_id": "T1-V09"
+    },
+    {
+      "asset": "videos/demo_06_sintel_face.mp4",
+      "cta_text": "抬手接住红包雨",
+      "file_name": "PKG-TRAFFIC-EP-81695F-1016_T1-V10_H010_1080x1920.mp4",
+      "hl_desc": "sintel face",
+      "hl_id": "H010",
+      "hook_text": "动作奇观｜sintel face｜「夜空红包从天而降！」",
+      "hypothesis": "测试动作奇观夜空奇观能否提升红包点击欲望",
+      "mount": {
+        "app_name": "星灯短剧",
+        "overlay_text": "星灯短剧",
+        "search_word": "星灯短剧"
+      },
+      "task_id": 1,
+      "title": "夜空掉下大红包雨",
+      "variant_id": "T1-V10"
+    }
+  ]
+}

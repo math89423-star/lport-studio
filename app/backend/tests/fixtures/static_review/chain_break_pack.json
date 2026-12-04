@@ -1,0 +1,201 @@
+{
+  "run_id": "run_chain_break_001",
+  "pack_hash": "sha256:chain-break-fixture",
+  "pack_mode": "standard",
+  "truncated": false,
+  "token_budget": {
+    "max_chars": 32000,
+    "p0_min_reserved_chars": 16000,
+    "p1_max_chars": 12000,
+    "p2_max_chars": 4000
+  },
+  "run_meta": [
+    {
+      "evidence_id": "pack:run_chain_break_001:run_meta:0001",
+      "section": "run_meta",
+      "target_path": null,
+      "fact": { "field": "run_id", "value": "run_chain_break_001" },
+      "source_ref": { "table": "workflow_runs", "run_id": "run_chain_break_001" },
+      "truncated": false,
+      "original_length": null
+    }
+  ],
+  "param_sheet": [
+    {
+      "evidence_id": "pack:run_chain_break_001:param_sheet:0001",
+      "section": "param_sheet",
+      "target_path": "param_sheet/anima_base/prompt",
+      "fact": {
+        "schema_id": "anima_base",
+        "field": "prompt",
+        "value": "masterpiece, best quality, 1girl, raiden shogun, beach, sunset",
+        "type": "text",
+        "label": "Positive Prompt"
+      },
+      "source_ref": { "table": "param_schemas", "schema_id": "anima_base", "run_id": "run_chain_break_001" },
+      "truncated": false,
+      "original_length": null
+    }
+  ],
+  "node_chain": [
+    {
+      "evidence_id": "pack:run_chain_break_001:node_chain:0001",
+      "section": "node_chain",
+      "target_path": "checkpoint/resolver_node/output",
+      "fact": {
+        "node_id": "resolver_node",
+        "node_type": "external_asset_resolver",
+        "node_role": "resolver",
+        "status": "completed",
+        "input_summary": null,
+        "output_summary": {
+          "resolved_assets": ["herta_character_model"],
+          "character_tokens": ["herta_(honkai:_star_rail)"],
+          "sacred_tokens": ["herta_(honkai:_star_rail)"]
+        },
+        "checkpoint_id": "cp_resolver",
+        "created_at": "2026-06-10T12:01:00"
+      },
+      "source_ref": { "table": "node_runs", "run_id": "run_chain_break_001", "node_id": "resolver_node" },
+      "truncated": false,
+      "original_length": null
+    },
+    {
+      "evidence_id": "pack:run_chain_break_001:node_chain:0002",
+      "section": "node_chain",
+      "target_path": "checkpoint/assembler_node/output",
+      "fact": {
+        "node_id": "assembler_node",
+        "node_type": "prompt_assemble",
+        "node_role": "assembler",
+        "status": "completed",
+        "input_summary": null,
+        "output_summary": {
+          "final_positive_prompt": "masterpiece, best quality, 1girl, beach, sunset",
+          "sacred_tokens_present": []
+        },
+        "checkpoint_id": "cp_assembler",
+        "created_at": "2026-06-10T12:02:00"
+      },
+      "source_ref": { "table": "node_runs", "run_id": "run_chain_break_001", "node_id": "assembler_node" },
+      "truncated": false,
+      "original_length": null
+    }
+  ],
+  "physical_assets": [],
+  "runtime_env": [
+    {
+      "evidence_id": "pack:run_chain_break_001:runtime_env:0001",
+      "section": "runtime_env",
+      "target_path": null,
+      "fact": {
+        "gpu_name": "RTX 4090",
+        "vram_total_gb": 24,
+        "backend": "cuda",
+        "instance_profile": "desktop",
+        "supports_quantized_model": true,
+        "notes": ""
+      },
+      "source_ref": { "table": "gpu_configs", "run_id": "run_chain_break_001" },
+      "truncated": false,
+      "original_length": null
+    }
+  ],
+  "target_index": {
+    "param_sheet/anima_base/prompt": "masterpiece, best quality, 1girl, raiden shogun, beach, sunset",
+    "checkpoint/resolver_node/output": {
+      "resolved_assets": ["herta_character_model"],
+      "character_tokens": ["herta_(honkai:_star_rail)"],
+      "sacred_tokens": ["herta_(honkai:_star_rail)"]
+    },
+    "checkpoint/assembler_node/output": {
+      "final_positive_prompt": "masterpiece, best quality, 1girl, beach, sunset",
+      "sacred_tokens_present": []
+    }
+  },
+  "evidence_index": {
+    "pack:run_chain_break_001:run_meta:0001": {
+      "evidence_id": "pack:run_chain_break_001:run_meta:0001",
+      "section": "run_meta",
+      "target_path": null,
+      "fact": { "field": "run_id", "value": "run_chain_break_001" },
+      "source_ref": { "table": "workflow_runs", "run_id": "run_chain_break_001" },
+      "truncated": false,
+      "original_length": null
+    },
+    "pack:run_chain_break_001:param_sheet:0001": {
+      "evidence_id": "pack:run_chain_break_001:param_sheet:0001",
+      "section": "param_sheet",
+      "target_path": "param_sheet/anima_base/prompt",
+      "fact": {
+        "schema_id": "anima_base",
+        "field": "prompt",
+        "value": "masterpiece, best quality, 1girl, raiden shogun, beach, sunset",
+        "type": "text",
+        "label": "Positive Prompt"
+      },
+      "source_ref": { "table": "param_schemas", "schema_id": "anima_base", "run_id": "run_chain_break_001" },
+      "truncated": false,
+      "original_length": null
+    },
+    "pack:run_chain_break_001:node_chain:0001": {
+      "evidence_id": "pack:run_chain_break_001:node_chain:0001",
+      "section": "node_chain",
+      "target_path": "checkpoint/resolver_node/output",
+      "fact": {
+        "node_id": "resolver_node",
+        "node_type": "external_asset_resolver",
+        "node_role": "resolver",
+        "status": "completed",
+        "input_summary": null,
+        "output_summary": {
+          "resolved_assets": ["herta_character_model"],
+          "character_tokens": ["herta_(honkai:_star_rail)"],
+          "sacred_tokens": ["herta_(honkai:_star_rail)"]
+        },
+        "checkpoint_id": "cp_resolver",
+        "created_at": "2026-06-10T12:01:00"
+      },
+      "source_ref": { "table": "node_runs", "run_id": "run_chain_break_001", "node_id": "resolver_node" },
+      "truncated": false,
+      "original_length": null
+    },
+    "pack:run_chain_break_001:node_chain:0002": {
+      "evidence_id": "pack:run_chain_break_001:node_chain:0002",
+      "section": "node_chain",
+      "target_path": "checkpoint/assembler_node/output",
+      "fact": {
+        "node_id": "assembler_node",
+        "node_type": "prompt_assemble",
+        "node_role": "assembler",
+        "status": "completed",
+        "input_summary": null,
+        "output_summary": {
+          "final_positive_prompt": "masterpiece, best quality, 1girl, beach, sunset",
+          "sacred_tokens_present": []
+        },
+        "checkpoint_id": "cp_assembler",
+        "created_at": "2026-06-10T12:02:00"
+      },
+      "source_ref": { "table": "node_runs", "run_id": "run_chain_break_001", "node_id": "assembler_node" },
+      "truncated": false,
+      "original_length": null
+    },
+    "pack:run_chain_break_001:runtime_env:0001": {
+      "evidence_id": "pack:run_chain_break_001:runtime_env:0001",
+      "section": "runtime_env",
+      "target_path": null,
+      "fact": {
+        "gpu_name": "RTX 4090",
+        "vram_total_gb": 24,
+        "backend": "cuda",
+        "instance_profile": "desktop",
+        "supports_quantized_model": true,
+        "notes": ""
+      },
+      "source_ref": { "table": "gpu_configs", "run_id": "run_chain_break_001" },
+      "truncated": false,
+      "original_length": null
+    }
+  }
+}

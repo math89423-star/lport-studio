@@ -1,0 +1,9 @@
+id: pipeline_static_reviewer
+name: Pipeline Static Reviewer
+version: 0.1.0
+type: functional
+runtime: llm
+side_effects: false
+tools: []
+input_schema: InspectionContextPack
+output_schema: ReviewProposalIR

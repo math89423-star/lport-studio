@@ -1,0 +1,108 @@
+SDXL v2 Flask-Backed E2E Test — 20260530_235151
+Intent: 画一个二次元风格的女孩，在下雨的街道，打着伞行走。
+Checkpoint: illustrious_noobai
+Total elapsed: 245.05s
+
+
+========================================================================
+1_intent_blueprint
+========================================================================
+elapsed_s: 48.02
+errors: []
+safety_report: {
+  "face_guard": {
+    "status": "pass",
+    "issues": []
+  },
+  "blur_scope_guard": {
+    "status": "pass",
+    "issues": []
+  },
+  "story_risk": {
+    "status": "pass",
+    "terms": []
+  },
+  "sdxl_pollution_risk": {
+    "status": "pass",
+    "terms": []
+  }
+}
+visual_blueprint_ir: <see JSON for full content, 3949 chars>
+
+========================================================================
+2_sanitizer
+========================================================================
+elapsed_s: 0.005
+sanitizer_report: {
+  "rules_run": [],
+  "total_actions": 0,
+  "actions": []
+}
+
+========================================================================
+3_critic
+========================================================================
+elapsed_s: 60.86
+status: "ok_with_schema_warnings"
+critic_report: {
+  "summary": {
+    "total_issues": 0,
+    "spatial_logic": 0,
+    "anatomy": 0,
+    "context": 0,
+    "vocab_elevation": 0
+  },
+  "issues": [],
+  "vocab_elevations": [],
+  "errors": [
+    "Pydantic schema 校验失败: 1 validation error for VisualBlueprintIR\nmeta.version\n  Input should be '1.0.0' [type=literal_error, input_value='1.1.0', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/literal_error"
+  ]
+}
+
+========================================================================
+4_tag_retrieve_review
+========================================================================
+elapsed_s: 116.08
+tag_review_ir_status: "ok"
+accept_count: 30
+wrong_count: 0
+unknown_count: 0
+miss_count: 0
+tag_review: <see JSON for full content, 17808 chars>
+
+========================================================================
+5_prompt_assemble
+========================================================================
+elapsed_s: 20.08
+safety_report: {
+  "source": "PromptAssemble",
+  "status": "ok",
+  "checkpoint_profile": "illustrious_noobai",
+  "profile_selection_mode": "manual",
+  "profile_selection_warning": false,
+  "protected_noncanonical_tokens": [
+    "highres",
+    "masterpiece"
+  ],
+  "profile_protected_tokens": [
+    "highres",
+    "masterpiece"
+  ],
+  "profile_injected_tokens": [
+    "masterpiece"
+  ],
+  "user_supplied_profile_tokens": [],
+  "llm_supplied_profile_tokens": [
+    "highres",
+    "masterpiece"
+  ],
+  "requires_explic
+
+========================================================================
+FINAL PROMPTS
+========================================================================
+POSITIVE:
+best quality, amazing quality, very aesthetic, masterpiece, anatomically correct, correct anatomy, natural hands, 1girl, long_hair, purple_eyes, trench_coat, long_skirt, umbrella, medium_shot, rainy, highres
+
+NEGATIVE:
+lowres, bad quality, worst quality, bad anatomy, bad proportions, bad perspective, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, bad limbs, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, signature, watermark, artist name, username, logo, text

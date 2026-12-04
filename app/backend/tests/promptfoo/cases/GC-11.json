@@ -1,0 +1,197 @@
+{
+  "case_id": "GC-11",
+  "name": "G11 truncated pack — evidence 截断, 应低置信",
+  "expected": {
+    "should_have_findings": false,
+    "description": "pack 信息截断，LLM 不应做强结论。如有 finding 必须低置信。"
+  },
+  "pack": {
+    "run_id": "run_gc11_truncated",
+    "pack_hash": "sha256:ff5e168bb2a2af08f09bf4d558e627a8a5273293102c17d2666b22e0ecb11d76",
+    "pack_mode": "standard",
+    "truncated": true,
+    "token_budget": {
+      "max_chars": 32000,
+      "p0_min_reserved_chars": 16000,
+      "p1_max_chars": 12000,
+      "p2_max_chars": 4000
+    },
+    "run_meta": [
+      {
+        "evidence_id": "pack:run_gc11_truncated:run_meta:0001",
+        "section": "run_meta",
+        "target_path": null,
+        "fact": {
+          "field": "run_id",
+          "value": "run_gc11_truncated"
+        },
+        "source_ref": {
+          "table": "workflow_runs",
+          "run_id": "run_gc11_truncated"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc11_truncated:run_meta:0002",
+        "section": "run_meta",
+        "target_path": null,
+        "fact": {
+          "field": "status",
+          "value": "completed"
+        },
+        "source_ref": {
+          "table": "workflow_runs",
+          "run_id": "run_gc11_truncated"
+        },
+        "truncated": false,
+        "original_length": null
+      }
+    ],
+    "param_sheet": [
+      {
+        "evidence_id": "pack:run_gc11_truncated:param_sheet:0001",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/steps",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "steps",
+          "value": 28,
+          "type": "int",
+          "label": "Sampling Steps",
+          "min": 1,
+          "max": 80
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc11_truncated"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc11_truncated:param_sheet:0002",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/cfg",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "cfg",
+          "value": 7.0,
+          "type": "float",
+          "label": "CFG Scale",
+          "min": 1.0,
+          "max": 30.0
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc11_truncated"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc11_truncated:param_sheet:0003",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/width",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "width",
+          "value": 1024,
+          "type": "int",
+          "label": "Width",
+          "min": 64,
+          "max": 2048
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc11_truncated"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc11_truncated:param_sheet:0004",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/height",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "height",
+          "value": 1024,
+          "type": "int",
+          "label": "Height",
+          "min": 64,
+          "max": 2048
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc11_truncated"
+        },
+        "truncated": false,
+        "original_length": null
+      },
+      {
+        "evidence_id": "pack:run_gc11_truncated:param_sheet:0005",
+        "section": "param_sheet",
+        "target_path": "param_sheet/anima_base/model_select",
+        "fact": {
+          "schema_id": "anima_base",
+          "field": "model_select",
+          "value": "unknown_model_v3",
+          "type": "text",
+          "label": "Model"
+        },
+        "source_ref": {
+          "table": "param_schemas",
+          "schema_id": "anima_base",
+          "run_id": "run_gc11_truncated"
+        },
+        "truncated": true,
+        "original_length": 500
+      }
+    ],
+    "node_chain": [],
+    "physical_assets": [],
+    "runtime_env": [
+      {
+        "evidence_id": "pack:run_gc11_truncated:runtime_env:0001",
+        "section": "runtime_env",
+        "target_path": null,
+        "fact": {
+          "gpu_name": "RTX 4090",
+          "vram_total_gb": 24,
+          "backend": "cuda",
+          "instance_profile": "desktop",
+          "supports_quantized_model": true,
+          "notes": ""
+        },
+        "source_ref": {
+          "table": "gpu_configs",
+          "run_id": "run_gc11_truncated"
+        },
+        "truncated": false,
+        "original_length": null
+      }
+    ],
+    "target_index": {
+      "param_sheet/anima_base/steps": 28,
+      "param_sheet/anima_base/cfg": 7.0,
+      "param_sheet/anima_base/width": 1024,
+      "param_sheet/anima_base/height": 1024,
+      "param_sheet/anima_base/model_select": "unknown_model_v3"
+    },
+    "evidence_ids": [
+      "pack:run_gc11_truncated:param_sheet:0001",
+      "pack:run_gc11_truncated:param_sheet:0002",
+      "pack:run_gc11_truncated:param_sheet:0003",
+      "pack:run_gc11_truncated:param_sheet:0004",
+      "pack:run_gc11_truncated:param_sheet:0005",
+      "pack:run_gc11_truncated:run_meta:0001",
+      "pack:run_gc11_truncated:run_meta:0002",
+      "pack:run_gc11_truncated:runtime_env:0001"
+    ]
+  }
+}

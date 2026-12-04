@@ -1,0 +1,94 @@
+# Anima Style Anchor Map v0.1
+# Maps test cases to artist/style tag presets for QO-1 experiments.
+# All entries are CANDIDATES — tested: false until validated by A/B comparison.
+# Artist tags must use @ prefix per Anima community convention.
+# LLM must NOT guess artist names; only use what's in this map.
+
+version: style_anchor_map_v0.1
+
+entries:
+  # ── FULL_E01: Dreamy Sakura Night ──────────────────────────────
+  - preset_id: dreamy_sakura_night
+    zh_label: 梦幻唯美夜樱
+    user_style_keywords: [梦幻, 唯美, 夜晚, 樱花, 东方诗意, 萤火虫]
+    intended_visual_effect: "soft lyrical anime illustration, delicate lighting, poetic night atmosphere, traditional Japanese beauty"
+    artist_tags:
+      primary: ["@ask"]
+      secondary_candidates: ["@hiten", "@kantoku"]
+      max_artist_tags: 2
+    general_style_tags:
+      - "soft lighting"
+      - "delicate linework"
+      - "glowing particles"
+      - "night atmosphere"
+      - "lyrical"
+    avoid_tags:
+      - "photorealistic"
+      - "realistic photography"
+      - "harsh lighting"
+    evidence:
+      tested: false
+      best_variant_id: null
+      pm_score: null
+      notes: "pending A/B validation"
+    risk_flags:
+      legal_review_needed: false
+      multi_artist_drift_risk: true
+
+  # ── FULL_E02: Cyberpunk Rooftop ────────────────────────────────
+  - preset_id: cyberpunk_rooftop
+    zh_label: 赛博朋克雨夜独行
+    user_style_keywords: [赛博朋克, 雨夜, 霓虹, 剪影, 未来城市, 孤独]
+    intended_visual_effect: "moody cyberpunk illustration, dramatic neon backlight, strong silhouette, rainy futuristic atmosphere"
+    artist_tags:
+      primary: ["@wlop"]
+      secondary_candidates: ["@range_murata"]
+      max_artist_tags: 2
+    general_style_tags:
+      - "neon lighting"
+      - "dramatic backlight"
+      - "rainy atmosphere"
+      - "cyberpunk cityscape"
+      - "silhouette"
+      - "moody"
+    avoid_tags:
+      - "photorealistic"
+      - "realistic photography"
+      - "daylight"
+      - "bright"
+    evidence:
+      tested: false
+      best_variant_id: null
+      pm_score: null
+      notes: "pending A/B validation"
+    risk_flags:
+      legal_review_needed: false
+      multi_artist_drift_risk: true
+
+  # ── T03: Hatsune Miku Character ────────────────────────────────
+  - preset_id: hatsune_miku_character
+    zh_label: 初音未来角色
+    user_style_keywords: [初音未来, 虚拟歌姬, 动漫风格, 角色插画]
+    intended_visual_effect: "clean appealing anime character illustration, recognizable Hatsune Miku, vibrant but not garish"
+    artist_tags:
+      primary: ["@kantoku"]
+      secondary_candidates: ["@ask"]
+      max_artist_tags: 2
+    general_style_tags:
+      - "clean lines"
+      - "soft cel shading"
+      - "vibrant colors"
+      - "character focus"
+      - "simple background"
+    avoid_tags:
+      - "photorealistic"
+      - "realistic photography"
+      - "complex background"
+    evidence:
+      tested: false
+      best_variant_id: null
+      pm_score: null
+      notes: "pending A/B validation"
+    risk_flags:
+      legal_review_needed: false
+      multi_artist_drift_risk: false

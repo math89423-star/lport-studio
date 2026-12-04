@@ -1,0 +1,1269 @@
+{
+  "user_intent": "画一个二次元风格的女孩，在下雨的街道，打着伞行走。",
+  "checkpoint_profile": "vanilla_sdxl",
+  "stages": {
+    "1_intent_blueprint": {
+      "elapsed_s": 35.47,
+      "errors": [],
+      "safety_report": {
+        "face_guard": {
+          "status": "pass",
+          "issues": []
+        },
+        "blur_scope_guard": {
+          "status": "pass",
+          "issues": []
+        },
+        "story_risk": {
+          "status": "pass",
+          "terms": []
+        },
+        "sdxl_pollution_risk": {
+          "status": "fail",
+          "terms": [
+            "panoramic_narrative.en 命中 \\bblurred\\b",
+            "dimension_narratives.scene.en 命中 \\bblurred\\b",
+            "dimension_narratives.quality.en 命中 \\bblur\\b"
+          ]
+        }
+      },
+      "visual_blueprint_ir": {
+        "meta": {
+          "source_type": "intent",
+          "task_mode": "general",
+          "language": "zh",
+          "version": "1.1.0",
+          "created_at": "2026-05-30T15:26:53Z",
+          "producer_node": "intent_blueprint_node"
+        },
+        "panoramic_narrative": {
+          "cn": "在雨幕笼罩的都市街道上，一位二次元风格的少女正撑着一把深蓝色雨伞缓步前行。她有着柔顺的浅棕色长发，发梢被雨水轻柔打湿，垂落在肩头，蓝色眼眸清澈而坚定，目光望向远方，仿佛在思索着什么。她身着米白色针织开衫，内搭浅灰连衣裙，脚踩一双深棕色短靴，整体造型简约而温暖。街道两旁是欧式复古建筑，霓虹灯牌在雨水中晕染出朦胧光晕，地面倒映着伞面与行人身影，营造出静谧又略带忧郁的氛围。画面采用横构图，主体位于画面中央偏左，视线引导线从伞尖延伸至远方街角，构图平衡且富有叙事感。整体风格为日系二次元插画，线条干净柔和，色彩以冷暖对比为主，光影细腻，背景细节丰富但不喧宾夺主，画质为高精度，抗锯齿处理完美。",
+          "en": "On a rainy urban street, a girl in a 2D anime style walks slowly while holding a deep blue umbrella. She has soft, light brown long hair slightly dampened by rain, falling over her shoulders, and clear blue eyes with a determined gaze, looking toward the distance as if lost in thought. She wears a cream-colored knit cardigan over a light gray dress, paired with dark brown ankle boots, creating a simple yet warm aesthetic. The street is lined with European-style vintage buildings, neon signs blurred by rain, casting soft reflections on the wet pavement, evoking a quiet and slightly melancholic atmosphere. The composition is horizontal, with the subject positioned slightly left of center, and the visual guide line extends from the umbrella tip toward a distant street corner, creating a balanced and narrative-driven layout. The style is Japanese anime illustration, featuring clean, soft lines, cel shading, and a color palette with subtle warm-cool contrasts. Lighting is delicate, background details are rich but not overwhelming, and the image quality is high-definition with perfect anti-aliasing."
+        },
+        "dimension_narratives": {
+          "character": {
+            "cn": "少女为主体，位于画面中央偏左；无其他人物；无群体关系",
+            "en": "The girl is the main subject, positioned slightly left of center; no other characters present; no group dynamics."
+          },
+          "body": {
+            "cn": "身材匀称纤细，肤色白皙，浅棕色长发，蓝色眼眸，发梢微湿",
+            "en": "Slim and proportionate build, fair skin, light brown long hair, blue eyes, hair slightly dampened at ends."
+          },
+          "clothing": {
+            "cn": "米白色针织开衫，浅灰连衣裙，深棕色短靴，无明显配饰",
+            "en": "Cream-colored knit cardigan, light gray dress, dark brown ankle boots, no prominent accessories."
+          },
+          "pose": {
+            "cn": "缓步前行，一手持伞，一手自然垂落，身体微前倾，步伐轻盈",
+            "en": "Walking slowly, one hand holding the umbrella, the other naturally hanging, slight forward lean, light steps."
+          },
+          "expression": {
+            "cn": "神情专注，目光望向远方，嘴角微扬，带有一丝温柔的沉思",
+            "en": "Focused expression, gaze directed toward the distance, slight smile, conveying gentle contemplation."
+          },
+          "composition": {
+            "cn": "横构图，主体位于画面中央偏左，视线引导线从伞尖延伸至街角，背景留白适中，构图平衡",
+            "en": "Horizontal composition, subject slightly left of center, visual guide line extends from umbrella tip to street corner, moderate negative space, balanced layout."
+          },
+          "scene": {
+            "cn": "雨天都市街道，两侧为欧式复古建筑，地面湿滑反光，霓虹灯牌模糊，远处有街角和路灯",
+            "en": "Rainy urban street, flanked by European-style vintage buildings, wet reflective pavement, blurred neon signs, distant street corner and lampposts."
+          },
+          "lighting": {
+            "cn": "阴天散射光，伞面边缘有微弱高光，地面倒影增强氛围，整体色调偏冷暖交融",
+            "en": "Overcast diffused lighting, subtle highlights along umbrella edges, reflections on wet ground enhance mood, overall tone blends cool and warm hues."
+          },
+          "object": {
+            "cn": "深蓝色雨伞，复古路灯，建筑霓虹灯牌，地面水洼倒影",
+            "en": "Deep blue umbrella, vintage street lamps, building neon signs, puddle reflections on pavement."
+          },
+          "style": {
+            "cn": "日系二次元插画风格，干净线稿，柔和 cel 阴影，色彩饱和度适中，背景细节丰富",
+            "en": "Japanese anime illustration style, clean line art, soft cel shading, moderate color saturation, rich background details."
+          },
+          "quality": {
+            "cn": "高精度画质，背景细节清晰，抗锯齿处理完美，无模糊或锯齿边缘",
+            "en": "High-definition quality, clear background details, perfect anti-aliasing, no blur or jagged edges."
+          },
+          "custom": {
+            "cn": "",
+            "en": ""
+          }
+        },
+        "fact_card": null,
+        "provenance": {
+          "user_stated_fields": [
+            "character.subject_position",
+            "scene.type"
+          ],
+          "visual_observed_fields": [],
+          "inferred_fields": [
+            "body.eye_color",
+            "body.hair_color",
+            "clothing.shoes",
+            "clothing.skirt",
+            "clothing.top",
+            "composition.viewing_direction",
+            "expression.mood",
+            "lighting.mood",
+            "pose.hand_strategy",
+            "quality.antialiasing",
+            "scene.background_elements",
+            "style.color_palette",
+            "style.rendering"
+          ],
+          "defaulted_fields": [],
+          "low_confidence_fields": [
+            "pose.hand_strategy"
+          ]
+        },
+        "safety": {
+          "face_guard": {
+            "status": "pass",
+            "issues": []
+          },
+          "blur_scope_guard": {
+            "status": "pass",
+            "issues": []
+          },
+          "story_risk": {
+            "status": "pass",
+            "terms": []
+          },
+          "sdxl_pollution_risk": {
+            "status": "fail",
+            "terms": [
+              "panoramic_narrative.en 命中 \\bblurred\\b",
+              "dimension_narratives.scene.en 命中 \\bblurred\\b",
+              "dimension_narratives.quality.en 命中 \\bblur\\b"
+            ]
+          }
+        },
+        "model_targets": {
+          "cloud": null,
+          "flux": null,
+          "sdxl": null
+        }
+      }
+    },
+    "2_sanitizer": {
+      "elapsed_s": 0.005,
+      "sanitizer_report": {
+        "rules_run": [
+          "sdxl_pollution"
+        ],
+        "total_actions": 3,
+        "actions": [
+          {
+            "rule": "sdxl_pollution",
+            "target": "panoramic_narrative.en",
+            "removed": [
+              "blur"
+            ],
+            "reason": "SDXL 污染词：提示词可能产出低质量结果"
+          },
+          {
+            "rule": "sdxl_pollution",
+            "target": "dimension_narratives.scene.en",
+            "removed": [
+              "blur"
+            ],
+            "reason": "SDXL 污染词：提示词可能产出低质量结果"
+          },
+          {
+            "rule": "sdxl_pollution",
+            "target": "dimension_narratives.quality.en",
+            "removed": [
+              "blur"
+            ],
+            "reason": "SDXL 污染词：提示词可能产出低质量结果"
+          }
+        ]
+      }
+    },
+    "3_critic": {
+      "elapsed_s": 50.4,
+      "status": "ok_with_schema_warnings",
+      "critic_report": {
+        "summary": {
+          "total_issues": 0,
+          "spatial_logic": 0,
+          "anatomy": 0,
+          "context": 0,
+          "vocab_elevation": 0
+        },
+        "issues": [],
+        "vocab_elevations": [],
+        "errors": [
+          "Pydantic schema 校验失败: 1 validation error for VisualBlueprintIR\nmeta.version\n  Input should be '1.0.0' [type=literal_error, input_value='1.1.0', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/literal_error"
+        ]
+      }
+    },
+    "4_tag_retrieve_review": {
+      "elapsed_s": 42.77,
+      "tag_review_ir_status": "llm_failed",
+      "accept_count": 40,
+      "wrong_count": 0,
+      "unknown_count": 0,
+      "miss_count": 0,
+      "tag_review": {
+        "schema_version": "2.0.0",
+        "source_blueprint_ref": "intent_blueprint_node/1.1.0",
+        "tag_review_ir_status": "llm_failed",
+        "accept_tags": [
+          {
+            "tag": "cardigan",
+            "zh_gloss": "针织开衫",
+            "category": "clothing",
+            "subcategory": "outerwear",
+            "source_dimension": "clothing",
+            "matched_evidence": "针织开衫",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 2.094,
+            "note": ""
+          },
+          {
+            "tag": "smile",
+            "zh_gloss": "微笑",
+            "category": "expression",
+            "subcategory": "mouth",
+            "source_dimension": "expression",
+            "matched_evidence": "smile",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 2.08,
+            "note": ""
+          },
+          {
+            "tag": "umbrella",
+            "zh_gloss": "雨伞",
+            "category": "object",
+            "subcategory": "prop",
+            "source_dimension": "object",
+            "matched_evidence": "雨伞",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 2.078,
+            "note": ""
+          },
+          {
+            "tag": "long_hair",
+            "zh_gloss": "长发",
+            "category": "body",
+            "subcategory": "hair_length",
+            "source_dimension": "body",
+            "matched_evidence": "长发",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.91,
+            "note": ""
+          },
+          {
+            "tag": "building",
+            "zh_gloss": "建筑",
+            "category": "scene",
+            "subcategory": "setting_detail",
+            "source_dimension": "scene",
+            "matched_evidence": "建筑",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.891,
+            "note": ""
+          },
+          {
+            "tag": "dress",
+            "zh_gloss": "连衣裙",
+            "category": "clothing",
+            "subcategory": "dress",
+            "source_dimension": "clothing",
+            "matched_evidence": "连衣裙",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.889,
+            "note": ""
+          },
+          {
+            "tag": "lamppost",
+            "zh_gloss": "路灯",
+            "category": "scene",
+            "subcategory": "background",
+            "source_dimension": "scene",
+            "matched_evidence": "路灯",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.888,
+            "note": ""
+          },
+          {
+            "tag": "architecture",
+            "zh_gloss": "建筑",
+            "category": "scene",
+            "subcategory": "setting_detail",
+            "source_dimension": "scene",
+            "matched_evidence": "建筑",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.882,
+            "note": ""
+          },
+          {
+            "tag": "reflection",
+            "zh_gloss": "倒影",
+            "category": "lighting",
+            "subcategory": "light_effect",
+            "source_dimension": "lighting",
+            "matched_evidence": "倒影",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "exact",
+            "retrieval_score": 1.837,
+            "note": ""
+          },
+          {
+            "tag": "blurry",
+            "zh_gloss": "模糊",
+            "category": "quality",
+            "subcategory": "quality_defect",
+            "source_dimension": "quality",
+            "matched_evidence": "模糊",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.826,
+            "note": ""
+          },
+          {
+            "tag": "lineart",
+            "zh_gloss": "线稿",
+            "category": "style",
+            "subcategory": "rendering",
+            "source_dimension": "style",
+            "matched_evidence": "线稿",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.798,
+            "note": ""
+          },
+          {
+            "tag": "tree",
+            "zh_gloss": "树木",
+            "category": "object",
+            "subcategory": "nature_element",
+            "source_dimension": "object",
+            "matched_evidence": "tree",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.785,
+            "note": ""
+          },
+          {
+            "tag": "lamp",
+            "zh_gloss": "灯具",
+            "category": "object",
+            "subcategory": "prop",
+            "source_dimension": "object",
+            "matched_evidence": "lamp",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.757,
+            "note": ""
+          },
+          {
+            "tag": "sign",
+            "zh_gloss": "标牌",
+            "category": "object",
+            "subcategory": "prop",
+            "source_dimension": "object",
+            "matched_evidence": "sign",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.752,
+            "note": ""
+          },
+          {
+            "tag": "open_cardigan",
+            "zh_gloss": "敞开的开衫",
+            "category": "clothing",
+            "subcategory": "clothing_state",
+            "source_dimension": "clothing",
+            "matched_evidence": "针织开衫",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.589,
+            "note": ""
+          },
+          {
+            "tag": "open_shirt",
+            "zh_gloss": "敞开的衬衫",
+            "category": "clothing",
+            "subcategory": "clothing_state",
+            "source_dimension": "clothing",
+            "matched_evidence": "针织开衫",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.569,
+            "note": ""
+          },
+          {
+            "tag": "1girl",
+            "zh_gloss": "1名女孩",
+            "category": "character",
+            "subcategory": "subject_count",
+            "source_dimension": "character",
+            "matched_evidence": "少女",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 1.165,
+            "note": ""
+          },
+          {
+            "tag": "walking",
+            "zh_gloss": "行走",
+            "category": "pose",
+            "subcategory": "action",
+            "source_dimension": "pose",
+            "matched_evidence": "步伐",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 0.774,
+            "note": ""
+          },
+          {
+            "tag": "holding",
+            "zh_gloss": "拿着",
+            "category": "pose",
+            "subcategory": "action",
+            "source_dimension": "pose",
+            "matched_evidence": "手持",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "hybrid",
+            "retrieval_score": 0.55,
+            "note": ""
+          },
+          {
+            "tag": "brown_cardigan",
+            "zh_gloss": "棕色开衫",
+            "category": "clothing",
+            "subcategory": "outerwear",
+            "source_dimension": "clothing",
+            "matched_evidence": "cardigan",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.789,
+            "note": ""
+          },
+          {
+            "tag": "pink_cardigan",
+            "zh_gloss": "粉色开衫",
+            "category": "clothing",
+            "subcategory": "outerwear",
+            "source_dimension": "clothing",
+            "matched_evidence": "cardigan",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.786,
+            "note": ""
+          },
+          {
+            "tag": "highres",
+            "zh_gloss": "高分辨率",
+            "category": "quality",
+            "subcategory": "quality_booster",
+            "source_dimension": "quality",
+            "matched_evidence": "高精度",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.762,
+            "note": ""
+          },
+          {
+            "tag": "white_skin",
+            "zh_gloss": "白皮肤",
+            "category": "body",
+            "subcategory": "skin",
+            "source_dimension": "body",
+            "matched_evidence": "肤色",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.74,
+            "note": ""
+          },
+          {
+            "tag": "leaning_forward",
+            "zh_gloss": "身体前倾",
+            "category": "pose",
+            "subcategory": "body_pose",
+            "source_dimension": "pose",
+            "matched_evidence": "前行",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.729,
+            "note": ""
+          },
+          {
+            "tag": "long_braid",
+            "zh_gloss": "长辫子",
+            "category": "body",
+            "subcategory": "hair_style",
+            "source_dimension": "body",
+            "matched_evidence": "长发",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.712,
+            "note": ""
+          },
+          {
+            "tag": "light_smile",
+            "zh_gloss": "浅笑",
+            "category": "expression",
+            "subcategory": "emotion",
+            "source_dimension": "expression",
+            "matched_evidence": "smile",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.694,
+            "note": ""
+          },
+          {
+            "tag": "green_eyes",
+            "zh_gloss": "绿色眼睛",
+            "category": "body",
+            "subcategory": "eye_color",
+            "source_dimension": "body",
+            "matched_evidence": "blue eyes",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.692,
+            "note": ""
+          },
+          {
+            "tag": "seductive_smile",
+            "zh_gloss": "诱惑的微笑",
+            "category": "expression",
+            "subcategory": "mouth",
+            "source_dimension": "expression",
+            "matched_evidence": "smile",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.682,
+            "note": ""
+          },
+          {
+            "tag": "brown_hair",
+            "zh_gloss": "棕色头发",
+            "category": "body",
+            "subcategory": "hair_color",
+            "source_dimension": "body",
+            "matched_evidence": "浅棕色",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.645,
+            "note": ""
+          },
+          {
+            "tag": "grey_skin",
+            "zh_gloss": "灰色皮肤",
+            "category": "body",
+            "subcategory": "skin",
+            "source_dimension": "body",
+            "matched_evidence": "肤色",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.635,
+            "note": ""
+          },
+          {
+            "tag": "long_sidelocks",
+            "zh_gloss": "长侧发",
+            "category": "body",
+            "subcategory": "hair_style",
+            "source_dimension": "body",
+            "matched_evidence": "长发",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.614,
+            "note": ""
+          },
+          {
+            "tag": "shadow",
+            "zh_gloss": "影子",
+            "category": "lighting",
+            "subcategory": "shadow",
+            "source_dimension": "lighting",
+            "matched_evidence": "倒影",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.588,
+            "note": ""
+          },
+          {
+            "tag": "pastel_colors",
+            "zh_gloss": "柔和的颜色",
+            "category": "style",
+            "subcategory": "color_palette",
+            "source_dimension": "style",
+            "matched_evidence": "柔和",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.557,
+            "note": ""
+          },
+          {
+            "tag": "parted_lips",
+            "zh_gloss": "嘴唇微张",
+            "category": "expression",
+            "subcategory": "mouth",
+            "source_dimension": "expression",
+            "matched_evidence": "嘴角",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.54,
+            "note": ""
+          },
+          {
+            "tag": "1other",
+            "zh_gloss": "1名其他主体",
+            "category": "character",
+            "subcategory": "subject_count",
+            "source_dimension": "character",
+            "matched_evidence": "主体",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.527,
+            "note": ""
+          },
+          {
+            "tag": "eating",
+            "zh_gloss": "吃饭",
+            "category": "pose",
+            "subcategory": "action",
+            "source_dimension": "panoramic",
+            "matched_evidence": "eating",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 2.116,
+            "note": ""
+          },
+          {
+            "tag": "falling",
+            "zh_gloss": "坠落",
+            "category": "pose",
+            "subcategory": "action",
+            "source_dimension": "panoramic",
+            "matched_evidence": "falling",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 2.096,
+            "note": ""
+          },
+          {
+            "tag": "boots",
+            "zh_gloss": "靴子",
+            "category": "clothing",
+            "subcategory": "footwear",
+            "source_dimension": "panoramic",
+            "matched_evidence": "boots",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 1.814,
+            "note": ""
+          },
+          {
+            "tag": "mini_person",
+            "zh_gloss": "微型人物",
+            "category": "character",
+            "subcategory": "species",
+            "source_dimension": "character",
+            "matched_evidence": "人物",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.356,
+            "note": ""
+          },
+          {
+            "tag": "2others",
+            "zh_gloss": "2名其他主体",
+            "category": "character",
+            "subcategory": "subject_count",
+            "source_dimension": "character",
+            "matched_evidence": "主体",
+            "polarity": "positive",
+            "confidence": "raw",
+            "is_canonical": true,
+            "canonical_source": "local_glossary",
+            "retrieval_method": "vector",
+            "retrieval_score": 0.348,
+            "note": ""
+          }
+        ],
+        "wrong_tags": [],
+        "unknown_tags": [],
+        "miss_tags": [],
+        "passthrough": {
+          "text_elements": [],
+          "selected_loras_hint": null,
+          "face_descriptors": {},
+          "face_guard_status": {
+            "status": "pass",
+            "issues": []
+          },
+          "provenance_summary": {
+            "user_stated_fields": [
+              "character.subject_position",
+              "scene.type"
+            ],
+            "visual_observed_fields": [],
+            "inferred_fields": [
+              "body.eye_color",
+              "body.hair_color",
+              "clothing.shoes",
+              "clothing.skirt",
+              "clothing.top",
+              "composition.viewing_direction",
+              "expression.mood",
+              "lighting.mood",
+              "pose.hand_strategy",
+              "quality.antialiasing",
+              "scene.background_elements",
+              "style.color_palette",
+              "style.rendering"
+            ],
+            "defaulted_fields": [],
+            "low_confidence_fields": [
+              "pose.hand_strategy"
+            ]
+          },
+          "panoramic_narrative": {
+            "cn": "在雨幕笼罩的都市街道上，一位二次元风格的少女正撑着一把深蓝色雨伞缓步前行。她有着柔顺的浅棕色长发，发梢被雨水轻柔打湿，垂落在肩头，蓝色眼眸清澈而坚定，目光望向远方，仿佛在思索着什么。她身着米白色针织开衫，内搭浅灰连衣裙，脚踩一双深棕色短靴，整体造型简约而温暖。街道两旁是欧式复古建筑，霓虹灯牌在雨水中晕染出朦胧光晕，地面倒映着伞面与行人身影，营造出静谧又略带忧郁的氛围。画面采用横构图，主体位于画面中央偏左，视线引导线从伞尖延伸至远方街角，构图平衡且富有叙事感。整体风格为日系二次元插画，线条干净柔和，色彩以冷暖对比为主，光影细腻，背景细节丰富但不喧宾夺主，画质为高精度，抗锯齿处理完美。",
+            "en": "On a rainy urban street, a girl in a 2D anime style walks slowly while holding a deep blue umbrella. She has soft, light brown long hair slightly dampened by rain, falling over her shoulders, and clear blue eyes with a determined gaze, looking toward the distance as if lost in thought. She wears a cream-colored knit cardigan over a light gray dress, paired with dark brown ankle boots, creating a simple yet warm aesthetic. The street is lined with European-style vintage buildings, neon signs red by rain, casting soft reflections on the wet pavement, evoking a quiet and slightly melancholic atmosphere. The composition is horizontal, with the subject positioned slightly left of center, and the visual guide line extends from the umbrella tip toward a distant street corner, creating a balanced and narrative-driven layout. The style is Japanese anime illustration, featuring clean, soft lines, cel shading, and a color palette with subtle warm-cool contrasts. Lighting is delicate, background details are rich but not overwhelming, and the image quality is high-definition with perfect anti-aliasing"
+          }
+        },
+        "raw_tag_fallback": "cardigan, smile, umbrella, long_hair, building, dress, lamppost, architecture, reflection, blurry, lineart, tree, lamp, sign, open_cardigan, open_shirt, 1girl, walking, holding, brown_cardigan, pink_cardigan, highres, white_skin, leaning_forward, long_braid, light_smile, green_eyes, seductive_smile, brown_hair, grey_skin",
+        "_tag_review_ir_prompt_trace": {}
+      }
+    },
+    "5_prompt_assemble": {
+      "elapsed_s": 10.55,
+      "safety_report": {
+        "source": "PromptAssemble",
+        "status": "ok",
+        "checkpoint_profile": "vanilla_sdxl",
+        "profile_selection_mode": "unknown_or_default",
+        "profile_selection_warning": true,
+        "protected_noncanonical_tokens": [],
+        "profile_protected_tokens": [],
+        "profile_injected_tokens": [],
+        "user_supplied_profile_tokens": [],
+        "llm_supplied_profile_tokens": [],
+        "requires_explicit_intent_tokens": [],
+        "ambiguous_semantic_tokens": [],
+        "user_override_tokens": [],
+        "force_include_tokens": [],
+        "external_canonical_tokens": [],
+        "verification_unavailable_tokens": [],
+        "canonical_blocks": [],
+        "destructive_removed_tokens": [],
+        "action": "allow",
+        "message": "",
+        "prompt_assemble_input_compaction": {
+          "sent_accept_tags": [
+            {
+              "tag": "1girl",
+              "category": "character",
+              "source_dimension": "character",
+              "confidence": "raw"
+            },
+            {
+              "tag": "1other",
+              "category": "character",
+              "source_dimension": "character",
+              "confidence": "raw"
+            },
+            {
+              "tag": "2others",
+              "category": "character",
+              "source_dimension": "character",
+              "confidence": "raw"
+            },
+            {
+              "tag": "cardigan",
+              "category": "clothing",
+              "source_dimension": "clothing",
+              "confidence": "raw"
+            },
+            {
+              "tag": "umbrella",
+              "category": "object",
+              "source_dimension": "object",
+              "confidence": "raw"
+            },
+            {
+              "tag": "long_hair",
+              "category": "body",
+              "source_dimension": "body",
+              "confidence": "raw"
+            },
+            {
+              "tag": "dress",
+              "category": "clothing",
+              "source_dimension": "clothing",
+              "confidence": "raw"
+            },
+            {
+              "tag": "tree",
+              "category": "object",
+              "source_dimension": "object",
+              "confidence": "raw"
+            },
+            {
+              "tag": "lamp",
+              "category": "object",
+              "source_dimension": "object",
+              "confidence": "raw"
+            },
+            {
+              "tag": "sign",
+              "category": "object",
+              "source_dimension": "object",
+              "confidence": "raw"
+            },
+            {
+              "tag": "open_cardigan",
+              "category": "clothing",
+              "source_dimension": "clothing",
+              "confidence": "raw"
+            },
+            {
+              "tag": "open_shirt",
+              "category": "clothing",
+              "source_dimension": "clothing",
+              "confidence": "raw"
+            },
+            {
+              "tag": "brown_cardigan",
+              "category": "clothing",
+              "source_dimension": "clothing",
+              "confidence": "raw"
+            },
+            {
+              "tag": "pink_cardigan",
+              "category": "clothing",
+              "source_dimension": "clothing",
+              "confidence": "raw"
+            },
+            {
+              "tag": "white_skin",
+              "category": "body",
+              "source_dimension": "body",
+              "confidence": "raw"
+            },
+            {
+              "tag": "long_braid",
+              "category": "body",
+              "source_dimension": "body",
+              "confidence": "raw"
+            },
+            {
+              "tag": "green_eyes",
+              "category": "body",
+              "source_dimension": "body",
+              "confidence": "raw"
+            },
+            {
+              "tag": "brown_hair",
+              "category": "body",
+              "source_dimension": "body",
+              "confidence": "raw"
+            }
+          ],
+          "deferred_accept_tags": [
+            {
+              "tag": "grey_skin",
+              "category": "body",
+              "source_dimension": "body",
+              "confidence": "raw"
+            },
+            {
+              "tag": "long_sidelocks",
+              "category": "body",
+              "source_dimension": "body",
+              "confidence": "raw"
+            },
+            {
+              "tag": "boots",
+              "category": "clothing",
+              "source_dimension": "panoramic",
+              "confidence": "raw"
+            },
+            {
+              "tag": "mini_person",
+              "category": "character",
+              "source_dimension": "character",
+              "confidence": "raw"
+            },
+            {
+              "tag": "smile",
+              "category": "expression",
+              "source_dimension": "expression",
+              "confidence": "raw"
+            },
+            {
+              "tag": "walking",
+              "category": "pose",
+              "source_dimension": "pose",
+              "confidence": "raw"
+            },
+            {
+              "tag": "holding",
+              "category": "pose",
+              "source_dimension": "pose",
+              "confidence": "raw"
+            },
+            {
+              "tag": "leaning_forward",
+              "category": "pose",
+              "source_dimension": "pose",
+              "confidence": "raw"
+            },
+            {
+              "tag": "light_smile",
+              "category": "expression",
+              "source_dimension": "expression",
+              "confidence": "raw"
+            },
+            {
+              "tag": "seductive_smile",
+              "category": "expression",
+              "source_dimension": "expression",
+              "confidence": "raw"
+            },
+            {
+              "tag": "parted_lips",
+              "category": "expression",
+              "source_dimension": "expression",
+              "confidence": "raw"
+            },
+            {
+              "tag": "eating",
+              "category": "pose",
+              "source_dimension": "panoramic",
+              "confidence": "raw"
+            },
+            {
+              "tag": "falling",
+              "category": "pose",
+              "source_dimension": "panoramic",
+              "confidence": "raw"
+            },
+            {
+              "tag": "building",
+              "category": "scene",
+              "source_dimension": "scene",
+              "confidence": "raw"
+            },
+            {
+              "tag": "lamppost",
+              "category": "scene",
+              "source_dimension": "scene",
+              "confidence": "raw"
+            },
+            {
+              "tag": "architecture",
+              "category": "scene",
+              "source_dimension": "scene",
+              "confidence": "raw"
+            },
+            {
+              "tag": "reflection",
+              "category": "lighting",
+              "source_dimension": "lighting",
+              "confidence": "raw"
+            },
+            {
+              "tag": "lineart",
+              "category": "style",
+              "source_dimension": "style",
+              "confidence": "raw"
+            },
+            {
+              "tag": "shadow",
+              "category": "lighting",
+              "source_dimension": "lighting",
+              "confidence": "raw"
+            },
+            {
+              "tag": "pastel_colors",
+              "category": "style",
+              "source_dimension": "style",
+              "confidence": "raw"
+            },
+            {
+              "tag": "blurry",
+              "category": "quality",
+              "source_dimension": "quality",
+              "confidence": "raw"
+            },
+            {
+              "tag": "highres",
+              "category": "quality",
+              "source_dimension": "quality",
+              "confidence": "raw"
+            }
+          ],
+          "sent_miss_items": [],
+          "deferred_miss_items": [],
+          "original_accept_count": 40,
+          "sent_accept_count": 18,
+          "deferred_accept_count": 22,
+          "original_miss_count": 0,
+          "sent_miss_count": 0,
+          "deferred_miss_count": 0,
+          "estimated_prompt_tokens_before": 3223,
+          "estimated_prompt_tokens_after": 430
+        },
+        "tag_review_ir_status": "llm_failed",
+        "exclude_from_ab_normal_pool": true,
+        "_prompt_assemble_trace": {
+          "system_prompt_name": "prompt_assemble.lite.en.md",
+          "system_prompt_version": "phase2_5b_prompt_contract_v1",
+          "prompt_tier": "lite",
+          "prompt_language": "en",
+          "checkpoint_profile_in_prompt": true,
+          "profile_context_in_prompt": true,
+          "profile_token_policy_in_prompt": true,
+          "raw_json_prohibition_in_prompt": true,
+          "post_processing_notice_in_prompt": true
+        },
+        "constraint_violations": [],
+        "renderer_trace": {
+          "profile_quality_block": [
+            "masterpiece",
+            "best quality"
+          ],
+          "profile_structure_block": [
+            "anatomically correct",
+            "correct anatomy",
+            "natural hands"
+          ],
+          "explicit_profile_control_block": [],
+          "subject_block": [
+            "1girl"
+          ],
+          "semantic_tag_block": [
+            "long_hair",
+            "brown_hair",
+            "green_eyes",
+            "white_skin",
+            "dress",
+            "cardigan",
+            "open_cardigan",
+            "brown_cardigan",
+            "umbrella",
+            "sign",
+            "lamp",
+            "tree"
+          ],
+          "composition_style_block": [],
+          "user_force_include_tail": [],
+          "resolution_quality_tail": [],
+          "deduplicated_tokens": []
+        },
+        "negative_renderer_trace": {
+          "anti_collapse_baseline": [
+            "lowres",
+            "bad anatomy",
+            "bad hands",
+            "bad fingers",
+            "missing fingers",
+            "extra fingers",
+            "extra digits",
+            "fewer digits",
+            "mutated hands",
+            "deformed hands",
+            "poorly drawn hands",
+            "bad proportions",
+            "deformed",
+            "mutated",
+            "malformed limbs",
+            "extra limbs",
+            "missing limbs",
+            "blurry",
+            "jpeg artifacts",
+            "watermark",
+            "signature",
+            "text"
+          ],
+          "llm_negative_tokens_raw": [],
+          "llm_negative_tokens_limited": [],
+          "user_negative_edits": [],
+          "embedding_negative_triggers": [],
+          "trimmed_llm_negative_tokens": [],
+          "trimmed_repetition_tokens": [],
+          "deduplicated_negative_tokens": [],
+          "repetition_guard_applied": false,
+          "baseline_exempt_from_short_cap": true,
+          "baseline_was_trimmed": false,
+          "baseline_token_count": 22,
+          "llm_negative_token_count": 0,
+          "embedding_negative_count": 0,
+          "final_negative_tokens": [
+            "lowres",
+            "bad anatomy",
+            "bad hands",
+            "bad fingers",
+            "missing fingers",
+            "extra fingers",
+            "extra digits",
+            "fewer digits",
+            "mutated hands",
+            "deformed hands",
+            "poorly drawn hands",
+            "bad proportions",
+            "deformed",
+            "mutated",
+            "malformed limbs",
+            "extra limbs",
+            "missing limbs",
+            "blurry",
+            "jpeg artifacts",
+            "watermark",
+            "signature",
+            "text"
+          ],
+          "final_negative_token_count": 22,
+          "final_negative_char_count": 287,
+          "max_llm_negative_tokens": 40,
+          "max_llm_negative_chars": 600,
+          "negative_profile": "vanilla_sdxl",
+          "anti_collapse_baseline_applied": true
+        },
+        "subject_count_conflicts": [],
+        "resolved_count_tags": [],
+        "potential_count_conflicts": []
+      },
+      "positive_text_g": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, 1girl, long_hair, brown_hair, green_eyes, white_skin, dress, cardigan, open_cardigan, brown_cardigan, umbrella, sign, lamp, tree",
+      "positive_text_l": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, 1girl, long_hair, brown_hair, green_eyes, white_skin, dress, cardigan, open_cardigan, brown_cardigan, umbrella, sign, lamp, tree",
+      "negative_text_g": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text",
+      "negative_text_l": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text"
+    }
+  },
+  "total_elapsed_s": 139.19462656974792,
+  "final_positive_prompt": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, 1girl, long_hair, brown_hair, green_eyes, white_skin, dress, cardigan, open_cardigan, brown_cardigan, umbrella, sign, lamp, tree",
+  "final_negative_prompt": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text"
+}

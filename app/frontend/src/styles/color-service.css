@@ -1,0 +1,219 @@
+/**
+ * Color Service — Layer 3 语义 Token
+ *
+ * 组件引用这一层的 CSS 变量，不直接引用 design-tokens.css 的底层色值。
+ * Layer 2 (design-tokens.css) 改色板 → Layer 3 自动跟随。
+ * 新增加主题配色方案 → 只需在 design-tokens.css 加 [data-theme="X"] 块。
+ *
+ * 分层关系:
+ *   Layer 1: 基础色板    → primary/gray/success/warning/error (design-tokens.css)
+ *   Layer 2: 双主题 Token → 按 data-theme 切换的原始色值 (design-tokens.css)
+ *   Layer 3: 语义 Token   → 组件直接消费 (本文件)
+ */
+
+/* ============================================================
+   Surface — 表面/背景
+   ============================================================ */
+:root {
+  --color-surface-app: var(--color-bg-app);
+  --color-surface-shell: var(--color-bg-shell);
+  --color-surface-canvas: var(--color-bg-canvas);
+  --color-surface-card: var(--color-bg-panel);
+  --color-surface-card-hover: var(--color-bg-input-hover);
+  --color-surface-card-alt: var(--color-bg-panel-soft);
+  --color-surface-input: var(--color-bg-input);
+  --color-surface-input-hover: var(--color-bg-input-hover);
+  --color-surface-overlay: var(--color-bg-overlay);
+  --color-surface-glass: var(--color-bg-glass);
+  --color-surface-muted: var(--color-bg-muted);
+}
+
+/* ============================================================
+   Node — 管线节点
+   ============================================================ */
+:root {
+  --color-node-bg: var(--color-bg-panel);
+  --color-node-header: var(--color-bg-panel-soft);
+  --color-node-border: var(--color-border-subtle);
+  --color-node-border-hover: var(--color-primary-border);
+  --color-node-selected: var(--color-primary-soft);
+  --color-node-selected-border: var(--color-primary-400);
+  --color-node-running: rgba(59, 130, 246, 0.15);
+  --color-node-running-border: #3b82f6;
+  --color-node-success: rgba(34, 197, 94, 0.15);
+  --color-node-success-border: #22c55e;
+  --color-node-error: rgba(239, 68, 68, 0.15);
+  --color-node-error-border: #ef4444;
+  --color-node-skipped-border: #71717a;
+  --color-node-param-schema-bg: rgba(20, 184, 166, 0.08);
+  --color-node-param-schema-border: rgba(20, 184, 166, 0.25);
+  --color-node-cloud-bg: rgba(99, 102, 241, 0.04);
+  --color-node-cloud-border: rgba(99, 102, 241, 0.2);
+}
+
+/* ============================================================
+   Text — 文字
+   ============================================================ */
+:root {
+  --color-text-heading: var(--color-text-primary);
+  --color-text-body: var(--color-text-secondary);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-placeholder: var(--color-text-placeholder);
+  --color-text-link: var(--color-primary-300);   /* primary-300 = #5eead4, ≥4.5:1 on #0a0c0c */
+  --color-text-inverse: var(--color-text-inverse);
+  --color-text-on-brand: #0a0c0c;
+}
+
+/* ============================================================
+   Border — 边框
+   ============================================================ */
+:root {
+  --color-border-card: var(--color-border-subtle);
+  --color-border-input: var(--color-border-default);
+  --color-border-focus: var(--color-primary-400);
+  --color-border-divider: var(--color-border-secondary);
+}
+
+/* ============================================================
+   Interaction — 交互状态
+   ============================================================ */
+:root {
+  --color-interact-hover: rgba(255, 255, 255, 0.05);
+  --color-interact-active: rgba(255, 255, 255, 0.08);
+  --color-interact-focus-ring: var(--color-primary-soft);
+}
+
+/* ============================================================
+   Brand / Status — 品牌色 / 状态色
+   ============================================================ */
+:root {
+  --color-brand-primary: var(--color-primary-500);
+  --color-brand-primary-hover: var(--color-primary-400);
+  --color-brand-primary-soft: var(--color-primary-soft);
+  --color-brand-secondary: var(--color-secondary-500);
+  --color-brand-secondary-hover: var(--color-secondary-400);
+  --color-status-success: var(--color-success-500);
+  --color-status-success-soft: rgba(16, 185, 129, 0.12);
+  --color-status-warning: var(--color-warning-500);
+  --color-status-warning-soft: rgba(245, 158, 11, 0.12);
+  --color-status-error: var(--color-error-500);
+  --color-status-error-soft: rgba(239, 68, 68, 0.12);
+  --color-status-info: #3b82f6;
+  --color-status-info-soft: rgba(59, 130, 246, 0.12);
+  --color-status-purple: #a78bfa;
+  --color-status-purple-soft: rgba(167, 139, 250, 0.12);
+  --color-status-purple-border: rgba(167, 139, 250, 0.25);
+  --color-status-success-border: rgba(16, 185, 129, 0.25);
+  --color-status-error-border: rgba(239, 68, 68, 0.3);
+  --color-status-warning-border: rgba(245, 158, 11, 0.25);
+  --color-status-info-border: rgba(59, 130, 246, 0.25);
+}
+
+/* ============================================================
+   Widget — 控件专用
+   ============================================================ */
+:root {
+  --color-widget-toggle-off-track: rgba(255, 255, 255, 0.12);
+  --color-widget-toggle-off-thumb: #71717a;
+  --color-widget-toggle-on-track: rgba(20, 184, 166, 0.25);
+  --color-widget-toggle-on-thumb: var(--color-primary-500);
+  --color-widget-scrollbar-thumb: rgba(20, 184, 166, 0.2);
+  --color-widget-scrollbar-thumb-hover: rgba(20, 184, 166, 0.35);
+
+  /* Boolean Switch */
+  --boolean-switch-off-bg: #334155;
+  --boolean-switch-off-border: #475569;
+  --boolean-switch-on-bg: #10b981;
+  --boolean-switch-on-border: #34d399;
+  --boolean-switch-knob-bg: #f8fafc;
+  --boolean-switch-knob-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+  --boolean-switch-focus: rgba(52, 211, 153, 0.28);
+}
+
+/* ============================================================
+   Light Theme — 语义 Token 覆盖
+   ============================================================ */
+[data-theme="light"] {
+  /* Surface */
+  --color-surface-card: var(--color-bg-panel);
+  --color-surface-card-hover: var(--color-bg-input-hover);
+  --color-surface-input: var(--color-bg-input);
+  --color-surface-input-hover: var(--color-bg-input-hover);
+
+  /* Node */
+  --color-node-bg: #ffffff;
+  --color-node-header: #f8fafc;
+  --color-node-border: #e2e8f0;
+  --color-node-border-hover: #cbd5e1;
+  --color-node-selected: rgba(99, 102, 241, 0.08);
+  --color-node-selected-border: #6366f1;
+  --color-node-running: rgba(59, 130, 246, 0.08);
+  --color-node-running-border: #3b82f6;
+  --color-node-success: rgba(34, 197, 94, 0.08);
+  --color-node-success-border: #22c55e;
+  --color-node-error: rgba(239, 68, 68, 0.08);
+  --color-node-error-border: #ef4444;
+  --color-node-skipped-border: #cbd5e1;
+  --color-node-param-schema-bg: rgba(16, 185, 129, 0.06);
+  --color-node-param-schema-border: rgba(16, 185, 129, 0.2);
+  --color-node-cloud-bg: rgba(99, 102, 241, 0.04);
+  --color-node-cloud-border: rgba(99, 102, 241, 0.2);
+
+  /* Text */
+  --color-text-heading: var(--color-text-primary);
+  --color-text-body: var(--color-text-secondary);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-placeholder: var(--color-text-placeholder);
+  --color-text-link: var(--color-primary-600);
+  --color-text-on-brand: #ffffff;
+
+  /* Border */
+  --color-border-card: #e2e8f0;
+  --color-border-input: #cbd5e1;
+  --color-border-focus: var(--color-primary-500);
+  --color-border-divider: #f1f5f9;
+
+  /* Interaction */
+  --color-interact-hover: rgba(0, 0, 0, 0.04);
+  --color-interact-active: rgba(0, 0, 0, 0.08);
+  --color-interact-focus-ring: rgba(99, 102, 241, 0.12);
+
+  /* Brand / Status */
+  --color-brand-primary: var(--color-primary-600);
+  --color-brand-primary-hover: var(--color-primary-500);
+  --color-brand-primary-soft: rgba(99, 102, 241, 0.08);
+  --color-brand-secondary: var(--color-secondary-600);
+  --color-brand-secondary-hover: var(--color-secondary-500);
+  --color-status-success: #16a34a;
+  --color-status-success-soft: rgba(34, 197, 94, 0.08);
+  --color-status-warning: #b45309;
+  --color-status-warning-soft: rgba(245, 158, 11, 0.08);
+  --color-status-error: #dc2626;
+  --color-status-error-soft: rgba(239, 68, 68, 0.08);
+  --color-status-info: #2563eb;
+  --color-status-info-soft: rgba(59, 130, 246, 0.08);
+  --color-status-purple: #7c3aed;
+  --color-status-purple-soft: rgba(167, 139, 250, 0.08);
+  --color-status-purple-border: rgba(167, 139, 250, 0.2);
+  --color-status-success-border: rgba(16, 185, 129, 0.2);
+  --color-status-error-border: rgba(239, 68, 68, 0.2);
+  --color-status-warning-border: rgba(245, 158, 11, 0.2);
+  --color-status-info-border: rgba(59, 130, 246, 0.2);
+
+  /* Widget */
+  --color-widget-toggle-off-track: #c4c4c6;
+  --color-widget-toggle-off-thumb: #ffffff;
+  --color-widget-toggle-on-track: rgba(16, 185, 129, 0.25);
+  --color-widget-toggle-on-thumb: #10b981;
+  --color-widget-scrollbar-thumb: rgba(99, 102, 241, 0.2);
+  --color-widget-scrollbar-thumb-hover: rgba(99, 102, 241, 0.35);
+
+  /* Boolean Switch */
+  --boolean-switch-off-bg: #e2e8f0;
+  --boolean-switch-off-border: #cbd5e1;
+  --boolean-switch-on-bg: #10b981;
+  --boolean-switch-on-border: #059669;
+  --boolean-switch-knob-bg: #ffffff;
+  --boolean-switch-knob-shadow: 0 1px 3px rgba(15, 23, 42, 0.18);
+  --boolean-switch-focus: rgba(16, 185, 129, 0.28);
+}

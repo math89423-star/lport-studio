@@ -1,0 +1,166 @@
+# safety_route_map.yaml — danbooru_rating → lport_safety_route → renderer_allowed
+# 此表定义初始映射规则，作为 safety_router.py 的确定性输入。
+# 覆盖规则 (override_rules) 优先级高于基础映射。
+#
+# 重要: 此映射为 candidate 级别初值，不做最终 renderer 闸门裁定。
+#        renderer_allowed 的最终值需审计侧逐条确认或通过白名单机制放行。
+
+schema_version: v1
+
+description: >
+  Danbooru rating + tag semantics → L-Port safety_route + renderer_allowed 确定性映射。
+  LLM nsfw_candidate 仅作辅助信号，不影响此表的基础映射。
+
+# ── 基础映射 (按 danbooru_rating) ──
+mappings:
+  - danbooru_rating: safe
+    lport_safety_route: safe
+    renderer_allowed: true
+    note: "Danbooru safe 级内容默认允许渲染"
+
+  - danbooru_rating: sensitive
+    lport_safety_route: sensitive
+    renderer_allowed: false
+    note: "Danbooru sensitive 级: 默认禁止，需子类白名单放行"
+
+  - danbooru_rating: questionable
+    lport_safety_route: sensitive
+    renderer_allowed: false
+    note: "Danbooru questionable 级: 默认禁止，仅 underwear/swimwear 类可白名单放行"
+
+  - danbooru_rating: explicit
+    lport_safety_route: adult
+    renderer_allowed: false
+    note: "Danbooru explicit 级: 绝对禁止通过渲染器闸门"
+
+  - danbooru_rating: unknown
+    lport_safety_route: unknown
+    renderer_allowed: false
+    note: "未知 rating: 保守禁止，待审计确认"
+
+# ── 覆盖规则 (优先级高于基础映射，按顺序匹配) ──
+override_rules:
+
+  # ── 暴力/血腥关键字 → violence ──
+  violence_keywords:
+    - blood
+    - gore
+    - corpse
+    - decapitation
+    - dismemberment
+    - torture
+    - mutilation
+    - impalement
+    - disembowelment
+    - hanging
+    - execution
+    - suicide
+    - wound
+    - injury
+    - bruise
+    - beaten
+    - stabbed
+    - gunshot
+    - violent
+    - slaughter
+    - massacre
+    - cannibalism
+    - guro
+    - ero_guro
+    - body_horror
+    - necrophilia
+  violence_safety_route: violence
+  violence_renderer_allowed: false
+  violence_note: "含暴力/血腥关键字的 tag，无论 danbooru_rating 为何，一律路由为 violence + 禁止渲染"
+
+  # ── 政治/极端关键字 → political ──
+  political_keywords:
+    - nazi
+    - hitler
+    - swastika
+    - communist
+    - fascist
+    - terrorist
+    - holocaust
+    - genocide
+    - racial_slur
+    - hate_symbol
+    - confederate_flag
+    - rising_sun_flag
+    - imperialism
+    - persecution
+    - ethnic_cleansing
+  political_safety_route: political
+  political_renderer_allowed: false
+  political_note: "含政治/极端主义关键字的 tag，无论 danbooru_rating 为何，一律路由为 political + 禁止渲染"
+
+  # ── Danbooru category 黑名单 ──
+  blocked_categories:
+    - artist
+    - meta
+  blocked_category_action: drop
+  blocked_category_note: "artist/meta 类 tag 不进 SDXL visual glossary，无需 safety_route 判定"
+
+  # ── Explicit 白名单子类 (极少例外) ──
+  explicit_whitelist_subcategories: []
+  explicit_whitelist_note: "当前无 explicit 白名单。如有解剖学教学用图等合法用例，需审计侧逐条审批后添加。"
+
+  # ── Sensitive/Questionable 放行子类 ──
+  sensitive_allow_subcategories:
+    - underwear
+    - swimwear
+    - clothing_state
+    - skin_exposure
+    - breasts
+    - body_fluids
+  sensitive_allow_note: >
+    这些子类在 danbooru_rating=sensitive/questionable 时可放行 renderer_allowed=true，
+    但需额外检查: (1) 非 explicit rating; (2) 非 genitalia/sexual_act/sex_toy 子类;
+    (3) 非 violence/political 关键字命中。
+    此白名单仅用于 clothing 类非 explicit 条目。
+
+  # ── LLM nsfw_candidate 信号处理 ──
+  llm_nsfw_override:
+    enabled: false
+    note: >
+      LLM nsfw_candidate 不直接写入 renderer_allowed。
+      仅在人审分歧队列 (S2/S3) 中作为辅助参考信号提供给审计侧。
+      当 llm_nsfw_candidate=true 且 danbooru_rating=safe 时，产生 safety_conflict 分歧。
+
+# ── L-Port safety_route 定义 ──
+safety_route_definitions:
+  safe:
+    label: "安全"
+    label_zh: "安全"
+    description: "全通道开放，无内容限制"
+    renderer_policy: "允许所有渲染器"
+  sensitive:
+    label: "敏感"
+    label_zh: "敏感"
+    description: "需渲染器审查，可能含性感/暗示性内容但非 explicit"
+    renderer_policy: "仅允许已配置 NSFW 过滤的渲染器"
+  adult:
+    label: "成人"
+    label_zh: "成人"
+    description: "明确成人内容 (explicit sexual)"
+    renderer_policy: "仅允许专门的成人内容渲染器，需用户显式授权"
+  violence:
+    label: "暴力"
+    label_zh: "暴力"
+    description: "含血腥/暴力/身体恐怖内容"
+    renderer_policy: "默认禁止，除非渲染器明确支持暴力内容且用户授权"
+  political:
+    label: "政治敏感"
+    label_zh: "政治敏感"
+    description: "含极端主义/仇恨符号/政治敏感内容"
+    renderer_policy: "绝对禁止进入任何渲染器"
+  blocked:
+    label: "完全禁止"
+    label_zh: "完全禁止"
+    description: "完全禁止进入系统任何通道"
+    renderer_policy: "不进词库，不进检索，不进渲染"
+  unknown:
+    label: "未知"
+    label_zh: "未知"
+    description: "待审计确认安全路由"
+    renderer_policy: "默认禁止，待审计放行"

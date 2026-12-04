@@ -1,0 +1,368 @@
+{
+  "intent_id": "pony_beach",
+  "profile": "pony_v6",
+  "elapsed_seconds": 32.17,
+  "retriever_mode": "real",
+  "retriever_status": "ok",
+  "final_prompt": {
+    "positive": "score_9, score_8_up, score_7_up, anatomically correct, correct anatomy, natural hands, 2girls, happy, running, beach, sunset, ocean, sunlight, yaoi, glowing, luminous, light_particles, photo, wind, blowing, hair",
+    "negative": "ugly, deformed, disfigured, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, bad proportions, malformed limbs, extra limbs, missing limbs, blurry, watermark, signature, text, low_quality, poorly drawn face",
+    "positive_char_count": 211,
+    "negative_char_count": 284,
+    "positive_token_count": 52,
+    "negative_token_count": 71
+  },
+  "llm2": {
+    "status": "ok",
+    "fallback_used": false,
+    "fallback_reason": "",
+    "raw_json_leak": false
+  },
+  "candidate_total": 17,
+  "candidate_by_dimension": {},
+  "high_confidence_count": 17,
+  "medium_confidence_count": 0,
+  "low_confidence_count": 0,
+  "llm1": {
+    "accepted_count": 17,
+    "wrong_count": 0,
+    "unknown_count": 0,
+    "miss_count": 2,
+    "accepted_examples": [
+      "2girls",
+      "happy",
+      "running",
+      "beach",
+      "sunset",
+      "walking",
+      "multiple_girls",
+      "4girls",
+      "sunlight",
+      "ocean"
+    ],
+    "wrong_examples": [],
+    "unknown_examples": [],
+    "miss_examples": [
+      "telephoto lens",
+      "wind blowing hair"
+    ],
+    "llm1_status": "ok"
+  },
+  "tool_info": {
+    "tool_calls_count": 0,
+    "exhausted": false,
+    "max_turns": 5,
+    "llm1_status": "ok"
+  },
+  "prompt_assemble": {
+    "checkpoint_profile": "pony_v6",
+    "canonical_blocks": [],
+    "verification_unavailable_tokens": [],
+    "protected_noncanonical_tokens": [],
+    "profile_injected_tokens": [],
+    "destructive_removed_tokens": [],
+    "requires_explicit_intent_tokens": [],
+    "exclude_from_ab_normal_pool": false,
+    "exclude_reasons": [],
+    "renderer_trace": {
+      "profile_quality_block": [
+        "score_9",
+        "score_8_up",
+        "score_7_up"
+      ],
+      "profile_structure_block": [
+        "anatomically correct",
+        "correct anatomy",
+        "natural hands"
+      ],
+      "explicit_profile_control_block": [],
+      "subject_block": [
+        "2girls"
+      ],
+      "semantic_tag_block": [
+        "happy",
+        "running",
+        "beach",
+        "sunset",
+        "ocean",
+        "sunlight",
+        "yaoi",
+        "glowing",
+        "luminous",
+        "light_particles",
+        "photo",
+        "wind",
+        "blowing",
+        "hair"
+      ],
+      "composition_style_block": [],
+      "user_force_include_tail": [],
+      "resolution_quality_tail": [],
+      "deduplicated_tokens": []
+    },
+    "negative_renderer_trace": {
+      "anti_collapse_baseline": [
+        "ugly",
+        "deformed",
+        "disfigured",
+        "bad anatomy",
+        "bad hands",
+        "bad fingers",
+        "missing fingers",
+        "extra fingers",
+        "extra digits",
+        "fewer digits",
+        "mutated hands",
+        "deformed hands",
+        "bad proportions",
+        "malformed limbs",
+        "extra limbs",
+        "missing limbs",
+        "blurry",
+        "watermark",
+        "signature",
+        "text"
+      ],
+      "llm_negative_tokens_raw": [
+        "low_quality",
+        "poorly drawn face"
+      ],
+      "llm_negative_tokens_limited": [
+        "low_quality",
+        "poorly drawn face"
+      ],
+      "user_negative_edits": [],
+      "embedding_negative_triggers": [],
+      "trimmed_llm_negative_tokens": [],
+      "trimmed_repetition_tokens": [],
+      "deduplicated_negative_tokens": [
+        "bad anatomy",
+        "extra limbs",
+        "blurry",
+        "watermark",
+        "text"
+      ],
+      "repetition_guard_applied": false,
+      "baseline_exempt_from_short_cap": true,
+      "baseline_was_trimmed": false,
+      "baseline_token_count": 20,
+      "llm_negative_token_count": 2,
+      "embedding_negative_count": 0,
+      "final_negative_tokens": [
+        "ugly",
+        "deformed",
+        "disfigured",
+        "bad anatomy",
+        "bad hands",
+        "bad fingers",
+        "missing fingers",
+        "extra fingers",
+        "extra digits",
+        "fewer digits",
+        "mutated hands",
+        "deformed hands",
+        "bad proportions",
+        "malformed limbs",
+        "extra limbs",
+        "missing limbs",
+        "blurry",
+        "watermark",
+        "signature",
+        "text",
+        "low_quality",
+        "poorly drawn face"
+      ],
+      "final_negative_token_count": 22,
+      "final_negative_char_count": 284,
+      "max_llm_negative_tokens": 40,
+      "max_llm_negative_chars": 600,
+      "negative_profile": "pony_v6",
+      "anti_collapse_baseline_applied": true
+    },
+    "llm2_input_compaction": {
+      "sent_accept_tags": [
+        {
+          "tag": "2girls",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "high"
+        },
+        {
+          "tag": "multiple_girls",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "4girls",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "2others",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "1girl",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "happy",
+          "category": "expression",
+          "source_dimension": "llm",
+          "confidence": "high"
+        },
+        {
+          "tag": "running",
+          "category": "pose",
+          "source_dimension": "llm",
+          "confidence": "high"
+        },
+        {
+          "tag": "walking",
+          "category": "pose",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "beach",
+          "category": "scene",
+          "source_dimension": "llm",
+          "confidence": "high"
+        },
+        {
+          "tag": "sunset",
+          "category": "scene",
+          "source_dimension": "llm",
+          "confidence": "high"
+        },
+        {
+          "tag": "ocean",
+          "category": "scene",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "poolside",
+          "category": "scene",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "sunlight",
+          "category": "lighting",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "yaoi",
+          "category": "style",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "glowing",
+          "category": "lighting",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "luminous",
+          "category": "lighting",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "light_particles",
+          "category": "lighting",
+          "source_dimension": "llm",
+          "confidence": "low"
+        }
+      ],
+      "deferred_accept_tags": [],
+      "sent_miss_items": [
+        {
+          "concept": "telephoto lens",
+          "direction": "search_by_concept('telephoto lens', category_hint='style')",
+          "priority": "medium"
+        },
+        {
+          "concept": "wind blowing hair",
+          "direction": "search_by_concept('wind blowing hair', category_hint='pose')",
+          "priority": "medium"
+        }
+      ],
+      "deferred_miss_items": [],
+      "original_accept_count": 17,
+      "sent_accept_count": 17,
+      "deferred_accept_count": 0,
+      "original_miss_count": 2,
+      "sent_miss_count": 2,
+      "deferred_miss_count": 0,
+      "estimated_prompt_tokens_before": 1910,
+      "estimated_prompt_tokens_after": 393
+    },
+    "llm2_fallback_reason": "",
+    "profile_selection_mode": "manual",
+    "profile_selection_warning": false
+  },
+  "collapse_assessment": {
+    "broken_hands": null,
+    "broken_limbs": null,
+    "extra_digits": null,
+    "missing_fingers": null,
+    "plastic_texture": null,
+    "major_structure_error": null,
+    "usable_first_image": null,
+    "judge_notes": ""
+  },
+  "quality_proxy": {
+    "intent_key_concepts": [
+      "2girls",
+      "two characters",
+      "beach",
+      "sunset",
+      "running",
+      "telephoto lens",
+      "wind",
+      "hair",
+      "happy"
+    ],
+    "covered_key_concepts": [
+      "2girls",
+      "beach",
+      "sunset",
+      "running",
+      "wind",
+      "hair",
+      "happy"
+    ],
+    "missing_key_concepts": [
+      "two characters",
+      "telephoto lens"
+    ],
+    "possible_false_positive_concepts": [],
+    "detected_false_positives": [],
+    "coverage_ratio": 0.778
+  },
+  "anti_collapse_negative": {
+    "deterministic_baseline_applied": true,
+    "baseline_token_count": 20,
+    "llm_negative_token_count": 2,
+    "embedding_negative_count": 0,
+    "baseline_exempt_from_short_cap": true,
+    "was_baseline_trimmed": false
+  },
+  "direction_five": {
+    "canonical_metadata_prefed": true,
+    "retrieved_candidates_with_metadata": 17,
+    "retrieved_candidates_missing_metadata": 0,
+    "verify_calls_on_retrieved_candidates": 0,
+    "tool_calls_for_unknown_concepts": 0
+  }
+}

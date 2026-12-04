@@ -1,0 +1,66 @@
+{
+  "distribution_policy": "dev_demo_only_not_bundled",
+  "enters_semantic_recall_pool": false,
+  "external_dictionary": true,
+  "files": {
+    "full": {
+      "description": "Complete artist list (from TXT), includes has_preview flag",
+      "entry_count": 59676,
+      "path": "app/plugins/functional/visual_blueprint_system/anima_family/assets/anima_artist_full.json",
+      "sha256": "284cd0cec71fb3cd09657766026192ef0ff506b16f24181011ce9ad9b1d85a51",
+      "size_bytes": 19201305
+    },
+    "index": {
+      "description": "Full artist index with image URLs (from data.js)",
+      "entry_count": 40600,
+      "path": "app/plugins/functional/visual_blueprint_system/anima_family/assets/anima_artist_index.json",
+      "sha256": "9edd949671070f377a0c899fe0e7f7289cfd26694a5c50bea1ab39ad534aaad0",
+      "size_bytes": 20027901
+    },
+    "index_gz": {
+      "description": "Gzip-compressed index for frontend static loading",
+      "entry_count": 40600,
+      "path": "app/plugins/functional/visual_blueprint_system/anima_family/assets/anima_artist_index.json.gz",
+      "sha256": "519d85970242ee1311d747b5df2fa925031f1c7125eaa22343e924121682b06c",
+      "size_bytes": 1028593
+    }
+  },
+  "generated_at": "2026-06-03T11:24:21.282380+00:00",
+  "integrity": {
+    "data_js_names_not_in_txt": [],
+    "data_js_names_not_in_txt_count": 0
+  },
+  "license": "AGPL-3.0",
+  "llm_auto_selection_allowed": false,
+  "manifest_version": "1.1.0",
+  "ownership": {
+    "enters_semantic_recall_pool": false,
+    "is_lport_official_registry": false,
+    "not_lport_owned_data": true,
+    "origin": "external_dictionary",
+    "provider": "ThetaCursed/Anima-Style-Explorer",
+    "verification_status": "third_party_index"
+  },
+  "preview_images_external_cdn": true,
+  "source": {
+    "data_js": {
+      "description": "40,600 artist entries with preview images and metadata",
+      "path": "third/external_sources/Anima-Style-Explorer/app/data.js"
+    },
+    "repository": "https://github.com/ThetaCursed/Anima-Style-Explorer",
+    "txt": {
+      "description": "59,676 Anima 2B artist tags, frozen training snapshot (Sep 2025 cutoff)",
+      "path": "third/external_sources/Anima-Style-Explorer/Anima2B_Artist_Index_59k.txt"
+    }
+  },
+  "usage_restrictions": [
+    "NOT for release bundle — dev/demo only",
+    "NOT for semantic recall indexing",
+    "NOT for LLM automatic artist selection",
+    "User must explicitly select artist before tag enters prompt",
+    "All preview images are external CDN resources not hosted by L-Port",
+    "Artist name format follows Anima community convention (Danbooru-based)"
+  ],
+  "user_selected_only": true,
+  "warnings": []
+}

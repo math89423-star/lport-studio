@@ -1,0 +1,16 @@
+{
+  "name": "lport-dsh-profile",
+  "private": true,
+  "dependencies": {
+    "@tr1v3r/dsh-ltm": "0.3.6"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-headless",
+        "@tr1v3r/dsh-ltm"
+      ]
+    }
+  }
+}

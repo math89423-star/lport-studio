@@ -1,0 +1,50 @@
+# L-Port 专用 dsh profile 的静态覆盖层。
+# provider/model、MCP token 与人格块由 dsh_runtime.py 每轮写入 --patch 覆盖，
+# 这里只放不随会话变化的策略。
+
+# Steward 的资源检索由 MCP 工具承担；关闭通用联网工具，避免 DSH 在无
+# DeepSeek 搜索凭据时反复失败，也避免把外部网页内容混进资源判断。
+- id: web
+  disabled: true
+- id: web-search-deepseek
+  disabled: true
+- id: web-fetch-http
+  disabled: true
+- id: tool-web
+  disabled: true
+
+# 资源管家技能包：运行目录对 steward 可写，便于审批式启停；启动时由 entrypoint
+# 从只读源同步。目录结构为 <skill-name>/SKILL.md。
+- id: skill-filesystem
+  config:
+    includeDefaultRoots: true
+    watch: true
+    customSkillDirs:
+      - !!js process.env.DSH_HOME + '/profiles/' + process.env.DSH_PROFILE + '/skills'
+
+# 写工具的执行方式由 Steward 权限设置逐轮决定：审批模式生成审批卡，完全模式直接执行。
+# DSH 文件/命令权限同样由 DSH_PERMISSION_MODE 控制，dsh_runtime 按设置注入
+# approval → workspace-write，direct → danger-full-access。
+- id: sandbox-policy
+  config:
+    mode: !!js process.env.DSH_PERMISSION_MODE || 'danger-full-access'
+    workspaceRoot: !!js process.cwd()
+
+# 长期记忆 @tr1v3r/dsh-ltm：所有管家会话共享一个全局记忆库。
+# Steward 每个会话的 cwd 都是独立工作区，不能开 autoProjectScope，否则
+# 本轮写入会被锁进一个会话目录 hash，下个会话就再也想不起来。
+- id: ltm
+  name: '@tr1v3r/dsh-ltm'
+  config:
+    path: !!js dshHomePath('memory/ltm.db')
+    defaultScope: ''
+    autoProjectScope: false
+    promptRecentCount: 10
+    promptMaxChars: 2000
+    maxTextChars: 2000
+    searchLimitDefault: 10
+    searchLimitMax: 50
+    promptOrder: 50
+    dedupeThreshold: 0.8
+    dedupeCosineThreshold: 0.92
+    staleAfterDays: 90

@@ -1,0 +1,281 @@
+{
+  "p0_1_daheita_resolved_exact": {
+    "asset_type": "character",
+    "asset_token": "the_herta_(honkai:_star_rail)",
+    "namespace": "danbooru",
+    "token_format": "canonical_danbooru_tag",
+    "resolution_status": "resolved_exact",
+    "confidence": 0.97,
+    "evidence_level": "E2_snapshot_token_verified",
+    "token_verified": true,
+    "renderer_gate": "restrict",
+    "fallback_mode": "none",
+    "raw_user_mention": "大黑塔",
+    "profile": {
+      "series_tag": "honkai:_star_rail",
+      "display_name": "The Herta",
+      "aliases": [
+        "大黑塔",
+        "the herta",
+        "the_herta"
+      ],
+      "identity_attributes": {
+        "hair": [
+          "purple_hair",
+          "long_hair"
+        ],
+        "eyes": [
+          "purple_eyes"
+        ],
+        "face": [],
+        "body": []
+      },
+      "default_outfit_tags": {
+        "headwear": [
+          "witch_hat"
+        ],
+        "upper": [
+          "dress",
+          "purple_dress"
+        ],
+        "lower": [],
+        "legwear": [
+          "pantyhose"
+        ],
+        "footwear": [],
+        "accessories": []
+      },
+      "age_safety": {
+        "age_class": "unknown",
+        "renderer_gate_source": "default_unknown_restrict",
+        "evidence": [],
+        "renderer_gate": "restrict"
+      }
+    },
+    "candidates": [],
+    "provenance": {
+      "name_source": {
+        "provider_id": "fixture",
+        "status": "ok"
+      },
+      "token_source": {
+        "provider_id": "fixture",
+        "status": "ok",
+        "snapshot_version": "fixture@test"
+      },
+      "appearance_source": {
+        "provider_id": "fixture",
+        "status": "ok"
+      },
+      "not_lport_owned_data": true
+    },
+    "diagnostics": {
+      "name_latency_ms": 0.0,
+      "token_latency_ms": 0.0
+    },
+    "risk_flags": [
+      "appearance_missing"
+    ]
+  },
+  "p0_2_heita_resolved_exact": {
+    "asset_type": "character",
+    "asset_token": "herta_(honkai:_star_rail)",
+    "namespace": "danbooru",
+    "token_format": "canonical_danbooru_tag",
+    "resolution_status": "resolved_exact",
+    "confidence": 0.97,
+    "evidence_level": "E2_snapshot_token_verified",
+    "token_verified": true,
+    "renderer_gate": "restrict",
+    "fallback_mode": "no_character_token",
+    "raw_user_mention": "黑塔",
+    "profile": {
+      "series_tag": "honkai:_star_rail",
+      "display_name": "Herta",
+      "aliases": [],
+      "identity_attributes": {
+        "hair": [],
+        "eyes": [],
+        "face": [],
+        "body": []
+      },
+      "default_outfit_tags": {
+        "headwear": [],
+        "upper": [],
+        "lower": [],
+        "legwear": [],
+        "footwear": [],
+        "accessories": []
+      },
+      "age_safety": {
+        "age_class": "unknown",
+        "renderer_gate_source": "default_unknown_restrict",
+        "evidence": [],
+        "renderer_gate": "restrict"
+      }
+    },
+    "candidates": [],
+    "provenance": {
+      "name_source": {
+        "provider_id": "fixture"
+      },
+      "not_lport_owned_data": true
+    },
+    "diagnostics": {},
+    "risk_flags": []
+  },
+  "p0_3_da_heita_typo_resolved_fuzzy": {
+    "asset_type": "character",
+    "asset_token": "the_herta_(honkai:_star_rail)",
+    "namespace": "danbooru",
+    "token_format": "canonical_danbooru_tag",
+    "resolution_status": "resolved_fuzzy",
+    "confidence": 0.75,
+    "evidence_level": "E2_snapshot_token_verified",
+    "token_verified": true,
+    "renderer_gate": "restrict",
+    "fallback_mode": "no_character_token",
+    "raw_user_mention": "达黑塔",
+    "profile": {
+      "series_tag": "",
+      "display_name": "",
+      "aliases": [],
+      "identity_attributes": {
+        "hair": [],
+        "eyes": [],
+        "face": [],
+        "body": []
+      },
+      "default_outfit_tags": {
+        "headwear": [],
+        "upper": [],
+        "lower": [],
+        "legwear": [],
+        "footwear": [],
+        "accessories": []
+      },
+      "age_safety": {
+        "age_class": "unknown",
+        "renderer_gate_source": "default_unknown_restrict",
+        "evidence": [],
+        "renderer_gate": "restrict"
+      }
+    },
+    "candidates": [],
+    "provenance": {
+      "fuzzy_source": {
+        "provider_id": "fixture",
+        "match_type": "fuzzy_typo_correction"
+      },
+      "not_lport_owned_data": true
+    },
+    "diagnostics": {},
+    "risk_flags": [
+      "typo_corrected",
+      "fuzzy_resolution"
+    ]
+  },
+  "p0_4_unknown_unresolved": {
+    "asset_type": "character",
+    "asset_token": null,
+    "namespace": "danbooru",
+    "token_format": "canonical_danbooru_tag",
+    "resolution_status": "unresolved",
+    "confidence": 0.0,
+    "evidence_level": "E0_no_evidence",
+    "token_verified": false,
+    "renderer_gate": "restrict",
+    "fallback_mode": "no_character_token",
+    "raw_user_mention": "unknown_xxx",
+    "profile": {
+      "series_tag": "",
+      "display_name": "",
+      "aliases": [],
+      "identity_attributes": {
+        "hair": [],
+        "eyes": [],
+        "face": [],
+        "body": []
+      },
+      "default_outfit_tags": {
+        "headwear": [],
+        "upper": [],
+        "lower": [],
+        "legwear": [],
+        "footwear": [],
+        "accessories": []
+      },
+      "age_safety": {
+        "age_class": "unknown",
+        "renderer_gate_source": "default_unknown_restrict",
+        "evidence": [],
+        "renderer_gate": "restrict"
+      }
+    },
+    "candidates": [],
+    "provenance": {},
+    "diagnostics": {},
+    "risk_flags": [
+      "no_character_token",
+      "unresolved"
+    ]
+  },
+  "p0_5_manual_token_not_verified": {
+    "asset_type": "character",
+    "asset_token": "the_herta_(honkai:_star_rail)",
+    "namespace": "danbooru",
+    "token_format": "canonical_danbooru_tag",
+    "resolution_status": "unresolved",
+    "confidence": 0.0,
+    "evidence_level": "E0_no_evidence",
+    "token_verified": false,
+    "renderer_gate": "restrict",
+    "fallback_mode": "no_character_token",
+    "raw_user_mention": "the_herta_(honkai:_star_rail)",
+    "profile": {
+      "series_tag": "",
+      "display_name": "",
+      "aliases": [],
+      "identity_attributes": {
+        "hair": [],
+        "eyes": [],
+        "face": [],
+        "body": []
+      },
+      "default_outfit_tags": {
+        "headwear": [],
+        "upper": [],
+        "lower": [],
+        "legwear": [],
+        "footwear": [],
+        "accessories": []
+      },
+      "age_safety": {
+        "age_class": "unknown",
+        "renderer_gate_source": "default_unknown_restrict",
+        "evidence": [],
+        "renderer_gate": "restrict"
+      }
+    },
+    "candidates": [],
+    "provenance": {
+      "source": "user_manual_input"
+    },
+    "diagnostics": {},
+    "risk_flags": [
+      "manual_input_not_verified"
+    ]
+  },
+  "p0_6_minor_safety_gate": {
+    "age_class": "minor",
+    "renderer_gate": "block",
+    "evidence": [
+      {
+        "source": "wiki",
+        "value": "minor",
+        "authority": "canonical_source"
+      }
+    ],
+    "hard_block_with_explicit_route": true
+  }
+}

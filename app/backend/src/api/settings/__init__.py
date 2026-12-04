@@ -1,0 +1,1 @@
+# backend/app/api/settings/__init__.py

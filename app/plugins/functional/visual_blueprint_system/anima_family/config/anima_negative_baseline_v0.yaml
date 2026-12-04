@@ -1,0 +1,22 @@
+# Anima Negative Baseline v0.1
+# Baseline quality-negative tags applied to every negative prompt.
+# These are deterministic defaults, NOT LLM-generated.
+
+baseline_quality_negative:
+  - worst quality
+  - low quality
+  - score_1
+  - score_2
+  - score_3
+  - artist name
+
+technical_negative_defaults:
+  - extra fingers
+  - blurry
+  - text
+  - watermark
+  - jpeg artifacts
+
+# Per-mode overrides
+safe_mode_extra_negative: []
+explicit_mode_extra_negative: []

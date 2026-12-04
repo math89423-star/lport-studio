@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lport.dev/contracts/reconciliation_result.schema.json",
+  "title": "Reconciliation Result",
+  "description": "L-Port 现有词库 vs 第一方 Danbooru reference 对账单条结果。每条必须绑证据，不可输出'建议修'无证据的结论。",
+  "type": "object",
+  "required": ["en", "issue_type", "queue", "current_lport", "reference_candidate", "evidence", "recommended_action"],
+  "properties": {
+    "en": {
+      "type": "string",
+      "description": "对账 key — Danbooru 规范 tag 名"
+    },
+    "issue_type": {
+      "type": "string",
+      "enum": [
+        "translation_conflict",
+        "taxonomy_conflict",
+        "alias_pollution",
+        "safety_conflict",
+        "deprecated_redirect",
+        "entity_misroute",
+        "missing_from_lport",
+        "missing_from_reference",
+        "zh_alias_suboptimal",
+        "tier_mismatch"
+      ],
+      "description": "分歧类型"
+    },
+    "queue": {
+      "type": "string",
+      "enum": ["S0_AUTO_PASS", "S1_AUTO_FIX_OBJECTIVE", "S2_REVIEW_TRANSLATION_CONFLICT", "S3_REVIEW_TAXONOMY_CONFLICT", "S4_ENTITY_OR_DROP"],
+      "description": "五路分流队列"
+    },
+    "current_lport": {
+      "type": "object",
+      "description": "L-Port 当前 curated 词库中的条目 (若存在)。字段子集: en, zh_gloss, zh_aliases, category, subcategory, tier, rating, danbooru_safe, source, _audit_note",
+      "properties": {
+        "en": {"type": "string"},
+        "zh_gloss": {"type": "string"},
+        "zh_aliases": {"type": "array", "items": {"type": "string"}},
+        "category": {"type": "string"},
+        "subcategory": {"type": "string"},
+        "tier": {"type": "string"},
+        "rating": {"type": "string"},
+        "danbooru_safe": {"type": "boolean"},
+        "source": {"type": "string"},
+        "_audit_note": {"type": "string"}
+      }
+    },
+    "reference_candidate": {
+      "type": "object",
+      "description": "第一方 Danbooru reference 中的对应条目 (若存在)。字段子集: canonical_en, danbooru_category, danbooru_rating, post_count, wiki_exists, wiki_grounding_level, other_names_zh_candidates, implication_parents, zh_gloss_candidate, zh_aliases_candidate, lport_category, lport_subcategory, tier_candidate, lport_safety_route, renderer_allowed",
+      "properties": {
+        "canonical_en": {"type": "string"},
+        "danbooru_category": {"type": "string"},
+        "danbooru_rating": {"type": "string"},
+        "post_count": {"type": "integer"},
+        "wiki_exists": {"type": "boolean"},
+        "wiki_grounding_level": {"type": "string"},
+        "other_names_zh_candidates": {"type": "array", "items": {"type": "string"}},
+        "implication_parents": {"type": "array", "items": {"type": "string"}},
+        "zh_gloss_candidate": {"type": "string"},
+        "zh_aliases_candidate": {"type": "array", "items": {"type": "string"}},
+        "lport_category": {"type": "string"},
+        "lport_subcategory": {"type": "string"},
+        "tier_candidate": {"type": "string"},
+        "lport_safety_route": {"type": "string"},
+        "renderer_allowed": {"type": "boolean"}
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["danbooru_evidence", "risk_flags"],
+      "properties": {
+        "danbooru_evidence": {
+          "type": "object",
+          "description": "Danbooru API 第一手证据",
+          "properties": {
+            "canonical_api_match": {"type": "boolean"},
+            "deprecated_api_match": {"type": "boolean"},
+            "wiki_exists": {"type": "boolean"},
+            "wiki_grounding_level": {"type": "string"},
+            "rating_api_value": {"type": "string"},
+            "post_count_api_value": {"type": "integer"}
+          }
+        },
+        "implication_evidence": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "implication 链上溯路径 (从 tag 到 root concept)"
+        },
+        "cooccurrence_evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "neighbor": {"type": "string"},
+              "count": {"type": "integer"},
+              "pmi_note": {"type": "string"}
+            }
+          },
+          "description": "Top-5 共现邻居，用于辅助判断语义归属"
+        },
+        "llm_suggestion": {
+          "type": "object",
+          "description": "LLM 建议 (仅当人审/分歧时提供辅助参考，不作为决策依据)",
+          "properties": {
+            "zh_gloss_candidate": {"type": "string"},
+            "zh_aliases_candidate": {"type": "array", "items": {"type": "string"}},
+            "lport_category": {"type": "string"},
+            "lport_subcategory": {"type": "string"},
+            "rationale": {"type": "string"}
+          }
+        },
+        "risk_flags": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "风险标记: single_char_alias, alias_too_broad, cross_category_alias, fallback_translation, entity_in_visual, explicit_safety_gap, wiki_stub_only"
+        }
+      }
+    },
+    "recommended_action": {
+      "type": "string",
+      "enum": ["keep", "modify", "move", "drop", "exact_only", "needs_wiki", "needs_local_test"],
+      "description": "推荐动作"
+    },
+    "audit_required": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否需要审计侧确认"
+    },
+    "priority": {
+      "type": "string",
+      "enum": ["P0", "P1", "P2", "P3"],
+      "description": "分歧优先级: P0=安全/实体误入/deprecated规范, P1=alias污染/高post_count翻译冲突, P2=分类冲突, P3=低post_count别名改进"
+    }
+  }
+}

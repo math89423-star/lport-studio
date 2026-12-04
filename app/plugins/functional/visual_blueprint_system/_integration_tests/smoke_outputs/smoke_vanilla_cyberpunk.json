@@ -1,0 +1,338 @@
+{
+  "intent_id": "vanilla_cyberpunk",
+  "profile": "vanilla_sdxl",
+  "elapsed_seconds": 38.91,
+  "retriever_mode": "real",
+  "retriever_status": "ok",
+  "final_prompt": {
+    "positive": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, solo, standing, night, rain, wide_shot, cyberpunk, glowing, light_particles, low_angle, neon_lights, street",
+    "negative": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text, poorly drawn face, low quality, worst quality, ugly, disfigured, cartoon, anime, illustration",
+    "positive_char_count": 188,
+    "negative_char_count": 382,
+    "positive_token_count": 47,
+    "negative_token_count": 95
+  },
+  "llm2": {
+    "status": "ok",
+    "fallback_used": false,
+    "fallback_reason": "",
+    "raw_json_leak": false
+  },
+  "candidate_total": 8,
+  "candidate_by_dimension": {},
+  "high_confidence_count": 8,
+  "medium_confidence_count": 0,
+  "low_confidence_count": 0,
+  "llm1": {
+    "accepted_count": 8,
+    "wrong_count": 6,
+    "unknown_count": 0,
+    "miss_count": 3,
+    "accepted_examples": [
+      "solo",
+      "night",
+      "rain",
+      "standing",
+      "cyberpunk",
+      "glowing",
+      "light_particles",
+      "wide_shot"
+    ],
+    "wrong_examples": [
+      "office_lady",
+      "night_sky",
+      "tree",
+      "close-up",
+      "from_side"
+    ],
+    "unknown_examples": [],
+    "miss_examples": [
+      "low_angle_shot",
+      "neon_lights",
+      "street"
+    ],
+    "llm1_status": "ok"
+  },
+  "tool_info": {
+    "tool_calls_count": 0,
+    "exhausted": false,
+    "max_turns": 5,
+    "llm1_status": "ok"
+  },
+  "prompt_assemble": {
+    "checkpoint_profile": "vanilla_sdxl",
+    "canonical_blocks": [],
+    "verification_unavailable_tokens": [],
+    "protected_noncanonical_tokens": [],
+    "profile_injected_tokens": [],
+    "destructive_removed_tokens": [],
+    "requires_explicit_intent_tokens": [],
+    "exclude_from_ab_normal_pool": false,
+    "exclude_reasons": [],
+    "renderer_trace": {
+      "profile_quality_block": [
+        "masterpiece",
+        "best quality"
+      ],
+      "profile_structure_block": [
+        "anatomically correct",
+        "correct anatomy",
+        "natural hands"
+      ],
+      "explicit_profile_control_block": [],
+      "subject_block": [
+        "solo"
+      ],
+      "semantic_tag_block": [
+        "standing",
+        "night",
+        "rain",
+        "wide_shot",
+        "cyberpunk",
+        "glowing",
+        "light_particles",
+        "low_angle",
+        "neon_lights",
+        "street"
+      ],
+      "composition_style_block": [],
+      "user_force_include_tail": [],
+      "resolution_quality_tail": [],
+      "deduplicated_tokens": []
+    },
+    "negative_renderer_trace": {
+      "anti_collapse_baseline": [
+        "lowres",
+        "bad anatomy",
+        "bad hands",
+        "bad fingers",
+        "missing fingers",
+        "extra fingers",
+        "extra digits",
+        "fewer digits",
+        "mutated hands",
+        "deformed hands",
+        "poorly drawn hands",
+        "bad proportions",
+        "deformed",
+        "mutated",
+        "malformed limbs",
+        "extra limbs",
+        "missing limbs",
+        "blurry",
+        "jpeg artifacts",
+        "watermark",
+        "signature",
+        "text"
+      ],
+      "llm_negative_tokens_raw": [
+        "poorly drawn face",
+        "low quality",
+        "worst quality",
+        "ugly",
+        "disfigured",
+        "cartoon",
+        "anime",
+        "illustration"
+      ],
+      "llm_negative_tokens_limited": [
+        "poorly drawn face",
+        "low quality",
+        "worst quality",
+        "ugly",
+        "disfigured",
+        "cartoon",
+        "anime",
+        "illustration"
+      ],
+      "user_negative_edits": [],
+      "embedding_negative_triggers": [],
+      "trimmed_llm_negative_tokens": [],
+      "trimmed_repetition_tokens": [],
+      "deduplicated_negative_tokens": [
+        "bad anatomy",
+        "extra limbs",
+        "lowres",
+        "blurry",
+        "bad proportions",
+        "deformed"
+      ],
+      "repetition_guard_applied": false,
+      "baseline_exempt_from_short_cap": true,
+      "baseline_was_trimmed": false,
+      "baseline_token_count": 22,
+      "llm_negative_token_count": 8,
+      "embedding_negative_count": 0,
+      "final_negative_tokens": [
+        "lowres",
+        "bad anatomy",
+        "bad hands",
+        "bad fingers",
+        "missing fingers",
+        "extra fingers",
+        "extra digits",
+        "fewer digits",
+        "mutated hands",
+        "deformed hands",
+        "poorly drawn hands",
+        "bad proportions",
+        "deformed",
+        "mutated",
+        "malformed limbs",
+        "extra limbs",
+        "missing limbs",
+        "blurry",
+        "jpeg artifacts",
+        "watermark",
+        "signature",
+        "text",
+        "poorly drawn face",
+        "low quality",
+        "worst quality",
+        "ugly",
+        "disfigured",
+        "cartoon",
+        "anime",
+        "illustration"
+      ],
+      "final_negative_token_count": 30,
+      "final_negative_char_count": 382,
+      "max_llm_negative_tokens": 40,
+      "max_llm_negative_chars": 600,
+      "negative_profile": "vanilla_sdxl",
+      "anti_collapse_baseline_applied": true
+    },
+    "llm2_input_compaction": {
+      "sent_accept_tags": [
+        {
+          "tag": "solo",
+          "category": "character",
+          "source_dimension": "llm",
+          "confidence": "high"
+        },
+        {
+          "tag": "standing",
+          "category": "pose",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "night",
+          "category": "scene",
+          "source_dimension": "llm",
+          "confidence": "high"
+        },
+        {
+          "tag": "rain",
+          "category": "scene",
+          "source_dimension": "llm",
+          "confidence": "medium"
+        },
+        {
+          "tag": "wide_shot",
+          "category": "composition",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "cyberpunk",
+          "category": "style",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "glowing",
+          "category": "lighting",
+          "source_dimension": "llm",
+          "confidence": "low"
+        },
+        {
+          "tag": "light_particles",
+          "category": "lighting",
+          "source_dimension": "llm",
+          "confidence": "low"
+        }
+      ],
+      "deferred_accept_tags": [],
+      "sent_miss_items": [
+        {
+          "concept": "low_angle_shot",
+          "direction": "",
+          "priority": "medium"
+        },
+        {
+          "concept": "neon_lights",
+          "direction": "",
+          "priority": "medium"
+        },
+        {
+          "concept": "street",
+          "direction": "",
+          "priority": "medium"
+        }
+      ],
+      "deferred_miss_items": [],
+      "original_accept_count": 8,
+      "sent_accept_count": 8,
+      "deferred_accept_count": 0,
+      "original_miss_count": 3,
+      "sent_miss_count": 3,
+      "deferred_miss_count": 0,
+      "estimated_prompt_tokens_before": 901,
+      "estimated_prompt_tokens_after": 184
+    },
+    "llm2_fallback_reason": "",
+    "profile_selection_mode": "unknown_or_default",
+    "profile_selection_warning": true
+  },
+  "collapse_assessment": {
+    "broken_hands": null,
+    "broken_limbs": null,
+    "extra_digits": null,
+    "missing_fingers": null,
+    "plastic_texture": null,
+    "major_structure_error": null,
+    "usable_first_image": null,
+    "judge_notes": ""
+  },
+  "quality_proxy": {
+    "intent_key_concepts": [
+      "cyberpunk",
+      "street",
+      "neon lights",
+      "rainy night",
+      "low-angle shot",
+      "solo",
+      "1 person"
+    ],
+    "covered_key_concepts": [
+      "cyberpunk",
+      "street",
+      "neon lights",
+      "solo"
+    ],
+    "missing_key_concepts": [
+      "rainy night",
+      "low-angle shot",
+      "1 person"
+    ],
+    "possible_false_positive_concepts": [],
+    "detected_false_positives": [],
+    "coverage_ratio": 0.571
+  },
+  "anti_collapse_negative": {
+    "deterministic_baseline_applied": true,
+    "baseline_token_count": 22,
+    "llm_negative_token_count": 8,
+    "embedding_negative_count": 0,
+    "baseline_exempt_from_short_cap": true,
+    "was_baseline_trimmed": false
+  },
+  "direction_five": {
+    "canonical_metadata_prefed": true,
+    "retrieved_candidates_with_metadata": 8,
+    "retrieved_candidates_missing_metadata": 0,
+    "verify_calls_on_retrieved_candidates": 0,
+    "tool_calls_for_unknown_concepts": 0
+  }
+}

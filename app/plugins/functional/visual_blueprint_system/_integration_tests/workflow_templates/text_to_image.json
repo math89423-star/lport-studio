@@ -1,0 +1,70 @@
+{
+  "name": "文字生图 (Text-to-Image)",
+  "description": "输入文字意图，经过 Intent Blueprint 解析为视觉蓝图，再转写为云端导演式提示词。适用于 GPT-Image、Imagen 等云端模型。",
+  "icon": "📝",
+  "engine_scope": "cloud",
+  "media_type": "image",
+  "task_type": "txt2img",
+  "version": "1.0",
+  "pipeline": {
+    "nodes": [
+      {
+        "id": "text_input_1",
+        "type": "text_input",
+        "position": { "x": 0, "y": 0 },
+        "data": {
+          "label": "文字意图",
+          "params": {
+            "text": ""
+          }
+        }
+      },
+      {
+        "id": "intent_blueprint_1",
+        "type": "intent_blueprint",
+        "position": { "x": 300, "y": 0 },
+        "data": {
+          "label": "意图蓝图",
+          "params": {
+            "user_intent_text": "",
+            "task_mode": "general",
+            "language": "zh",
+            "strict_user_lock": true,
+            "llm_config_id": ""
+          }
+        }
+      },
+      {
+        "id": "blueprint_to_cloud_1",
+        "type": "blueprint_to_cloud",
+        "position": { "x": 600, "y": 0 },
+        "data": {
+          "label": "云端提示词",
+          "params": {
+            "visual_blueprint": {},
+            "language": "zh",
+            "task_mode_override": "",
+            "enable_post_check": true,
+            "llm_config_id": ""
+          }
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e_text_intent",
+        "source": "text_input_1",
+        "target": "intent_blueprint_1",
+        "sourceHandle": "text",
+        "targetHandle": "user_intent_text"
+      },
+      {
+        "id": "e_intent_cloud",
+        "source": "intent_blueprint_1",
+        "target": "blueprint_to_cloud_1",
+        "sourceHandle": "visual_blueprint",
+        "targetHandle": "visual_blueprint"
+      }
+    ]
+  }
+}

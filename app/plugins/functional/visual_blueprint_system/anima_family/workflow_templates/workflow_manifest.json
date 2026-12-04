@@ -1,0 +1,37 @@
+{
+  "template_id": "anima_standard_t2i_v0",
+  "template_name": "Anima标准文生图模版",
+  "template_file": "Anima标准文生图模版_457224f2.json",
+  "model_family": "anima",
+  "task_type": "text_to_image",
+  "schema_version": "v0.1",
+  "positive_prompt_node_id": "7",
+  "negative_prompt_node_id": "5",
+  "model_loader_node_id": "8",
+  "clip_loader_node_id": "1",
+  "vae_loader_node_id": "2",
+  "sampler_node_id": "6",
+  "latent_node_id": "4",
+  "vae_decode_node_id": "3",
+  "save_image_node_id": "9",
+  "nodes": {
+    "1": {"type": "CLIPLoader", "title": "CLIP加载器", "key_params": ["clip_name", "type", "device"]},
+    "2": {"type": "VAELoader", "title": "VAE加载器", "key_params": ["vae_name"]},
+    "3": {"type": "VAEDecode", "title": "VAE解码", "key_params": []},
+    "4": {"type": "EmptyLatentImage", "title": "空潜变量", "key_params": ["width", "height", "batch_size"]},
+    "5": {"type": "CLIPTextEncode", "title": "负向提示词", "key_params": ["text"], "role": "negative_prompt"},
+    "6": {"type": "KSampler", "title": "K采样器", "key_params": ["seed", "steps", "cfg", "sampler_name", "scheduler", "denoise"]},
+    "7": {"type": "CLIPTextEncode", "title": "正向提示词", "key_params": ["text"], "role": "positive_prompt"},
+    "8": {"type": "UNETLoader", "title": "UNet加载器", "key_params": ["unet_name", "weight_dtype"]},
+    "9": {"type": "SaveImage", "title": "保存图像", "key_params": ["filename_prefix"]}
+  },
+  "model_files": {
+    "unet": "diffusion_models/anima-base-v1.0.safetensors",
+    "clip": "text_encoders/qwen_3_06b_base.safetensors",
+    "vae": "vae/qwen_image_vae.safetensors"
+  },
+  "db_template_id": "457224f2-90f4-47fb-80bb-8cbd49fec1f8",
+  "db_param_schema_id": "f06e288f-133e-4218-9380-b3957d0df18f",
+  "output_contract": "positive_negative_strings",
+  "notes": "Anima is a 2B DiT model by CircleStone Labs + Comfy Org. Single text encoder (Qwen 3 0.6B base). Single prompt string — no CLIP-G/L split."
+}

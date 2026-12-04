@@ -1,0 +1,834 @@
+[
+  {
+    "query_cn": "三月七",
+    "query_en": "march 7th",
+    "game": "hsr",
+    "timestamp": "2026-06-03T13:51:20.504250+00:00",
+    "character_cn": {
+      "found": true,
+      "repr": "<Character 三月七/march_7th/三月\nみつき\nなのか/Mar. 7th, SR(4****), element: 冰, destiny: 存护>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "三月七",
+        "cnnames": "[<ChineseName '三月七'>]",
+        "destiny": "存护",
+        "element": "冰",
+        "enname": "march_7th",
+        "ennames": "[<EnglishName 'march_7th'>]",
+        "gender": "Gender.FEMALE",
+        "group": "星穹列车",
+        "index": "mar7th",
+        "is_extra": "False",
+        "jpname": "三月\nみつき\nなのか",
+        "jpnames": "[<JapaneseName '三月\\nみつき\\nなのか'>]",
+        "krname": "Mar. 7th",
+        "krnames": "[<KoreanName 'Mar.\\xa07th'>]",
+        "names": "['Mar.\\xa07th', 'march_7th', '三月\\nみつき\\nなのか', '三月七']",
+        "rarity": "4",
+        "release_time": "1682467200.0",
+        "skins": "[Skin(game='starrail', ch_index='mar7th', name='大招立绘', url='https://patchwiki.biligame.com/images/sr/thumb/e/ec/hpdf4mq1yixk4ls9byavo1dqr1rc238.png/1200px-%E4%B8%89%E6%9C%88%E4%B8%83%E7%AB%8B%E7%BB%98.png'), Skin(game='starrail', ch_index='mar7th', name='角色介绍立绘', url='https://patchwiki.biligame.com/"
+      }
+    },
+    "character_cn_latency_ms": 11575,
+    "character_en": {
+      "found": true,
+      "repr": "<Character 三月七/march_7th/三月\nみつき\nなのか/Mar. 7th, SR(4****), element: 冰, destiny: 存护>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "三月七",
+        "cnnames": "[<ChineseName '三月七'>]",
+        "destiny": "存护",
+        "element": "冰",
+        "enname": "march_7th",
+        "ennames": "[<EnglishName 'march_7th'>]",
+        "gender": "Gender.FEMALE",
+        "group": "星穹列车",
+        "index": "mar7th",
+        "is_extra": "False",
+        "jpname": "三月\nみつき\nなのか",
+        "jpnames": "[<JapaneseName '三月\\nみつき\\nなのか'>]",
+        "krname": "Mar. 7th",
+        "krnames": "[<KoreanName 'Mar.\\xa07th'>]",
+        "names": "['Mar.\\xa07th', 'march_7th', '三月\\nみつき\\nなのか', '三月七']",
+        "rarity": "4",
+        "release_time": "1682467200.0",
+        "skins": "[Skin(game='starrail', ch_index='mar7th', name='大招立绘', url='https://patchwiki.biligame.com/images/sr/thumb/e/ec/hpdf4mq1yixk4ls9byavo1dqr1rc238.png/1200px-%E4%B8%89%E6%9C%88%E4%B8%83%E7%AB%8B%E7%BB%98.png'), Skin(game='starrail', ch_index='mar7th', name='角色介绍立绘', url='https://patchwiki.biligame.com/"
+      }
+    },
+    "character_en_latency_ms": 3,
+    "danbooru_cn_tag": {
+      "tag": "march_7th_(honkai:_star_rail)"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "tag": "march_7th_(honkai:_star_rail)",
+      "count": 2590
+    },
+    "danbooru_en_tag": {
+      "tag": "march_7th_(honkai:_star_rail)"
+    },
+    "danbooru_en_tag_with_posts": {
+      "tag": "march_7th_(honkai:_star_rail)",
+      "count": 2590
+    }
+  },
+  {
+    "query_cn": "黑塔",
+    "query_en": "herta",
+    "game": "hsr",
+    "timestamp": "2026-06-03T13:51:32.490423+00:00",
+    "character_cn": {
+      "found": true,
+      "repr": "<Character 黑塔/herta/ヘルタ/헤르타, SR(4****), element: 冰, destiny: 智识>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "黑塔",
+        "cnnames": "[<ChineseName '黑塔'>]",
+        "destiny": "智识",
+        "element": "冰",
+        "enname": "herta",
+        "ennames": "[<EnglishName 'herta'>]",
+        "gender": "Gender.FEMALE",
+        "group": "空间站「黑塔」",
+        "index": "herta",
+        "is_extra": "False",
+        "jpname": "ヘルタ",
+        "jpnames": "[<JapaneseName 'ヘルタ'>]",
+        "krname": "헤르타",
+        "krnames": "[<KoreanName '헤르타'>]",
+        "names": "['herta', 'ヘルタ', '黑塔', '헤르타']",
+        "rarity": "4",
+        "release_time": "1682467200.0",
+        "skins": "[Skin(game='starrail', ch_index='herta', name='大招立绘', url='https://patchwiki.biligame.com/images/sr/thumb/7/70/1659yrh4fflbqh6ufx7vwwr666e67xc.png/1200px-%E9%BB%91%E5%A1%94%E7%AB%8B%E7%BB%98.png'), Skin(game='starrail', ch_index='herta', name='角色介绍立绘', url='https://patchwiki.biligame.com/images/sr/f"
+      }
+    },
+    "character_cn_latency_ms": 8,
+    "character_en": {
+      "found": true,
+      "repr": "<Character 黑塔/herta/ヘルタ/헤르타, SR(4****), element: 冰, destiny: 智识>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "黑塔",
+        "cnnames": "[<ChineseName '黑塔'>]",
+        "destiny": "智识",
+        "element": "冰",
+        "enname": "herta",
+        "ennames": "[<EnglishName 'herta'>]",
+        "gender": "Gender.FEMALE",
+        "group": "空间站「黑塔」",
+        "index": "herta",
+        "is_extra": "False",
+        "jpname": "ヘルタ",
+        "jpnames": "[<JapaneseName 'ヘルタ'>]",
+        "krname": "헤르타",
+        "krnames": "[<KoreanName '헤르타'>]",
+        "names": "['herta', 'ヘルタ', '黑塔', '헤르타']",
+        "rarity": "4",
+        "release_time": "1682467200.0",
+        "skins": "[Skin(game='starrail', ch_index='herta', name='大招立绘', url='https://patchwiki.biligame.com/images/sr/thumb/7/70/1659yrh4fflbqh6ufx7vwwr666e67xc.png/1200px-%E9%BB%91%E5%A1%94%E7%AB%8B%E7%BB%98.png'), Skin(game='starrail', ch_index='herta', name='角色介绍立绘', url='https://patchwiki.biligame.com/images/sr/f"
+      }
+    },
+    "character_en_latency_ms": 6,
+    "danbooru_cn_tag": {
+      "tag": "herta_(honkai:_star_rail)"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "tag": "herta_(honkai:_star_rail)",
+      "count": 490
+    },
+    "danbooru_en_tag": {
+      "tag": "herta_(honkai:_star_rail)"
+    },
+    "danbooru_en_tag_with_posts": {
+      "tag": "herta_(honkai:_star_rail)",
+      "count": 490
+    }
+  },
+  {
+    "query_cn": "大黑塔",
+    "query_en": "the herta",
+    "game": "hsr",
+    "timestamp": "2026-06-03T13:51:32.527180+00:00",
+    "character_cn": {
+      "found": false,
+      "status": "coverage_gap"
+    },
+    "character_cn_latency_ms": 3293,
+    "character_en": {
+      "found": false,
+      "status": "coverage_gap"
+    },
+    "character_en_latency_ms": 51,
+    "danbooru_cn_tag": {
+      "error": "AttributeError: 'NoneType' object has no attribute '__game_name__'"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "error": "AttributeError: 'NoneType' object has no attribute '__game_name__'"
+    },
+    "danbooru_en_tag": {
+      "error": "AttributeError: 'NoneType' object has no attribute '__game_name__'"
+    },
+    "danbooru_en_tag_with_posts": {
+      "error": "AttributeError: 'NoneType' object has no attribute '__game_name__'"
+    }
+  },
+  {
+    "query_cn": "藿藿",
+    "query_en": "huohuo",
+    "game": "hsr",
+    "timestamp": "2026-06-03T13:51:36.076638+00:00",
+    "character_cn": {
+      "found": true,
+      "repr": "<Character 藿藿/huohuo/フォフォ/곽향, SSR(5*****), element: 风, destiny: 丰饶>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "藿藿",
+        "cnnames": "[<ChineseName '藿藿'>]",
+        "destiny": "丰饶",
+        "element": "风",
+        "enname": "huohuo",
+        "ennames": "[<EnglishName 'huohuo'>]",
+        "gender": "Gender.FEMALE",
+        "group": "仙舟「罗浮」",
+        "index": "huohuo",
+        "is_extra": "False",
+        "jpname": "フォフォ",
+        "jpnames": "[<JapaneseName 'フォフォ'>]",
+        "krname": "곽향",
+        "krnames": "[<KoreanName '곽향'>]",
+        "names": "['huohuo', 'フォフォ', '藿藿', '곽향']",
+        "rarity": "5",
+        "release_time": "1700006400.0",
+        "skins": "[Skin(game='starrail', ch_index='huohuo', name='大招立绘', url='https://patchwiki.biligame.com/images/sr/thumb/9/92/sykr43lgyc2s3jf07thp2e3ntk2qvo8.png/1200px-%E8%97%BF%E8%97%BF%E7%AB%8B%E7%BB%98.png'), Skin(game='starrail', ch_index='huohuo', name='角色介绍立绘', url='https://patchwiki.biligame.com/images/sr"
+      }
+    },
+    "character_cn_latency_ms": 11,
+    "character_en": {
+      "found": true,
+      "repr": "<Character 藿藿/huohuo/フォフォ/곽향, SSR(5*****), element: 风, destiny: 丰饶>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "藿藿",
+        "cnnames": "[<ChineseName '藿藿'>]",
+        "destiny": "丰饶",
+        "element": "风",
+        "enname": "huohuo",
+        "ennames": "[<EnglishName 'huohuo'>]",
+        "gender": "Gender.FEMALE",
+        "group": "仙舟「罗浮」",
+        "index": "huohuo",
+        "is_extra": "False",
+        "jpname": "フォフォ",
+        "jpnames": "[<JapaneseName 'フォフォ'>]",
+        "krname": "곽향",
+        "krnames": "[<KoreanName '곽향'>]",
+        "names": "['huohuo', 'フォフォ', '藿藿', '곽향']",
+        "rarity": "5",
+        "release_time": "1700006400.0",
+        "skins": "[Skin(game='starrail', ch_index='huohuo', name='大招立绘', url='https://patchwiki.biligame.com/images/sr/thumb/9/92/sykr43lgyc2s3jf07thp2e3ntk2qvo8.png/1200px-%E8%97%BF%E8%97%BF%E7%AB%8B%E7%BB%98.png'), Skin(game='starrail', ch_index='huohuo', name='角色介绍立绘', url='https://patchwiki.biligame.com/images/sr"
+      }
+    },
+    "character_en_latency_ms": 9,
+    "danbooru_cn_tag": {
+      "tag": "huohuo_(honkai:_star_rail)"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "tag": "huohuo_(honkai:_star_rail)",
+      "count": 270
+    },
+    "danbooru_en_tag": {
+      "tag": "huohuo_(honkai:_star_rail)"
+    },
+    "danbooru_en_tag_with_posts": {
+      "tag": "huohuo_(honkai:_star_rail)",
+      "count": 270
+    }
+  },
+  {
+    "query_cn": "流萤",
+    "query_en": "firefly",
+    "game": "hsr",
+    "timestamp": "2026-06-03T13:51:36.136892+00:00",
+    "character_cn": {
+      "found": false,
+      "status": "coverage_gap"
+    },
+    "character_cn_latency_ms": 51,
+    "character_en": {
+      "found": false,
+      "status": "coverage_gap"
+    },
+    "character_en_latency_ms": 48,
+    "danbooru_cn_tag": {
+      "error": "AttributeError: 'NoneType' object has no attribute '__game_name__'"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "error": "AttributeError: 'NoneType' object has no attribute '__game_name__'"
+    },
+    "danbooru_en_tag": {
+      "error": "AttributeError: 'NoneType' object has no attribute '__game_name__'"
+    },
+    "danbooru_en_tag_with_posts": {
+      "error": "AttributeError: 'NoneType' object has no attribute '__game_name__'"
+    }
+  },
+  {
+    "query_cn": "阮梅",
+    "query_en": "ruan mei",
+    "game": "hsr",
+    "timestamp": "2026-06-03T13:51:36.434610+00:00",
+    "character_cn": {
+      "found": true,
+      "repr": "<Character 阮•梅/ruan_mei/ルアン・メェイ/완•매, SSR(5*****), element: 冰, destiny: 同谐>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "阮•梅",
+        "cnnames": "[<ChineseName '阮•梅'>]",
+        "destiny": "同谐",
+        "element": "冰",
+        "enname": "ruan_mei",
+        "ennames": "[<EnglishName 'ruan_mei'>]",
+        "gender": "Gender.FEMALE",
+        "group": "空间站「黑塔」",
+        "index": "ruanmei",
+        "is_extra": "False",
+        "jpname": "ルアン・メェイ",
+        "jpnames": "[<JapaneseName 'ルアン・メェイ'>]",
+        "krname": "완•매",
+        "krnames": "[<KoreanName '완•매'>]",
+        "names": "['ruan_mei', 'ルアン・メェイ', '阮•梅', '완•매']",
+        "rarity": "5",
+        "release_time": "1703635200.0",
+        "skins": "[Skin(game='starrail', ch_index='ruanmei', name='大招立绘', url='https://patchwiki.biligame.com/images/sr/thumb/4/4d/ovyckvgtq00gihwg8ug7qaqdkvxxvzr.png/1200px-%E9%98%AE%E2%80%A2%E6%A2%85%E7%AB%8B%E7%BB%98.png'), Skin(game='starrail', ch_index='ruanmei', name='角色介绍立绘', url='https://patchwiki.biligame.co"
+      }
+    },
+    "character_cn_latency_ms": 9,
+    "character_en": {
+      "found": true,
+      "repr": "<Character 阮•梅/ruan_mei/ルアン・メェイ/완•매, SSR(5*****), element: 冰, destiny: 同谐>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "阮•梅",
+        "cnnames": "[<ChineseName '阮•梅'>]",
+        "destiny": "同谐",
+        "element": "冰",
+        "enname": "ruan_mei",
+        "ennames": "[<EnglishName 'ruan_mei'>]",
+        "gender": "Gender.FEMALE",
+        "group": "空间站「黑塔」",
+        "index": "ruanmei",
+        "is_extra": "False",
+        "jpname": "ルアン・メェイ",
+        "jpnames": "[<JapaneseName 'ルアン・メェイ'>]",
+        "krname": "완•매",
+        "krnames": "[<KoreanName '완•매'>]",
+        "names": "['ruan_mei', 'ルアン・メェイ', '阮•梅', '완•매']",
+        "rarity": "5",
+        "release_time": "1703635200.0",
+        "skins": "[Skin(game='starrail', ch_index='ruanmei', name='大招立绘', url='https://patchwiki.biligame.com/images/sr/thumb/4/4d/ovyckvgtq00gihwg8ug7qaqdkvxxvzr.png/1200px-%E9%98%AE%E2%80%A2%E6%A2%85%E7%AB%8B%E7%BB%98.png'), Skin(game='starrail', ch_index='ruanmei', name='角色介绍立绘', url='https://patchwiki.biligame.co"
+      }
+    },
+    "character_en_latency_ms": 9,
+    "danbooru_cn_tag": {
+      "tag": "ruan_mei_(honkai:_star_rail)"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "tag": "ruan_mei_(honkai:_star_rail)",
+      "count": 525
+    },
+    "danbooru_en_tag": {
+      "tag": "ruan_mei_(honkai:_star_rail)"
+    },
+    "danbooru_en_tag_with_posts": {
+      "tag": "ruan_mei_(honkai:_star_rail)",
+      "count": 525
+    }
+  },
+  {
+    "query_cn": "宵宫",
+    "query_en": "yoimiya",
+    "game": "genshin",
+    "timestamp": "2026-06-03T13:51:36.487668+00:00",
+    "character_cn": {
+      "found": true,
+      "repr": "<Character 宵宫/yoimiya/宵宮/よいみや, female, 5*****, weapon: Weapon.BOW, element: Element.PYRO>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "宵宫",
+        "cnnames": "[<ChineseName '宵宫'>]",
+        "element": "Element.PYRO",
+        "enname": "yoimiya",
+        "ennames": "[<EnglishName 'yoimiya'>]",
+        "gender": "Gender.FEMALE",
+        "index": "yoimiya",
+        "is_extra": "False",
+        "jpname": "宵宮",
+        "jpnames": "[<JapaneseName '宵宮'>, <JapaneseName 'よいみや'>]",
+        "names": "['yoimiya', 'よいみや', '宵宫', '宵宮']",
+        "rarity": "5",
+        "release_time": "1628568000.0",
+        "skins": "[Skin(game='genshin', ch_index='yoimiya', name='Card', url='https://static.wikia.nocookie.net/gensin-impact/images/3/36/Yoimiya_Card.png/revision/latest?cb=20210607100839'), Skin(game='genshin', ch_index='yoimiya', name='Wish', url='https://static.wikia.nocookie.net/gensin-impact/images/8/89/Charact",
+        "weapon": "Weapon.BOW"
+      }
+    },
+    "character_cn_latency_ms": 1,
+    "character_en": {
+      "found": true,
+      "repr": "<Character 宵宫/yoimiya/宵宮/よいみや, female, 5*****, weapon: Weapon.BOW, element: Element.PYRO>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "宵宫",
+        "cnnames": "[<ChineseName '宵宫'>]",
+        "element": "Element.PYRO",
+        "enname": "yoimiya",
+        "ennames": "[<EnglishName 'yoimiya'>]",
+        "gender": "Gender.FEMALE",
+        "index": "yoimiya",
+        "is_extra": "False",
+        "jpname": "宵宮",
+        "jpnames": "[<JapaneseName '宵宮'>, <JapaneseName 'よいみや'>]",
+        "names": "['yoimiya', 'よいみや', '宵宫', '宵宮']",
+        "rarity": "5",
+        "release_time": "1628568000.0",
+        "skins": "[Skin(game='genshin', ch_index='yoimiya', name='Card', url='https://static.wikia.nocookie.net/gensin-impact/images/3/36/Yoimiya_Card.png/revision/latest?cb=20210607100839'), Skin(game='genshin', ch_index='yoimiya', name='Wish', url='https://static.wikia.nocookie.net/gensin-impact/images/8/89/Charact",
+        "weapon": "Weapon.BOW"
+      }
+    },
+    "character_en_latency_ms": 1,
+    "danbooru_cn_tag": {
+      "tag": "yoimiya_(genshin_impact)"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "tag": "yoimiya_(genshin_impact)",
+      "count": 2807
+    },
+    "danbooru_en_tag": {
+      "tag": "yoimiya_(genshin_impact)"
+    },
+    "danbooru_en_tag_with_posts": {
+      "tag": "yoimiya_(genshin_impact)",
+      "count": 2807
+    }
+  },
+  {
+    "query_cn": "纳西妲",
+    "query_en": "nahida",
+    "game": "genshin",
+    "timestamp": "2026-06-03T13:51:36.858093+00:00",
+    "character_cn": {
+      "found": true,
+      "repr": "<Character 纳西妲/nahida/ナヒーダ, female, 5*****, weapon: Weapon.CATALYST, element: Element.DENDRO>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "纳西妲",
+        "cnnames": "[<ChineseName '纳西妲'>]",
+        "element": "Element.DENDRO",
+        "enname": "nahida",
+        "ennames": "[<EnglishName 'nahida'>]",
+        "gender": "Gender.FEMALE",
+        "index": "nahida",
+        "is_extra": "False",
+        "jpname": "ナヒーダ",
+        "jpnames": "[<JapaneseName 'ナヒーダ'>]",
+        "names": "['nahida', 'ナヒーダ', '纳西妲']",
+        "rarity": "5",
+        "release_time": "1667361600.0",
+        "skins": "[Skin(game='genshin', ch_index='nahida', name='Card', url='https://static.wikia.nocookie.net/gensin-impact/images/4/4c/Nahida_Card.png/revision/latest?cb=20220926101608'), Skin(game='genshin', ch_index='nahida', name='Wish', url='https://static.wikia.nocookie.net/gensin-impact/images/d/dd/Character_",
+        "weapon": "Weapon.CATALYST"
+      }
+    },
+    "character_cn_latency_ms": 0,
+    "character_en": {
+      "found": true,
+      "repr": "<Character 纳西妲/nahida/ナヒーダ, female, 5*****, weapon: Weapon.CATALYST, element: Element.DENDRO>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "纳西妲",
+        "cnnames": "[<ChineseName '纳西妲'>]",
+        "element": "Element.DENDRO",
+        "enname": "nahida",
+        "ennames": "[<EnglishName 'nahida'>]",
+        "gender": "Gender.FEMALE",
+        "index": "nahida",
+        "is_extra": "False",
+        "jpname": "ナヒーダ",
+        "jpnames": "[<JapaneseName 'ナヒーダ'>]",
+        "names": "['nahida', 'ナヒーダ', '纳西妲']",
+        "rarity": "5",
+        "release_time": "1667361600.0",
+        "skins": "[Skin(game='genshin', ch_index='nahida', name='Card', url='https://static.wikia.nocookie.net/gensin-impact/images/4/4c/Nahida_Card.png/revision/latest?cb=20220926101608'), Skin(game='genshin', ch_index='nahida', name='Wish', url='https://static.wikia.nocookie.net/gensin-impact/images/d/dd/Character_",
+        "weapon": "Weapon.CATALYST"
+      }
+    },
+    "character_en_latency_ms": 0,
+    "danbooru_cn_tag": {
+      "tag": "nahida_(genshin_impact)"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "tag": "nahida_(genshin_impact)",
+      "count": 5033
+    },
+    "danbooru_en_tag": {
+      "tag": "nahida_(genshin_impact)"
+    },
+    "danbooru_en_tag_with_posts": {
+      "tag": "nahida_(genshin_impact)",
+      "count": 5033
+    }
+  },
+  {
+    "query_cn": "芙宁娜",
+    "query_en": "furina",
+    "game": "genshin",
+    "timestamp": "2026-06-03T13:51:36.859287+00:00",
+    "character_cn": {
+      "found": true,
+      "repr": "<Character 芙宁娜/furina/フリーナ, female, 5*****, weapon: Weapon.SWORD, element: Element.HYDRO>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "芙宁娜",
+        "cnnames": "[<ChineseName '芙宁娜'>]",
+        "element": "Element.HYDRO",
+        "enname": "furina",
+        "ennames": "[<EnglishName 'furina'>]",
+        "gender": "Gender.FEMALE",
+        "index": "furina",
+        "is_extra": "False",
+        "jpname": "フリーナ",
+        "jpnames": "[<JapaneseName 'フリーナ'>]",
+        "names": "['furina', 'フリーナ', '芙宁娜']",
+        "rarity": "5",
+        "release_time": "1699416000.0",
+        "skins": "[Skin(game='genshin', ch_index='furina', name='Card 1', url='https://static.wikia.nocookie.net/gensin-impact/images/2/27/Furina_Card.png/revision/latest?cb=20230925100151'), Skin(game='genshin', ch_index='furina', name='Card 2', url='https://static.wikia.nocookie.net/gensin-impact/images/9/96/Furina",
+        "weapon": "Weapon.SWORD"
+      }
+    },
+    "character_cn_latency_ms": 0,
+    "character_en": {
+      "found": true,
+      "repr": "<Character 芙宁娜/furina/フリーナ, female, 5*****, weapon: Weapon.SWORD, element: Element.HYDRO>",
+      "attrs": {
+        "alias_names": "[]",
+        "cnname": "芙宁娜",
+        "cnnames": "[<ChineseName '芙宁娜'>]",
+        "element": "Element.HYDRO",
+        "enname": "furina",
+        "ennames": "[<EnglishName 'furina'>]",
+        "gender": "Gender.FEMALE",
+        "index": "furina",
+        "is_extra": "False",
+        "jpname": "フリーナ",
+        "jpnames": "[<JapaneseName 'フリーナ'>]",
+        "names": "['furina', 'フリーナ', '芙宁娜']",
+        "rarity": "5",
+        "release_time": "1699416000.0",
+        "skins": "[Skin(game='genshin', ch_index='furina', name='Card 1', url='https://static.wikia.nocookie.net/gensin-impact/images/2/27/Furina_Card.png/revision/latest?cb=20230925100151'), Skin(game='genshin', ch_index='furina', name='Card 2', url='https://static.wikia.nocookie.net/gensin-impact/images/9/96/Furina",
+        "weapon": "Weapon.SWORD"
+      }
+    },
+    "character_en_latency_ms": 0,
+    "danbooru_cn_tag": {
+      "tag": "furina_(genshin_impact)"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "tag": "furina_(genshin_impact)",
+      "count": 5214
+    },
+    "danbooru_en_tag": {
+      "tag": "furina_(genshin_impact)"
+    },
+    "danbooru_en_tag_with_posts": {
+      "tag": "furina_(genshin_impact)",
+      "count": 5214
+    }
+  },
+  {
+    "query_cn": "玛薇卡",
+    "query_en": "mavuika",
+    "game": "genshin",
+    "timestamp": "2026-06-03T13:51:36.860777+00:00",
+    "character_cn": {
+      "found": false,
+      "status": "coverage_gap"
+    },
+    "character_cn_latency_ms": 52,
+    "character_en": {
+      "found": false,
+      "status": "coverage_gap"
+    },
+    "character_en_latency_ms": 47,
+    "danbooru_cn_tag": {
+      "error": "AttributeError: 'NoneType' object has no attribute '__game_name__'"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "error": "AttributeError: 'NoneType' object has no attribute '__game_name__'"
+    },
+    "danbooru_en_tag": {
+      "error": "AttributeError: 'NoneType' object has no attribute '__game_name__'"
+    },
+    "danbooru_en_tag_with_posts": {
+      "error": "AttributeError: 'NoneType' object has no attribute '__game_name__'"
+    }
+  },
+  {
+    "query_cn": "阿米娅",
+    "query_en": "amiya",
+    "game": "arknights",
+    "timestamp": "2026-06-03T13:51:37.155037+00:00",
+    "character_cn": {
+      "found": true,
+      "repr": "<Character R001 - 阿米娅/amiya/アーミヤ, female, 5*****>",
+      "attrs": {
+        "alias_names": "[]",
+        "clazz": "Clazz.CASTER",
+        "cnname": "阿米娅",
+        "cnnames": "[<ChineseName '阿米娅'>]",
+        "enname": "amiya",
+        "ennames": "[<EnglishName 'amiya'>]",
+        "gender": "Gender.FEMALE",
+        "index": "R001",
+        "is_extra": "False",
+        "jpname": "アーミヤ",
+        "jpnames": "[<JapaneseName 'アーミヤ'>]",
+        "names": "['amiya', 'アーミヤ', '阿米娅']",
+        "rarity": "5",
+        "release_time": "1556589600.0",
+        "skins": "[Skin(game='arknights', ch_index='R001', name='默认服装 - 精英零', url='https://media.prts.wiki/d/dd/%E7%AB%8B%E7%BB%98_%E9%98%BF%E7%B1%B3%E5%A8%85_1.png'), Skin(game='arknights', ch_index='R001', name='默认服装 - 精英一', url='https://media.prts.wiki/3/34/%E7%AB%8B%E7%BB%98_%E9%98%BF%E7%B1%B3%E5%A8%85_1%2B.png')"
+      }
+    },
+    "character_cn_latency_ms": 1,
+    "character_en": {
+      "found": true,
+      "repr": "<Character R001 - 阿米娅/amiya/アーミヤ, female, 5*****>",
+      "attrs": {
+        "alias_names": "[]",
+        "clazz": "Clazz.CASTER",
+        "cnname": "阿米娅",
+        "cnnames": "[<ChineseName '阿米娅'>]",
+        "enname": "amiya",
+        "ennames": "[<EnglishName 'amiya'>]",
+        "gender": "Gender.FEMALE",
+        "index": "R001",
+        "is_extra": "False",
+        "jpname": "アーミヤ",
+        "jpnames": "[<JapaneseName 'アーミヤ'>]",
+        "names": "['amiya', 'アーミヤ', '阿米娅']",
+        "rarity": "5",
+        "release_time": "1556589600.0",
+        "skins": "[Skin(game='arknights', ch_index='R001', name='默认服装 - 精英零', url='https://media.prts.wiki/d/dd/%E7%AB%8B%E7%BB%98_%E9%98%BF%E7%B1%B3%E5%A8%85_1.png'), Skin(game='arknights', ch_index='R001', name='默认服装 - 精英一', url='https://media.prts.wiki/3/34/%E7%AB%8B%E7%BB%98_%E9%98%BF%E7%B1%B3%E5%A8%85_1%2B.png')"
+      }
+    },
+    "character_en_latency_ms": 1,
+    "danbooru_cn_tag": {
+      "tag": "amiya_(arknights)"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "tag": "amiya_(arknights)",
+      "count": 6449
+    },
+    "danbooru_en_tag": {
+      "tag": "amiya_(arknights)"
+    },
+    "danbooru_en_tag_with_posts": {
+      "tag": "amiya_(arknights)",
+      "count": 6449
+    }
+  },
+  {
+    "query_cn": "夕",
+    "query_en": "dusk",
+    "game": "arknights",
+    "timestamp": "2026-06-03T13:51:37.608447+00:00",
+    "character_cn": {
+      "found": true,
+      "repr": "<Character NM02 - 夕/dusk/シー, female, 6******>",
+      "attrs": {
+        "alias_names": "[]",
+        "clazz": "Clazz.CASTER",
+        "cnname": "夕",
+        "cnnames": "[<ChineseName '夕'>]",
+        "enname": "dusk",
+        "ennames": "[<EnglishName 'dusk'>]",
+        "gender": "Gender.FEMALE",
+        "index": "NM02",
+        "is_extra": "False",
+        "jpname": "シー",
+        "jpnames": "[<JapaneseName 'シー'>]",
+        "names": "['dusk', 'シー', '夕']",
+        "rarity": "6",
+        "release_time": "1612512000.0",
+        "skins": "[Skin(game='arknights', ch_index='NM02', name='默认服装 - 精英零', url='https://media.prts.wiki/6/6a/%E7%AB%8B%E7%BB%98_%E5%A4%95_1.png'), Skin(game='arknights', ch_index='NM02', name='默认服装 - 精英二', url='https://media.prts.wiki/0/0a/%E7%AB%8B%E7%BB%98_%E5%A4%95_2.png'), Skin(game='arknights', ch_index='NM02"
+      }
+    },
+    "character_cn_latency_ms": 3,
+    "character_en": {
+      "found": true,
+      "repr": "<Character NM02 - 夕/dusk/シー, female, 6******>",
+      "attrs": {
+        "alias_names": "[]",
+        "clazz": "Clazz.CASTER",
+        "cnname": "夕",
+        "cnnames": "[<ChineseName '夕'>]",
+        "enname": "dusk",
+        "ennames": "[<EnglishName 'dusk'>]",
+        "gender": "Gender.FEMALE",
+        "index": "NM02",
+        "is_extra": "False",
+        "jpname": "シー",
+        "jpnames": "[<JapaneseName 'シー'>]",
+        "names": "['dusk', 'シー', '夕']",
+        "rarity": "6",
+        "release_time": "1612512000.0",
+        "skins": "[Skin(game='arknights', ch_index='NM02', name='默认服装 - 精英零', url='https://media.prts.wiki/6/6a/%E7%AB%8B%E7%BB%98_%E5%A4%95_1.png'), Skin(game='arknights', ch_index='NM02', name='默认服装 - 精英二', url='https://media.prts.wiki/0/0a/%E7%AB%8B%E7%BB%98_%E5%A4%95_2.png'), Skin(game='arknights', ch_index='NM02"
+      }
+    },
+    "character_en_latency_ms": 2,
+    "danbooru_cn_tag": {
+      "tag": "dusk_(arknights)"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "tag": "dusk_(arknights)",
+      "count": 1921
+    },
+    "danbooru_en_tag": {
+      "tag": "dusk_(arknights)"
+    },
+    "danbooru_en_tag_with_posts": {
+      "tag": "dusk_(arknights)",
+      "count": 1921
+    }
+  },
+  {
+    "query_cn": "黑贞",
+    "query_en": "jeanne d'arc alter",
+    "game": "fgo",
+    "timestamp": "2026-06-03T13:51:37.621970+00:00",
+    "character_cn": {
+      "found": true,
+      "repr": "<Character 106 - 贞德〔Alter〕/jeanne_d_arc_alter/ジャンヌ・ダルク〔オルタ〕/ジャンヌ・ダルク・オルタ/ジャンヌ・オルタ, female, 5*****, class: Clazz.AVENGER>",
+      "attrs": {
+        "accessible": "True",
+        "alias_names": "[<ChineseAliasName '黑贞'>, <ChineseAliasName '从者106'>, <ChineseAliasName '贞德・Alter'>, <ChineseAliasName '贞德·Alter'>]",
+        "clazz": "Clazz.AVENGER",
+        "cnname": "贞德〔Alter〕",
+        "cnnames": "[<ChineseName '贞德〔Alter〕'>]",
+        "enname": "jeanne_d_arc_alter",
+        "ennames": "[<EnglishName 'jeanne_d_arc_alter'>]",
+        "gender": "Gender.FEMALE",
+        "index": "106",
+        "is_extra": "False",
+        "jpname": "ジャンヌ・ダルク〔オルタ〕",
+        "jpnames": "[<JapaneseName 'ジャンヌ・ダルク〔オルタ〕'>, <JapaneseName 'ジャンヌ・ダルク・オルタ'>, <JapaneseName 'ジャンヌ・オルタ'>]",
+        "names": "['jeanne_d_arc_alter', 'ジャンヌ・オルタ', 'ジャンヌ・ダルク〔オルタ〕', 'ジャンヌ・ダルク・オルタ', '贞德〔Alter〕']",
+        "rarity": "5",
+        "release_time": null,
+        "skins": "[Skin(game='fgo', ch_index=106, name='第1阶段', url='https://fgo.wiki//https://media.fgo.wiki/d/d9/%E9%BB%91%E8%B4%9E%E7%81%B5%E5%9F%BA%E5%86%8D%E4%B8%B4I.png'), Skin(game='fgo', ch_index=106, name='第2阶段', url='https://fgo.wiki//https://media.fgo.wiki/8/8f/%E9%BB%91%E8%B4%9E%E7%81%B5%E5%9F%BA%E5%86%8D%"
+      }
+    },
+    "character_cn_latency_ms": 40,
+    "character_en": {
+      "found": true,
+      "repr": "<Character 106 - 贞德〔Alter〕/jeanne_d_arc_alter/ジャンヌ・ダルク〔オルタ〕/ジャンヌ・ダルク・オルタ/ジャンヌ・オルタ, female, 5*****, class: Clazz.AVENGER>",
+      "attrs": {
+        "accessible": "True",
+        "alias_names": "[<ChineseAliasName '黑贞'>, <ChineseAliasName '从者106'>, <ChineseAliasName '贞德・Alter'>, <ChineseAliasName '贞德·Alter'>]",
+        "clazz": "Clazz.AVENGER",
+        "cnname": "贞德〔Alter〕",
+        "cnnames": "[<ChineseName '贞德〔Alter〕'>]",
+        "enname": "jeanne_d_arc_alter",
+        "ennames": "[<EnglishName 'jeanne_d_arc_alter'>]",
+        "gender": "Gender.FEMALE",
+        "index": "106",
+        "is_extra": "False",
+        "jpname": "ジャンヌ・ダルク〔オルタ〕",
+        "jpnames": "[<JapaneseName 'ジャンヌ・ダルク〔オルタ〕'>, <JapaneseName 'ジャンヌ・ダルク・オルタ'>, <JapaneseName 'ジャンヌ・オルタ'>]",
+        "names": "['jeanne_d_arc_alter', 'ジャンヌ・オルタ', 'ジャンヌ・ダルク〔オルタ〕', 'ジャンヌ・ダルク・オルタ', '贞德〔Alter〕']",
+        "rarity": "5",
+        "release_time": null,
+        "skins": "[Skin(game='fgo', ch_index=106, name='第1阶段', url='https://fgo.wiki//https://media.fgo.wiki/d/d9/%E9%BB%91%E8%B4%9E%E7%81%B5%E5%9F%BA%E5%86%8D%E4%B8%B4I.png'), Skin(game='fgo', ch_index=106, name='第2阶段', url='https://fgo.wiki//https://media.fgo.wiki/8/8f/%E9%BB%91%E8%B4%9E%E7%81%B5%E5%9F%BA%E5%86%8D%"
+      }
+    },
+    "character_en_latency_ms": 1,
+    "danbooru_cn_tag": {
+      "tag": "jeanne_d'arc_alter_(fate)"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "tag": "jeanne_d'arc_alter_(fate)",
+      "count": 11237
+    },
+    "danbooru_en_tag": {
+      "tag": "jeanne_d'arc_alter_(fate)"
+    },
+    "danbooru_en_tag_with_posts": {
+      "tag": "jeanne_d'arc_alter_(fate)",
+      "count": 11237
+    }
+  },
+  {
+    "query_cn": "星野",
+    "query_en": "hoshino",
+    "game": "blue_archive",
+    "timestamp": "2026-06-03T13:51:38.112821+00:00",
+    "character_cn": {
+      "found": true,
+      "repr": "<Character 星野/hoshino/takanashi_hoshino/小鳥遊ホシノ/たかなしホシノ, SSR(3***), role: Role.TANK, attack: AttackType.PENETRATION, weapon: WeaponType.SG>",
+      "attrs": {
+        "alias_names": "[]",
+        "attack_type": "AttackType.PENETRATION",
+        "cnname": "星野",
+        "cnnames": "[<ChineseName '星野'>]",
+        "enname": "hoshino",
+        "ennames": "[<EnglishName 'hoshino'>, <EnglishName 'takanashi_hoshino'>]",
+        "gender": "Gender.FEMALE",
+        "index": "hoshino",
+        "is_extra": "False",
+        "jpname": "小鳥遊ホシノ",
+        "jpnames": "[<JapaneseName '小鳥遊ホシノ'>, <JapaneseName 'たかなしホシノ'>]",
+        "names": "['hoshino', 'takanashi_hoshino', 'たかなしホシノ', '小鳥遊ホシノ', '星野']",
+        "rarity": "3",
+        "release_time": "1612429200.0",
+        "role": "Role.TANK",
+        "skins": "[Skin(game='bluearchive', ch_index='hoshino', name='默认', url='https://cdnimg.gamekee.com/wiki2.0/images/829/4408/2021/10/4/250871.png'), Skin(game='bluearchive', ch_index='hoshino', name='泳装', url='https://cdnimg.gamekee.com/wiki2.0/images/w_1134/h_1304/829/43637/2022/6/20/997487.png')]",
+        "weapon_type": "WeaponType.SG"
+      }
+    },
+    "character_cn_latency_ms": 1,
+    "character_en": {
+      "found": true,
+      "repr": "<Character 星野/hoshino/takanashi_hoshino/小鳥遊ホシノ/たかなしホシノ, SSR(3***), role: Role.TANK, attack: AttackType.PENETRATION, weapon: WeaponType.SG>",
+      "attrs": {
+        "alias_names": "[]",
+        "attack_type": "AttackType.PENETRATION",
+        "cnname": "星野",
+        "cnnames": "[<ChineseName '星野'>]",
+        "enname": "hoshino",
+        "ennames": "[<EnglishName 'hoshino'>, <EnglishName 'takanashi_hoshino'>]",
+        "gender": "Gender.FEMALE",
+        "index": "hoshino",
+        "is_extra": "False",
+        "jpname": "小鳥遊ホシノ",
+        "jpnames": "[<JapaneseName '小鳥遊ホシノ'>, <JapaneseName 'たかなしホシノ'>]",
+        "names": "['hoshino', 'takanashi_hoshino', 'たかなしホシノ', '小鳥遊ホシノ', '星野']",
+        "rarity": "3",
+        "release_time": "1612429200.0",
+        "role": "Role.TANK",
+        "skins": "[Skin(game='bluearchive', ch_index='hoshino', name='默认', url='https://cdnimg.gamekee.com/wiki2.0/images/829/4408/2021/10/4/250871.png'), Skin(game='bluearchive', ch_index='hoshino', name='泳装', url='https://cdnimg.gamekee.com/wiki2.0/images/w_1134/h_1304/829/43637/2022/6/20/997487.png')]",
+        "weapon_type": "WeaponType.SG"
+      }
+    },
+    "character_en_latency_ms": 1,
+    "danbooru_cn_tag": {
+      "tag": "hoshino_(blue_archive)"
+    },
+    "danbooru_cn_tag_with_posts": {
+      "tag": "hoshino_(blue_archive)",
+      "count": 4869
+    },
+    "danbooru_en_tag": {
+      "tag": "hoshino_(blue_archive)"
+    },
+    "danbooru_en_tag_with_posts": {
+      "tag": "hoshino_(blue_archive)",
+      "count": 4869
+    }
+  }
+]

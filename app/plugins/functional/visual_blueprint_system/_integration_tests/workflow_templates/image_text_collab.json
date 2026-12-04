@@ -1,0 +1,114 @@
+{
+  "name": "图文协作 (Image-Text Collab)",
+  "description": "上传参考图片抽取角色/场景视觉事实，同时输入文字意图作为创作方向补充。Vision Blueprint 输出作为 Intent Blueprint 的上游约束（reference_blueprint），融合后转写为云端导演式提示词。",
+  "icon": "🔀",
+  "engine_scope": "cloud",
+  "media_type": "image",
+  "task_type": "img2img",
+  "version": "1.0",
+  "pipeline": {
+    "nodes": [
+      {
+        "id": "image_input_1",
+        "type": "image_input",
+        "position": { "x": 0, "y": -100 },
+        "data": {
+          "label": "参考图片",
+          "params": {
+            "image_path": null
+          }
+        }
+      },
+      {
+        "id": "text_input_1",
+        "type": "text_input",
+        "position": { "x": 0, "y": 100 },
+        "data": {
+          "label": "创作意图",
+          "params": {
+            "text": ""
+          }
+        }
+      },
+      {
+        "id": "vision_blueprint_1",
+        "type": "vision_blueprint",
+        "position": { "x": 300, "y": -100 },
+        "data": {
+          "label": "视觉蓝图",
+          "params": {
+            "image_path": null,
+            "task_mode": "general",
+            "language": "zh",
+            "strict_face_guard": true,
+            "allow_style_abstraction": false,
+            "enable_image_resize": false,
+            "enable_post_check": true,
+            "llm_config_id": ""
+          }
+        }
+      },
+      {
+        "id": "intent_blueprint_1",
+        "type": "intent_blueprint",
+        "position": { "x": 600, "y": 0 },
+        "data": {
+          "label": "意图蓝图",
+          "params": {
+            "user_intent_text": "",
+            "task_mode": "general",
+            "language": "zh",
+            "strict_user_lock": true,
+            "reference_blueprint": {},
+            "llm_config_id": ""
+          }
+        }
+      },
+      {
+        "id": "blueprint_to_cloud_1",
+        "type": "blueprint_to_cloud",
+        "position": { "x": 900, "y": 0 },
+        "data": {
+          "label": "云端提示词",
+          "params": {
+            "visual_blueprint": {},
+            "language": "zh",
+            "task_mode_override": "",
+            "enable_post_check": true,
+            "llm_config_id": ""
+          }
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e_image_vision",
+        "source": "image_input_1",
+        "target": "vision_blueprint_1",
+        "sourceHandle": "image_path",
+        "targetHandle": "image_path"
+      },
+      {
+        "id": "e_vision_intent_ref",
+        "source": "vision_blueprint_1",
+        "target": "intent_blueprint_1",
+        "sourceHandle": "visual_blueprint",
+        "targetHandle": "reference_blueprint"
+      },
+      {
+        "id": "e_text_intent",
+        "source": "text_input_1",
+        "target": "intent_blueprint_1",
+        "sourceHandle": "text",
+        "targetHandle": "user_intent_text"
+      },
+      {
+        "id": "e_intent_cloud",
+        "source": "intent_blueprint_1",
+        "target": "blueprint_to_cloud_1",
+        "sourceHandle": "visual_blueprint",
+        "targetHandle": "visual_blueprint"
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "run_id": "fc_20260601_210557_5fcc68",
+  "node_id": "renderer",
+  "node_type": "renderer",
+  "model": "",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "concept_units_count": 13,
+    "checkpoint_profile": "vanilla_sdxl"
+  },
+  "raw_output": "",
+  "parsed_output": {
+    "positive_text_g": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, water reflections and sky lanterns interweaving, low-key value structure, warm palace lanterns vs cool night sky, clean outlines soft cel shading, Red ribbons guiding gaze",
+    "positive_text_l": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, 1girl, pink_hair, yokozuwari, night_sky, lantern, reflection, outline, clean outlines soft cel shading, oil-paper_umbrella",
+    "negative_text_g": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text",
+    "negative_text_l": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text"
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": []
+  },
+  "diagnostics": {
+    "positive_g_chars": 252,
+    "positive_l_chars": 203,
+    "negative_g_chars": 287,
+    "renderer_blocks": 8,
+    "trimmed_units": 0,
+    "trimmed_unit_ids": [],
+    "core_overflow": false,
+    "overflow_unit_ids": [],
+    "semantic_under_materialization": false
+  },
+  "elapsed_seconds": 0.005,
+  "llm_call": {
+    "called": false,
+    "endpoint": "",
+    "model": "",
+    "provider": "",
+    "skill_file": "",
+    "skill_name": "",
+    "system_prompt_chars": 0
+  },
+  "concept_trace": {
+    "upstream_node": "",
+    "upstream_concepts_in_count": 0,
+    "concepts_in": [],
+    "concepts_out": [],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0,
+    "version": "v2",
+    "detailed_traces": []
+  },
+  "core_concept_overflow": false,
+  "render_output_snapshot": {
+    "positive_text_g": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, water reflections and sky lanterns interweaving, low-key value structure, warm palace lanterns vs cool night sky, clean outlines soft cel shading, Red ribbons guiding gaze",
+    "positive_text_l": "masterpiece, best quality, anatomically correct, correct anatomy, natural hands, 1girl, pink_hair, yokozuwari, night_sky, lantern, reflection, outline, clean outlines soft cel shading, oil-paper_umbrella",
+    "negative_text_g": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text",
+    "negative_text_l": "lowres, bad anatomy, bad hands, bad fingers, missing fingers, extra fingers, extra digits, fewer digits, mutated hands, deformed hands, poorly drawn hands, bad proportions, deformed, mutated, malformed limbs, extra limbs, missing limbs, blurry, jpeg artifacts, watermark, signature, text",
+    "renderer_diagnostics": {
+      "blocks": [
+        {
+          "block_name": "subject",
+          "tokens": [
+            "1girl"
+          ],
+          "unit_ids": [
+            "cu_001"
+          ],
+          "text": "1girl",
+          "estimated_tokens": 3
+        },
+        {
+          "block_name": "appearance",
+          "tokens": [
+            "pink_hair"
+          ],
+          "unit_ids": [
+            "cu_002"
+          ],
+          "text": "pink_hair",
+          "estimated_tokens": 3
+        },
+        {
+          "block_name": "pose_action",
+          "tokens": [
+            "yokozuwari"
+          ],
+          "unit_ids": [
+            "cu_004"
+          ],
+          "text": "yokozuwari",
+          "estimated_tokens": 3
+        },
+        {
+          "block_name": "scene",
+          "tokens": [
+            "night_sky",
+            "lantern",
+            "reflection"
+          ],
+          "unit_ids": [
+            "cu_005",
+            "cu_006",
+            "cu_007"
+          ],
+          "text": "night_sky, lantern, reflection",
+          "estimated_tokens": 8
+        },
+        {
+          "block_name": "composition",
+          "tokens": [
+            "water reflections and sky lanterns interweaving"
+          ],
+          "unit_ids": [
+            "cu_009"
+          ],
+          "text": "water reflections and sky lanterns interweaving",
+          "estimated_tokens": 3
+        },
+        {
+          "block_name": "lighting",
+          "tokens": [
+            "low-key value structure",
+            "warm palace lanterns vs cool night sky"
+          ],
+          "unit_ids": [
+            "cu_011",
+            "cu_012"
+          ],
+          "text": "low-key value structure, warm palace lanterns vs cool night sky",
+          "estimated_tokens": 6
+        },
+        {
+          "block_name": "style",
+          "tokens": [
+            "clean outlines soft cel shading",
+            "Red ribbons guiding gaze",
+            "outline"
+          ],
+          "unit_ids": [
+            "cu_010",
+            "cu_013",
+            "cu_008"
+          ],
+          "text": "clean outlines soft cel shading, Red ribbons guiding gaze, outline",
+          "estimated_tokens": 9
+        },
+        {
+          "block_name": "object_details",
+          "tokens": [
+            "oil-paper_umbrella"
+          ],
+          "unit_ids": [
+            "cu_003"
+          ],
+          "text": "oil-paper_umbrella",
+          "estimated_tokens": 3
+        }
+      ],
+      "trimmed_units": [],
+      "core_concept_overflow": false,
+      "overflow_unit_ids": [],
+      "semantic_under_materialization": false
+    }
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "run_id": "fc_20260601_210557_5fcc68",
+  "node_id": "tag_retrieve_review",
+  "node_type": "llm",
+  "model": "model-instruct.gguf",
+  "checkpoint_profile": "vanilla_sdxl",
+  "input": {
+    "blueprint_keys": [
+      "meta",
+      "panoramic_narrative",
+      "dimension_narratives",
+      "key_concepts",
+      "fact_card",
+      "provenance",
+      "safety",
+      "model_targets"
+    ],
+    "key_concepts_count": 20,
+    "has_director_notes": true,
+    "checkpoint_profile": "vanilla_sdxl"
+  },
+  "raw_output": "",
+  "parsed_output": {
+    "meta": {
+      "producer_node": "tag_review_ir",
+      "version": "2.2.0",
+      "checkpoint_profile": "vanilla_sdxl",
+      "canonical_metadata_prefed": true
+    },
+    "accepted_tags_lite": [
+      {
+        "tag": "1girl",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "pink_hair",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "oil-paper_umbrella",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "yokozuwari",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "night_sky",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "lantern",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "reflection",
+        "source": "retrieved_candidate"
+      },
+      {
+        "tag": "outline",
+        "source": "retrieved_candidate"
+      }
+    ],
+    "rejected_tags_lite": [
+      {
+        "tag": "blurry",
+        "reason_type": "pollution"
+      },
+      {
+        "tag": "eating",
+        "reason_type": "intent_irrelevant"
+      },
+      {
+        "tag": "holding",
+        "reason_type": "intent_irrelevant"
+      },
+      {
+        "tag": "sideways",
+        "reason_type": "intent_irrelevant"
+      }
+    ],
+    "creative_carryover": [
+      {
+        "concept_cn": "红丝带引导视线",
+        "concept_en": "Red ribbons guiding gaze",
+        "carryover_type": "focal_hierarchy",
+        "source_concept_id": "kc_015"
+      },
+      {
+        "concept_cn": "水面倒影与孔明灯交织",
+        "concept_en": "Water reflections and sky lanterns interweaving",
+        "carryover_type": "spatial_staging",
+        "source_concept_id": "kc_016"
+      },
+      {
+        "concept_cn": "干净轮廓线、soft cel shading",
+        "concept_en": "Clean outlines, soft cel shading",
+        "carryover_type": "style_hint",
+        "source_concept_id": "kc_017"
+      },
+      {
+        "concept_cn": "low-key 明暗结构",
+        "concept_en": "Low-key value structure",
+        "carryover_type": "lighting_hint",
+        "source_concept_id": "kc_013"
+      },
+      {
+        "concept_cn": "暖宫灯与冷夜空的冷暖对比",
+        "concept_en": "Warm palace lanterns vs. cool night sky",
+        "carryover_type": "color_script",
+        "source_concept_id": "kc_014"
+      }
+    ],
+    "dropped_inferred_details": [
+      {
+        "concept_cn": "粉发琥珀眸佳人",
+        "concept_en": "Maiden with pink hair and amber eyes",
+        "reason_type": "unspecified_attribute",
+        "source_concept_id": "kc_002"
+      },
+      {
+        "concept_cn": "红白相间油纸伞",
+        "concept_en": "Red-and-white paper umbrella",
+        "reason_type": "unspecified_attribute",
+        "source_concept_id": "kc_003"
+      },
+      {
+        "concept_cn": "侧坐于画舫之畔",
+        "concept_en": "Seated sideways on riverboat",
+        "reason_type": "unspecified_attribute",
+        "source_concept_id": "kc_004"
+      },
+      {
+        "concept_cn": "指尖轻抵唇畔",
+        "concept_en": "Fingertip gently touching lips",
+        "reason_type": "unspecified_attribute",
+        "source_concept_id": "kc_005"
+      },
+      {
+        "concept_cn": "眼神温柔神秘",
+        "concept_en": "Eyes tender and mysterious",
+        "reason_type": "unspecified_attribute",
+        "source_concept_id": "kc_006"
+      }
+    ],
+    "miss_tags": [
+      {
+        "concept_cn": "盛世夜空下的宿命邂逅",
+        "concept_en": "Fateful encounter under the grand night sky",
+        "dimension": "composition",
+        "source_concept_id": "kc_001",
+        "direction": "search hint, not canonical tag"
+      },
+      {
+        "concept_cn": "波光粼粼的江面",
+        "concept_en": "Shimmering river surface",
+        "dimension": "scene",
+        "source_concept_id": "kc_007",
+        "direction": "search hint, not canonical tag"
+      },
+      {
+        "concept_cn": "满城河灯",
+        "concept_en": "Full city of river lanterns",
+        "dimension": "scene",
+        "source_concept_id": "kc_008",
+        "direction": "search hint, not canonical tag"
+      },
+      {
+        "concept_cn": "漫天孔明灯",
+        "concept_en": "Sky lanterns drifting everywhere",
+        "dimension": "scene",
+        "source_concept_id": "kc_009",
+        "direction": "search hint, not canonical tag"
+      },
+      {
+        "concept_cn": "宫灯暖光晕染",
+        "concept_en": "Warm palace lantern glow surrounding",
+        "dimension": "lighting",
+        "source_concept_id": "kc_010",
+        "direction": "search hint, not canonical tag"
+      },
+      {
+        "concept_cn": "红丝带飘散",
+        "concept_en": "Red ribbons floating",
+        "dimension": "object",
+        "source_concept_id": "kc_011",
+        "direction": "search hint, not canonical tag"
+      }
+    ],
+    "coverage_audit": [
+      {
+        "concept_id": "kc_001",
+        "status": "missing_no_canonical"
+      },
+      {
+        "concept_id": "kc_002",
+        "status": "rejected_over_specific"
+      },
+      {
+        "concept_id": "kc_003",
+        "status": "rejected_over_specific"
+      },
+      {
+        "concept_id": "kc_004",
+        "status": "rejected_over_specific"
+      },
+      {
+        "concept_id": "kc_005",
+        "status": "rejected_over_specific"
+      },
+      {
+        "concept_id": "kc_006",
+        "status": "rejected_over_specific"
+      },
+      {
+        "concept_id": "kc_007",
+        "status": "missing_no_canonical"
+      },
+      {
+        "concept_id": "kc_008",
+        "status": "missing_no_canonical"
+      },
+      {
+        "concept_id": "kc_009",
+        "status": "missing_no_canonical"
+      },
+      {
+        "concept_id": "kc_010",
+        "status": "missing_no_canonical"
+      },
+      {
+        "concept_id": "kc_011",
+        "status": "rejected_over_specific"
+      },
+      {
+        "concept_id": "kc_012",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_013",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_014",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_015",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_016",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_017",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_018",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_019",
+        "status": "covered_by_accepted_tag"
+      },
+      {
+        "concept_id": "kc_020",
+        "status": "covered_by_accepted_tag"
+      }
+    ],
+    "uncertain_tags": [],
+    "source_alignment_warnings": [
+      {
+        "concept_id": "kc_002",
+        "issue": "source_claim_too_strong",
+        "reason": "evidence says 隐含 but source=user_stated"
+      },
+      {
+        "concept_id": "kc_003",
+        "issue": "source_claim_too_strong",
+        "reason": "evidence says 隐含 but source=user_stated"
+      },
+      {
+        "concept_id": "kc_004",
+        "issue": "source_claim_too_strong",
+        "reason": "evidence says 隐含 but source=user_stated"
+      },
+      {
+        "concept_id": "kc_005",
+        "issue": "source_claim_too_strong",
+        "reason": "evidence says 隐含 but source=user_stated"
+      },
+      {
+        "concept_id": "kc_006",
+        "issue": "source_claim_too_strong",
+        "reason": "evidence says 隐含 but source=user_stated"
+      }
+    ],
+    "tool_trace": [],
+    "diagnostics": {
+      "verification_uncertain": false,
+      "tool_calls_count": 0,
+      "tool_exhausted": false,
+      "sdxl_pollution_found": [
+        "blurry"
+      ],
+      "exclude_from_ab_normal_pool": false,
+      "exclude_reasons": [],
+      "tool_trace_consistency": true,
+      "tool_budget_violation_count": 0,
+      "carryover_enum_violation_count": 0,
+      "over_specific_carryover_count": 0
+    }
+  },
+  "schema_validation": {
+    "json_parse_success": true,
+    "strict_schema_validation_success": true,
+    "schema_errors": []
+  },
+  "adaptation_or_repair": {
+    "format_adaptation_actions": [],
+    "semantic_repair_actions": [],
+    "bucket_correction_actions": []
+  },
+  "diagnostics": {
+    "retrieved_tags_count": 38,
+    "token_estimate": {
+      "system_tokens": 5162,
+      "user_tokens": 4689,
+      "tools_tokens": 657,
+      "total_estimate": 10508,
+      "raw_tag_chars_per_tag": 1230,
+      "slim_tag_chars_per_tag": 140,
+      "tag_count": 38,
+      "kc_count": 20
+    },
+    "is_lite_format": true,
+    "accepted_count": 8,
+    "rejected_count": 4,
+    "carryover_count": 5,
+    "tool_calls_count": 0,
+    "tool_exhausted": false,
+    "tool_trace_consistency": true,
+    "tool_trace": [],
+    "tool_status": "ok",
+    "tool_status_note": "raw response reported exhausted_fallback, but parsed_output.diagnostics shows tool_exhausted=false (source of truth = parsed_output)"
+  },
+  "elapsed_seconds": 251.279,
+  "llm_call": {
+    "called": true,
+    "endpoint": "http://192.168.0.103:8080",
+    "model": "model-instruct.gguf",
+    "provider": "llama",
+    "skill_file": "tag_review_ir.lite.en.md",
+    "skill_name": "tag_review_ir",
+    "system_prompt_chars": 15487
+  },
+  "concept_trace": {
+    "upstream_node": "blueprint_critic",
+    "upstream_concepts_in_count": 20,
+    "concepts_in": [],
+    "concepts_out": [],
+    "lost": [],
+    "added": [],
+    "modified": [],
+    "loss_count": 0,
+    "addition_count": 0,
+    "modification_count": 0,
+    "version": "v2",
+    "detailed_traces": []
+  },
+  "core_concept_overflow": false
+}

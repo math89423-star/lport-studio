@@ -1,0 +1,368 @@
+{
+  "eye_closure": {
+    "near_neighbor_group": {
+      "tags": [
+        "closed_eyes",
+        "half-closed_eyes",
+        "winking"
+      ],
+      "description": "闭眼程度近邻。closed_eyes=全闭, half-closed_eyes=半闭, winking=单眼眨",
+      "source": "Phase A audit (2026-05-27) — round 2 experiment findings"
+    }
+  },
+  "closed_eyes": {
+    "near_neighbor_groups": [
+      "eye_closure"
+    ]
+  },
+  "half-closed_eyes": {
+    "near_neighbor_groups": [
+      "eye_closure"
+    ]
+  },
+  "winking": {
+    "near_neighbor_groups": [
+      "eye_closure"
+    ]
+  },
+  "arm_position_front": {
+    "near_neighbor_group": {
+      "tags": [
+        "crossed_arms",
+        "arms_behind_back",
+        "arm_up",
+        "arms_up"
+      ],
+      "description": "手臂位置近邻。crossed_arms=胸前交叉, arms_behind_back=背后, arm_up=单臂举起, arms_up=双臂上举",
+      "source": "Phase A audit (2026-05-27) — round 2 experiment findings"
+    }
+  },
+  "crossed_arms": {
+    "near_neighbor_groups": [
+      "arm_position_front"
+    ]
+  },
+  "arms_behind_back": {
+    "near_neighbor_groups": [
+      "arm_position_front"
+    ]
+  },
+  "arm_up": {
+    "near_neighbor_groups": [
+      "arm_position_front"
+    ]
+  },
+  "arms_up": {
+    "near_neighbor_groups": [
+      "arm_position_front"
+    ]
+  },
+  "basic_pose": {
+    "near_neighbor_group": {
+      "tags": [
+        "sitting",
+        "standing",
+        "kneeling",
+        "lying"
+      ],
+      "description": "基本姿态互斥组。一个画面只能是一种基本姿态",
+      "source": "Phase A audit (2026-05-27) — round 2 experiment findings"
+    }
+  },
+  "sitting": {
+    "near_neighbor_groups": [
+      "basic_pose"
+    ]
+  },
+  "standing": {
+    "near_neighbor_groups": [
+      "basic_pose"
+    ]
+  },
+  "kneeling": {
+    "near_neighbor_groups": [
+      "basic_pose"
+    ]
+  },
+  "lying": {
+    "near_neighbor_groups": [
+      "basic_pose"
+    ]
+  },
+  "dynamic_pose": {
+    "near_neighbor_group": {
+      "tags": [
+        "jumping",
+        "dancing",
+        "floating",
+        "flying",
+        "running"
+      ],
+      "description": "动态姿态近邻。语义高度重叠, 需精确区分",
+      "source": "Phase A audit (2026-05-27) — round 2 experiment findings"
+    }
+  },
+  "jumping": {
+    "near_neighbor_groups": [
+      "dynamic_pose"
+    ]
+  },
+  "dancing": {
+    "near_neighbor_groups": [
+      "dynamic_pose"
+    ]
+  },
+  "floating": {
+    "near_neighbor_groups": [
+      "dynamic_pose"
+    ]
+  },
+  "flying": {
+    "near_neighbor_groups": [
+      "dynamic_pose"
+    ]
+  },
+  "running": {
+    "near_neighbor_groups": [
+      "dynamic_pose"
+    ]
+  },
+  "hair_color_grey_white": {
+    "near_neighbor_group": {
+      "tags": [
+        "white_hair",
+        "grey_hair",
+        "silver_hair"
+      ],
+      "description": "白/灰/银发近邻。Phase 1+2 持续混淆",
+      "source": "Phase A audit (2026-05-27) — round 2 experiment findings"
+    }
+  },
+  "white_hair": {
+    "near_neighbor_groups": [
+      "hair_color_grey_white"
+    ]
+  },
+  "grey_hair": {
+    "near_neighbor_groups": [
+      "hair_color_grey_white"
+    ]
+  },
+  "silver_hair": {
+    "near_neighbor_groups": [
+      "hair_color_grey_white"
+    ]
+  },
+  "hair_accessory_ribbon": {
+    "near_neighbor_group": {
+      "tags": [
+        "hair_ribbon",
+        "hairclip",
+        "hair_tie",
+        "hair_scrunchie",
+        "hairband"
+      ],
+      "description": "发饰近邻。hair_ribbon=蝴蝶结丝带, hairclip=发夹, hair_tie=发绳, hair_scrunchie=布发圈, hairband=发箍",
+      "source": "Phase A audit (2026-05-27) — round 2 experiment findings"
+    }
+  },
+  "hair_ribbon": {
+    "near_neighbor_groups": [
+      "hair_accessory_ribbon"
+    ]
+  },
+  "hairclip": {
+    "near_neighbor_groups": [
+      "hair_accessory_ribbon"
+    ]
+  },
+  "hair_tie": {
+    "near_neighbor_groups": [
+      "hair_accessory_ribbon"
+    ]
+  },
+  "hair_scrunchie": {
+    "near_neighbor_groups": [
+      "hair_accessory_ribbon"
+    ]
+  },
+  "hairband": {
+    "near_neighbor_groups": [
+      "hair_accessory_ribbon"
+    ]
+  },
+  "head_antenna": {
+    "near_neighbor_group": {
+      "tags": [
+        "ahoge",
+        "antenna_hair",
+        "antennae",
+        "horns"
+      ],
+      "description": "头部突起近邻。ahoge=呆毛(1根), antenna_hair=天线发(多根), antennae=昆虫触角, horns=兽角",
+      "source": "Phase A audit (2026-05-27) — round 2 experiment findings"
+    }
+  },
+  "ahoge": {
+    "near_neighbor_groups": [
+      "head_antenna"
+    ]
+  },
+  "antenna_hair": {
+    "near_neighbor_groups": [
+      "head_antenna"
+    ]
+  },
+  "antennae": {
+    "near_neighbor_groups": [
+      "head_antenna"
+    ]
+  },
+  "horns": {
+    "near_neighbor_groups": [
+      "head_antenna"
+    ]
+  },
+  "ear_type": {
+    "near_neighbor_group": {
+      "tags": [
+        "cat_ears",
+        "fake_animal_ears",
+        "animal_ear_hairband",
+        "animal_ears"
+      ],
+      "description": "兽耳类型近邻。cat_ears=真猫耳, fake_animal_ears=假兽耳饰品, animal_ear_hairband=兽耳发箍, animal_ears=真兽耳(泛)",
+      "source": "Phase A audit (2026-05-27) — round 2 experiment findings"
+    }
+  },
+  "cat_ears": {
+    "near_neighbor_groups": [
+      "ear_type"
+    ]
+  },
+  "fake_animal_ears": {
+    "near_neighbor_groups": [
+      "ear_type"
+    ]
+  },
+  "animal_ear_hairband": {
+    "near_neighbor_groups": [
+      "ear_type"
+    ]
+  },
+  "animal_ears": {
+    "near_neighbor_groups": [
+      "ear_type"
+    ]
+  },
+  "gold_blonde": {
+    "near_neighbor_group": {
+      "tags": [
+        "gold",
+        "blonde_hair"
+      ],
+      "description": "跨类混淆。gold=黄金材质(object), blonde_hair=金发(body)。\"金\"字子串污染源",
+      "source": "Phase A audit (2026-05-27) — round 2 experiment findings"
+    }
+  },
+  "gold": {
+    "near_neighbor_groups": [
+      "gold_blonde"
+    ]
+  },
+  "blonde_hair": {
+    "near_neighbor_groups": [
+      "gold_blonde"
+    ]
+  },
+  "gaze_direction": {
+    "near_neighbor_group": {
+      "tags": [
+        "looking_at_viewer",
+        "looking_down",
+        "looking_afar",
+        "looking_at_another",
+        "averting_eyes"
+      ],
+      "description": "视线方向近邻。语义高度重叠, 精确区分困难",
+      "source": "Phase A audit (2026-05-27) — round 2 experiment findings"
+    }
+  },
+  "looking_at_viewer": {
+    "near_neighbor_groups": [
+      "gaze_direction"
+    ]
+  },
+  "looking_down": {
+    "near_neighbor_groups": [
+      "gaze_direction"
+    ]
+  },
+  "looking_afar": {
+    "near_neighbor_groups": [
+      "gaze_direction"
+    ]
+  },
+  "looking_at_another": {
+    "near_neighbor_groups": [
+      "gaze_direction"
+    ]
+  },
+  "averting_eyes": {
+    "near_neighbor_groups": [
+      "gaze_direction"
+    ]
+  },
+  "wet_face": {
+    "near_neighbor_group": {
+      "tags": [
+        "tears",
+        "sweat",
+        "wet_hair"
+      ],
+      "description": "面部湿润近邻。tears=眼泪, sweat=汗珠, wet_hair=湿发",
+      "source": "Phase A audit (2026-05-27) — round 2 experiment findings"
+    }
+  },
+  "tears": {
+    "near_neighbor_groups": [
+      "wet_face"
+    ]
+  },
+  "sweat": {
+    "near_neighbor_groups": [
+      "wet_face"
+    ]
+  },
+  "wet_hair": {
+    "near_neighbor_groups": [
+      "wet_face"
+    ]
+  },
+  "facial_hair_markings": {
+    "near_neighbor_group": {
+      "tags": [
+        "beard",
+        "whisker_markings",
+        "facial_hair"
+      ],
+      "description": "面部毛发 vs 面纹近邻。beard=真实胡须, whisker_markings=猫须状面纹, facial_hair=广义面部毛发",
+      "source": "Release Candidate Audit (2026-05-28)"
+    }
+  },
+  "beard": {
+    "near_neighbor_groups": [
+      "facial_hair_markings"
+    ]
+  },
+  "whisker_markings": {
+    "near_neighbor_groups": [
+      "facial_hair_markings"
+    ]
+  },
+  "facial_hair": {
+    "near_neighbor_groups": [
+      "facial_hair_markings"
+    ]
+  }
+}

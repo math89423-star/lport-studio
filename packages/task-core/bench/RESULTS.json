@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-11-30 17:34:27",
+  "python": "3.13.16",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "sqlite": "3.46.1",
+  "drain": {
+    "tasks": 1000,
+    "enqueue_ms": 76.86,
+    "enqueue_p50_ms": 0.031,
+    "enqueue_p95_ms": 0.065,
+    "drain_ms": 207.42,
+    "complete_p50_ms": 0.024,
+    "complete_p95_ms": 0.041,
+    "throughput_tasks_s": 4821.2,
+    "completed": 1000
+  },
+  "failure_chain": {
+    "chain_tasks": 100,
+    "propagate_ms": 12.94,
+    "failed": 1,
+    "skipped": 99
+  },
+  "lease_recovery": {
+    "tasks": 100,
+    "recovered": 100,
+    "recovery_ms": 0.64,
+    "queued_after": 100
+  }
+}

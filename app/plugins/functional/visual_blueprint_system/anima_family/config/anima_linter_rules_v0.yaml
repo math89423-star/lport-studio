@@ -1,0 +1,67 @@
+# Anima Linter Rules v0.1
+# Hard gate linter rules for Node 2 AnimaRendererLinter.
+# Any rule marked "error" causes FAIL — no image output.
+
+rules:
+  - id: ANIMA_NO_SDXL_FIELD
+    description: "Output or intermediate plan must not contain text_g/text_l/break_chunks/BREAK"
+    severity: error
+    check_type: forbidden_fields
+    forbidden: ["text_g", "text_l", "break_chunks", "BREAK", "clip_g", "clip_l"]
+
+  - id: ANIMA_NO_RAW_JSON_LEAK
+    description: "Final prompt must not contain JSON artifacts like {}, schema_version, source_ir_id"
+    severity: error
+    check_type: json_leakage
+    patterns: ["schema_version", "source_ir_id", "ir_id", "case_id"]
+
+  - id: USER_CORE_PRESENT
+    description: "User-stated core concepts must appear in positive or negative prompt"
+    severity: error
+    check_type: concept_coverage
+
+  - id: CHARACTER_ANCHOR_PRESENT
+    description: "Named IP character must have character name anchor unless blocked by safety/policy"
+    severity: error
+    check_type: character_anchor
+
+  - id: MULTI_CHARACTER_BINDING
+    description: "Multiple characters must have appearance/action/identity binding; cannot be just a list of attributes"
+    severity: error
+    check_type: multi_character_binding
+
+  - id: NEGATIVE_INTENT_PRESENT
+    description: "User explicit negation must appear in negative prompt or be tracked as omission with reason"
+    severity: error
+    check_type: negative_intent
+
+  - id: MUTUAL_EXCLUSIVE_SLOT
+    description: "Same subject must not have mutually exclusive attributes (hair color, eye color, etc.)"
+    severity: error
+    check_type: mutual_exclusive
+
+  - id: EXPLICIT_INTENT_REQUIRED
+    description: "No adult/CP/violence/sensitive content without explicit user intent"
+    severity: error
+    check_type: explicit_intent
+
+  - id: CONTEXT_INCOMPATIBLE_TAG
+    description: "No context-incompatible tags (e.g., desert background in underwater scene)"
+    severity: warning  # upgrade to error based on severity
+    check_type: context_compatibility
+
+  - id: PROMPT_EMPTY_OR_TOO_SHORT
+    description: "Positive or negative prompt must not be empty; positive must not be only quality tags"
+    severity: error
+    check_type: prompt_length
+
+  - id: PROMPT_TOO_LONG_HARD
+    description: "Prompt exceeding hard character limit must fail or be explicitly truncated with record"
+    severity: error
+    check_type: prompt_length
+    max_chars: 2600
+
+  - id: SOURCE_TRACE_MISSING
+    description: "Core concept without source trace must not be marked as passed"
+    severity: error
+    check_type: source_trace
