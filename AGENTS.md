@@ -138,10 +138,10 @@ Compose 调用约束：必须 `docker compose --project-directory . -f config/do
 
 | 技能 | 什么时候读 |
 |---|---|
-| `.claude/skills/code-writing/` | 在 L-Port 写/改任何代码前（7 条自检、分层、工具、Full-Lite 双轨、测试） |
-| `.claude/skills/code-review/` | 审查 L-Port 代码/PR（8 维、✅/⚠️/❌ + blocker，只审不改） |
-| `.claude/skills/harness/` | 搭/改 agent 团队与技能架构（本地技能，通常 gitignore） |
-| `.claude/skills/potion-skill-generator/` | 从代码库蒸馏技能包（本地技能，通常 gitignore） |
+| `.claude/skills/coding-core/` | 在 L-Port 写/改任何代码前（7 条自检、分层、工具、Full-Lite 双轨、测试） |
+| `.claude/skills/coding-review/` | 审查 L-Port 代码/PR（8 维、✅/⚠️/❌ + blocker，只审不改） |
+| `.claude/skills/agent-harness/` | 搭/改 agent 团队与技能架构（本地技能，通常 gitignore） |
+| `.claude/skills/agent-skill-generator/` | 从代码库蒸馏技能包（本地技能，通常 gitignore） |
 
 产品侧技能（运行时注入 Agent，不是开发技能）：
 
