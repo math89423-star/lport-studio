@@ -206,6 +206,17 @@ def _init_plugin_system(app):
         plugins_dir = next((p for p in candidates if p.exists()), candidates[0])
         loaded = plugin_loader.load_plugins_from_directory(plugins_dir)
 
+        # 本地私有插件目录（local-modules/plugins 挂载到 /app/local-plugins）：
+        # 存在即加载，无开关；不存在时行为与公开版完全一致。
+        local_candidates = [
+            Path('/app/local-plugins'),
+            Path.cwd() / 'local-modules' / 'plugins',
+        ]
+        local_dir = next((p for p in local_candidates if p.is_dir()), None)
+        if local_dir and local_dir != plugins_dir:
+            loaded += plugin_loader.load_plugins_from_directory(local_dir)
+            print(f"[PluginSystem] 本地插件目录已加载: {local_dir} | 累计 {len(loaded)} 个插件")
+
         print(f"[PluginSystem] 插件系统已初始化 | 已加载 {len(loaded)} 个插件")
 
     except Exception as e:

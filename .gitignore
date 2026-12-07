@@ -221,3 +221,6 @@ config/.env.production
 memory/
 # 另一私有项目 SuliAnimeCreator 的只读副本（canonical 在 Suli 侧）
 app/plugins/functional/_suli_staging/
+
+# 本地私有模块（NSFW 插件/工作流/词库，不入公开仓库）
+local-modules/

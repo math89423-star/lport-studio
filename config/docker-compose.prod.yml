@@ -136,6 +136,9 @@ services:
       # 片级缓存 + 运行留档（intent_blueprint v3.3）：容器重建不丢，便于对账
       - ./app/backend/data/blueprint_shards:/app/data/blueprint_shards
       - ./app/plugins:/app/plugins:ro
+      # 本地私有插件（NSFW 等，不入公开仓库）：
+      # local-modules/plugins/<name>/plugin.py → /app/local-plugins
+      - ./local-modules/plugins:/app/local-plugins:ro
       # 外部词库只读挂载：glossary_tools 运行时路径为 /third/sdxl_assets/glossary。
       # 不挂载时 tag_lookup / 标签核验在容器内会找不到词库，标成“未命中”。
       - ./third/sdxl_assets/glossary:/third/sdxl_assets/glossary:ro
@@ -203,6 +206,7 @@ services:
       - ./app/backend/data/libraries:/app/data/libraries
       - ./app/backend/data/blueprint_shards:/app/data/blueprint_shards
       - ./app/plugins:/app/plugins:ro
+      - ./local-modules/plugins:/app/local-plugins:ro
       - ${HOME}/.lport:/root/.lport:ro
       - ${LPORT_COMFYUI_MODELS_DIR:-/models}:/comfyui-models:rw
     command: ["python", "-m", "src.queue_worker"]
