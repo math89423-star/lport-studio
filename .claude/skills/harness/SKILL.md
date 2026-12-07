@@ -187,7 +187,7 @@ harness 交付收口为：
 【审计】现有 `.claude/skills` 4 个；无 `.claude/agents`；orchestrator 缺
 【产出】`.claude/agents/reviewer.md` / `qa.md` / `orchestrator.md`；对应技能；AGENTS.md 指针
 【验证】结构 6-1 通过；should/should-NOT 各 8 条；干跑 1 正常流 + 1 错误流
-【未决】是否保留 `lport-review` 作为轻量入口
+【未决】是否保留 `code-review` 作为轻量入口
 ```
 
 ## 反模式

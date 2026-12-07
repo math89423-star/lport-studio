@@ -8,7 +8,7 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash, Agent, AskUserQuestion
 
 # Codebase Skill Generator（potion-skill-generator）
 
-> 职责边界：本文件管「从代码库蒸馏技能包」的 5 阶段流水线与交付；单项目手写纪律归 `lport-code` / `lport-review`；搭 agent 团队 harness 归 `harness`。各阶段细节按需读 `references/phases.md` 对应 §，schema 按需查 `references/output-schemas.md`，不要预读全文。
+> 职责边界：本文件管「从代码库蒸馏技能包」的 5 阶段流水线与交付；单项目手写纪律归 `code-writing` / `code-review`；搭 agent 团队 harness 归 `harness`。各阶段细节按需读 `references/phases.md` 对应 §，schema 按需查 `references/output-schemas.md`，不要预读全文。
 
 ## 激活条件
 
