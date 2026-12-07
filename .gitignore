@@ -203,8 +203,6 @@ app/plugins/functional/visual_blueprint_system/blueprint_to_sdxl/glossary/_index
 # =========================
 # 11. 大体积二进制资产 / 本地备份（不入库）
 # =========================
-# SOM 分割模型权重（som_worker 运行期放置，可重新下载）
-app/backend/som_worker/mobile_sam.pt
 # h3_prompt 中文字体（Noto Sans CJK，公开可下载）
 app/plugins/functional/h3_prompt/assets/NotoSansCJK-Regular.ttc
 # 第三方视频项目克隆（自带 .git，另置）

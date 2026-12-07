@@ -21,7 +21,6 @@ AIGC 创作领域的垂直低代码编排平台：把生图/生视频链路中�
   ├──► [lport_backend]  Gunicorn :5000（4 worker × 4 thread，--preload，timeout 600s）
   │        ├──► [lport-mysql]  mysql:8.4  库 lport（compose 内网，无宿主端口）
   │        ├──► [lport-redis]  redis:8-alpine  GPU 探针缓存（compose 内网，无宿主端口）
-  │        ├──► [lport_som]    MobileSAM HTTP :8001（GPU 可选）
   │        ├──► 外部 ComfyUI   http://YOUR_COMFYUI_HOST:8188（GPU 机器）
   │        ├──► 云端 Provider  GPT-Image / Flux / NovelAI / Tsubaki（经宿主代理出网）
   │        └──► [searxng]      公共 infra（web_search 走它；DDG 直连为回退）
@@ -34,7 +33,6 @@ AIGC 创作领域的垂直低代码编排平台：把生图/生视频链路中�
 | 前端 | `lport_frontend` | `8080→80`（`FRONTEND_PORT`） | 多阶段构建；Nginx 反代 `/api/`，`client_max_body_size 50M` |
 | 后端 | `lport_backend` | 容器内 `5000` | Flask 3 + Gunicorn；健康检查 `/api/health`；只入队，不执行任务 |
 | 队列 worker | `lport_queue_worker` | — | 与 backend 同镜像；`python -m src.queue_worker`；唯一串行消费者 |
-| 分割 | `lport_som` | 容器内 `8001` | MobileSAM；输出写回 `data/outputs`（同卷 rw） |
 | 数据库 | `lport-mysql` | 容器内 `3306` | 项目自有实例，独立卷 `lport-mysql-data`；不发布宿主端口 |
 | 缓存 | `lport-redis` | 容器内 `6379` | GPU 探针状态共享缓存；不参与任务队列，不发布宿主端口 |
 | 隧道 | `lport_cloudflared` | — | `tunnel --url http://frontend:80` |
@@ -460,7 +458,7 @@ backend 容器 → http://host.docker.internal:5055/control（X-LPort-Token）
 
 - 唯一合法调用：项目根 + `docker compose --project-directory . -f config/docker-compose.prod.yml ...`。
 - `lport-mysql`、`lport-redis` 是项目自有实例；`mysql`/`redis`/`rabbitmq`/`searxng` 属公共 infra（external 网络 `infra`）。
-- 后端挂 `infra` + `lport_prod_network` 双网络；`NO_PROXY` 必须含 `mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,som,host.docker.internal,172.31.160.0/16...`，否则 DB 会被绕去代理。
+- 后端挂 `infra` + `lport_prod_network` 双网络；`NO_PROXY` 必须含 `mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,host.docker.internal,172.31.160.0/16...`，否则 DB 会被绕去代理。
 - 出网代理由 `LPORT_HTTP_PROXY` / `LPORT_HTTPS_PROXY` 注入，默认留空；变量用 `LPORT_` 前缀避免被宿主 shell 同名变量覆盖。
 
 ### 12.3 Nginx
@@ -483,7 +481,6 @@ backend 容器 → http://host.docker.internal:5055/control（X-LPort-Token）
 | 集成 | 位置 | 备注 |
 |---|---|---|
 | ComfyUI | `infrastructure/adapters/engine/comfyui_adapter.py` + `custom_nodes/ComfyUI-L-Port-Connector` | Connector 注入 JS 加载器 + 工作流/环境桥接 API |
-| SoM/MobileSAM | `app/backend/som_worker/`（`server.py`/`worker.py`） | 分割服务，GPU 可选 |
 | 云端 Provider | `infrastructure/adapters/engine/providers/` | GPT-Image / Flux / NovelAI / Tsubaki |
 | LLM/VLM | `services/ai/llm_service.py`、`api/settings/settings_llm.py` | OpenAI 兼容 + 本地 llama；上下文窗口动态探测 |
 | 搜索 | `services/ai/tools/web_search.py`；设置写 `api/settings/settings_search.py` | SearXNG（infra）或 DDG 直连回退 |

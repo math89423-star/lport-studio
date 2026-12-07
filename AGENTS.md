@@ -17,8 +17,8 @@ AIGC 创作领域的**垂直低代码编排平台**：把生图/生视频链路�
 |---|---|
 | 技术栈 | Flask 3 / SQLAlchemy / MySQL 8.4 / Vue 3 / VueFlow / Pinia / Naive UI / Tailwind 4 + DaisyUI / Vite 8 / pnpm |
 | 部署目录（真相源） | 仓库根目录（开发参照：WSL2 + RTX 4070 Ti 12G） |
-| 运行形态 | Docker Compose 七服务：`frontend`（Nginx+SPA+反代）/ `backend`（Gunicorn）/ `queue-worker`（独立串行消费）/ `som`（MobileSAM）/ `lport-redis`（GPU 探针状态缓存）/ `lport-mysql` / `cloudflared`；**直跑已退役** |
-| 端口 | 前端 `8080→80`；backend 容器内 `5000`（不对外）；som `8001`；MySQL 仅 compose 内网 `lport-mysql:3306`；Redis 仅 compose 内网 `lport-redis:6379`；前端 dev 热更 `5174` |
+| 运行形态 | Docker Compose 六服务：`frontend`（Nginx+SPA+反代）/ `backend`（Gunicorn）/ `queue-worker`（独立串行消费）/ `lport-redis`（GPU 探针状态缓存）/ `lport-mysql` / `cloudflared`；**直跑已退役** |
+| 端口 | 前端 `8080→80`；backend 容器内 `5000`（不对外）；MySQL 仅 compose 内网 `lport-mysql:3306`；Redis 仅 compose 内网 `lport-redis:6379`；前端 dev 热更 `5174` |
 | 执行器 | 持久任务队列 `PersistentTaskQueue`：API 提交入队，独立 `queue-worker` 单 worker 串行消费；Celery/RabbitMQ 不参与任务执行，Redis 仅作 GPU 探针状态缓存 |
 | 阶段 | 稳定期裁定仍在生效（`memory/plans/ARCHITECT_STABILIZATION_RULING.md`）：默认不开新功能线，先补现有能力最后一公里；解禁前先问架构师 |
 
@@ -90,7 +90,7 @@ cd <仓库根>
 bash cmd.bash start            # 拉起栈 + 前端 dev 热更
 bash cmd.bash start --no-dev   # 只拉容器
 bash cmd.bash status           # 容器 + dev 状态
-bash cmd.bash logs backend     # backend|frontend|som|tunnel|dev
+bash cmd.bash logs backend     # backend|frontend|queue|tunnel|dev
 bash cmd.bash restart backend  # 单服务重启
 bash cmd.bash rebuild backend  # 改 Dockerfile/依赖后
 bash cmd.bash dev stop         # 停 5174

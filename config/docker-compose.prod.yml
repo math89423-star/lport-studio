@@ -87,7 +87,6 @@ services:
       # GPU 探针状态缓存：走 compose 内网，不依赖 infra 网络的 redis 容器
       - REDIS_URL=redis://lport-redis:6379/0
       # SoM 分割服务（同 compose 内服务名直连）
-      - SOM_URL=http://som:8001
       # MySQL 走自有实例 lport-mysql（compose 内网服务名，2026-11-11 从 SuliBot-mysql 拆出）
       # 用户/密码复用 .env 的 DB_USER / DB_PASSWORD；.env 里的 localhost 串仅供宿主直跑
       - SERVER_DATABASE_URL=mysql+pymysql://${DB_USER}:${DB_PASSWORD}@lport-mysql:3306/${DB_NAME}
@@ -96,7 +95,7 @@ services:
       - INTENT_BLUEPRINT_SHARD_MODE=serial
       # 出口代理：容器**直连**境外站点会被路由挡掉（connect 报 "Network is unreachable"）。
       # 由 LPORT_HTTP_PROXY / LPORT_HTTPS_PROXY 注入；不配则直连。
-      # 内网服务名（mysql/som/...）与本地网段必须在 no_proxy 里，否则 DB 会被绕去代理。
+      # 内网服务名（mysql/lport-mysql/...）与本地网段必须在 no_proxy 里，否则 DB 会被绕去代理。
       # 变量名刻意用 LPORT_ 前缀：宿主 shell 里本来就有 NO_PROXY/HTTP_PROXY，
       # compose 插值时 **shell 优先于 .env**，同名会被 shell 的短名单覆盖
       # 。
@@ -104,8 +103,8 @@ services:
       - HTTPS_PROXY=${LPORT_HTTPS_PROXY:-}
       - http_proxy=${LPORT_HTTP_PROXY:-}
       - https_proxy=${LPORT_HTTPS_PROXY:-}
-      - NO_PROXY=${LPORT_NO_PROXY:-localhost,127.0.0.1,::1,mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,som,host.docker.internal,172.16.0.0/12,10.0.0.0/8,192.168.0.0/16}
-      - no_proxy=${LPORT_NO_PROXY:-localhost,127.0.0.1,::1,mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,som,host.docker.internal,172.16.0.0/12,10.0.0.0/8,192.168.0.0/16}
+      - NO_PROXY=${LPORT_NO_PROXY:-localhost,127.0.0.1,::1,mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,host.docker.internal,172.16.0.0/12,10.0.0.0/8,192.168.0.0/16}
+      - no_proxy=${LPORT_NO_PROXY:-localhost,127.0.0.1,::1,mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,host.docker.internal,172.16.0.0/12,10.0.0.0/8,192.168.0.0/16}
       # Steward 运行时：DSH 以非 root 的 steward 用户跑在独立会话工作区。
       # runtime/home 走 bind/命名卷，不进镜像；动态 provider/model/token 由后端写 --patch。
       - LPORT_STEWARD_RUNTIME=${LPORT_STEWARD_RUNTIME:-dsh}
@@ -158,8 +157,6 @@ services:
       - lport_prod_network
       - infra
     depends_on:
-      som:
-        condition: service_started
       lport-mysql:
         condition: service_healthy
       lport-redis:
@@ -190,15 +187,14 @@ services:
       - .env
     environment:
       - REDIS_URL=redis://lport-redis:6379/0
-      - SOM_URL=http://som:8001
       - SERVER_DATABASE_URL=mysql+pymysql://${DB_USER}:${DB_PASSWORD}@lport-mysql:3306/${DB_NAME}
       - INTENT_BLUEPRINT_SHARD_MODE=serial
       - HTTP_PROXY=${LPORT_HTTP_PROXY:-}
       - HTTPS_PROXY=${LPORT_HTTPS_PROXY:-}
       - http_proxy=${LPORT_HTTP_PROXY:-}
       - https_proxy=${LPORT_HTTPS_PROXY:-}
-      - NO_PROXY=${LPORT_NO_PROXY:-localhost,127.0.0.1,::1,mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,som,host.docker.internal,172.16.0.0/12,10.0.0.0/8,192.168.0.0/16}
-      - no_proxy=${LPORT_NO_PROXY:-localhost,127.0.0.1,::1,mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,som,host.docker.internal,172.16.0.0/12,10.0.0.0/8,192.168.0.0/16}
+      - NO_PROXY=${LPORT_NO_PROXY:-localhost,127.0.0.1,::1,mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,host.docker.internal,172.16.0.0/12,10.0.0.0/8,192.168.0.0/16}
+      - no_proxy=${LPORT_NO_PROXY:-localhost,127.0.0.1,::1,mysql,lport-mysql,redis,lport-redis,rabbitmq,searxng,host.docker.internal,172.16.0.0/12,10.0.0.0/8,192.168.0.0/16}
     volumes:
       - ./app/backend/src:/app/src:ro
       - ./dsh/profile:/opt/lport-dsh-profile:ro
@@ -224,32 +220,6 @@ services:
         condition: service_healthy
       lport-redis:
         condition: service_healthy
-
-  # ==========================================
-  # 2. SoM 分割服务 — MobileSAM (GPU 有则用，无则 CPU)
-  # ==========================================
-  som:
-    build:
-      context: ./app/backend/som_worker
-      dockerfile: Dockerfile
-    container_name: lport_som
-    restart: always
-    expose:
-      - "8001"
-    volumes:
-      # 拼图写回 pipeline_uploads/，与后端同卷，必须 rw
-      - ./app/backend/data/outputs:/app/data/outputs
-    environment:
-      - SOM_OUTPUTS=/app/data/outputs
-    networks:
-      - lport_prod_network
-    deploy:
-      resources:
-        reservations:
-          devices:
-            - driver: nvidia
-              count: 1
-              capabilities: [gpu]
 
   # Celery Worker 已摘除。
   # 如需恢复，参考 git 历史本文件 celery-worker 段。

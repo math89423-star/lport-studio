@@ -337,69 +337,6 @@ def ground_part():
         return fail(str(e))
 
 
-@pipeline_bp.route('/segment', methods=['POST', 'OPTIONS'])
-def segment_image():
-    """SoM 切块：原图 → 编号拼图 + mask 列表（无落盘原图，只存拼图）。
-
-    JSON body: { image }
-    响应 data: { panel_url, model_w, model_h, masks: [{id,x,y,w,h,area}] }
-    """
-    if request.method == 'OPTIONS':
-        return jsonify({}), 200
-    try:
-        from src.services.som_service import segment_image as _seg, SomError
-        payload = request.get_json(silent=True) or {}
-        image = payload.get('image') or payload.get('imageRef') or ''
-        if not image:
-            return bad_request('缺少 image（原图路径）')
-        try:
-            result = _seg(image)
-        except SomError as e:
-            return bad_request(str(e))
-        global_logger.info(
-            f"🧩 [pipeline/segment] {len(result['masks'])} 块 | {image[:48]}"
-        )
-        return ok(result)
-    except Exception as e:
-        global_logger.error(f"❌ [pipeline/segment] 失败: {e}", exc_info=True)
-        return fail(str(e))
-
-
-@pipeline_bp.route('/ground-all-parts', methods=['POST', 'OPTIONS'])
-def ground_all_parts():
-    """SoM 批量定位：切块 + VLM 一次指认全部件。
-
-    JSON body: { image, parts: [str...], vlm_config_id? }
-    响应 data: { model_w, model_h, panel_url, mapping: {序号: {mask_id,x,y,w,h}} }
-    """
-    if request.method == 'OPTIONS':
-        return jsonify({}), 200
-    try:
-        from src.services.som_service import ground_all_parts as _gall, SomError
-        payload = request.get_json(silent=True) or {}
-        image = payload.get('image') or payload.get('imageRef') or ''
-        parts = payload.get('parts') or []
-        if not image:
-            return bad_request('缺少 image（原图路径）')
-        if not isinstance(parts, list) or not parts:
-            return bad_request('缺少 parts（部件列表）')
-        try:
-            result = asyncio.run(_gall(image, parts, payload.get('vlm_config_id') or ''))
-        except SomError as e:
-            return bad_request(str(e))
-        global_logger.info(f"🎯 [pipeline/ground-all-parts] {len(parts)} 部件已指认")
-        return ok(result)
-    except Exception as e:
-        global_logger.error(f"❌ [pipeline/ground-all-parts] 失败: {e}", exc_info=True)
-        return fail(str(e))
-
-
-def _suli_base():
-    """Anime(Suli) 接口基址：容器内走 host.docker.internal，宿主直跑用 127.0.0.1。"""
-    import os as _os
-    return (_os.environ.get('SULI_API_BASE') or 'http://host.docker.internal:5001').rstrip('/')
-
-
 @pipeline_bp.route('/push-shots-to-suli', methods=['POST', 'OPTIONS'])
 def push_shots_to_suli():
     """故事板回执代理：把 story_text 的 shots 推给 Anime scriptboard。

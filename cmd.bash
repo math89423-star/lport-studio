@@ -1,6 +1,6 @@
 #!/bin/bash
 # L-Port 容器启动脚本 (2026-10-15 起：直跑已退役，统一走 docker)
-# 栈: frontend(:8080→80) / backend / som(GPU) / cloudflared
+# 栈: frontend(:8080→80) / backend / queue-worker / cloudflared
 # 数据经 bind 挂载落在 ./app/backend/data/，down 不丢数据
 # 前端 dev 热更 (vite :5173) 走 dev 子命令，不属于容器栈
 # 用法：bash cmd.bash [start|stop|restart|rebuild|status|logs|build|dev]
@@ -145,7 +145,7 @@ case "${1:-start}" in
         echo "  dev : http://127.0.0.1:5173（热更；不需要时加 --no-dev）"
         echo "  后端: 经前端 /api/ 反代（容器内 backend:5000，不对外暴露）"
         echo "  队列: queue-worker 独立串行消费 task_logs"
-        echo "  查看: bash cmd.bash logs [backend|frontend|queue|som|dev]"
+        echo "  查看: bash cmd.bash logs [backend|frontend|queue|dev]"
         echo "  停止: bash cmd.bash stop（容器 + dev）"
         echo "  状态: bash cmd.bash status"
         ;;
@@ -221,7 +221,6 @@ case "${1:-start}" in
                 backend|be) SERVICE="backend" ;;
                 frontend|fe) SERVICE="frontend" ;;
                 queue|worker|qw) SERVICE="queue-worker" ;;
-                som)        SERVICE="som" ;;
                 tunnel|cf)  SERVICE="cloudflared" ;;
                 dev)        SERVICE="dev" ;;
             esac
@@ -235,7 +234,7 @@ case "${1:-start}" in
             fi
         elif [ -z "$SERVICE" ]; then
             echo -e "${GREEN}─── 实时日志 (Ctrl+C 退出) ───${NC}"
-            $COMPOSE logs "${TAIL_ARGS[@]}" backend frontend queue-worker som 2>/dev/null
+            $COMPOSE logs "${TAIL_ARGS[@]}" backend frontend queue-worker 2>/dev/null
         else
             echo -e "${GREEN}─── $SERVICE (Ctrl+C 退出) ───${NC}"
             $COMPOSE logs "${TAIL_ARGS[@]}" "$SERVICE" 2>/dev/null || echo "(无日志)"
@@ -250,10 +249,9 @@ case "${1:-start}" in
         echo "  restart [服务]       重启容器（默认全部）"
         echo "  rebuild [服务]       重新构建镜像并拉起（默认全部）"
         echo "  status             查看容器状态（含 dev）"
-        echo "  logs [服务]         查看日志 (backend|frontend|queue|som|tunnel|dev，默认四核心并排实时)"
+        echo "  logs [服务]         查看日志 (backend|frontend|queue|tunnel|dev，默认三核心并排实时)"
         echo "    bash cmd.bash logs              四核心并排实时"
         echo "    bash cmd.bash logs queue        队列 worker 实时"
-        echo "    bash cmd.bash logs som          分割服务实时"
         echo "    bash cmd.bash logs backend -n   后端最近 100 行 (静态)"
         echo "    bash cmd.bash logs dev          前端 dev 热更日志"
         echo "  build [服务]        重新构建镜像 (默认全部)"

@@ -79,7 +79,7 @@
 bash cmd.bash start             # 前端 http://localhost:8080，dev http://127.0.0.1:5174
 bash cmd.bash start --no-dev    # 只拉容器
 bash cmd.bash status            # 容器与 dev 状态
-bash cmd.bash logs backend      # backend | frontend | queue | som | tunnel | dev
+bash cmd.bash logs backend      # backend | frontend | queue | tunnel | dev
 ```
 
 生产部署：
@@ -150,7 +150,7 @@ python -m app.plugins.functional.visual_blueprint_system.intent_blueprint.plugin
   </tr>
   <tr>
     <td width="50%" valign="top"><sub>07 · 执行</sub><br /><b>持久队列，单 worker 串行</b><br /><sub><code>PersistentTaskQueue</code> 提交只入队；<code>queue-worker</code> 独立消费；三定律：串行、多输入等齐、上游异常 → 下游 <code>SKIPPED</code>。</sub></td>
-    <td width="50%" valign="top"><sub>08 · 规模</sub><br /><b>39 蓝图 · 24 表 · 7 服务</b><br /><sub>39 个 API 蓝图 / 40 次注册；24 张表（含 Steward 3 张）；7 个 Compose 服务；前端 17 个 features / 11 个 store。</sub></td>
+    <td width="50%" valign="top"><sub>08 · 规模</sub><br /><b>39 蓝图 · 24 表 · 6 服务</b><br /><sub>39 个 API 蓝图 / 40 次注册；24 张表（含 Steward 3 张）；6 个 Compose 服务；前端 17 个 features / 11 个 store。</sub></td>
   </tr>
 </table>
 
@@ -205,14 +205,13 @@ flowchart TB
     CL --> G
 ```
 
-当前形态是 Docker Compose 七服务；直跑已退役，后端固定容器内 `5000`，对外统一经前端 Nginx 反代。
+当前形态是 Docker Compose 六服务；直跑已退役，后端固定容器内 `5000`，对外统一经前端 Nginx 反代。
 
 | 服务 | 在舞台上的位置 | 端口 |
 | --- | --- | --- |
 | `lport_frontend` | Nginx：SPA + `/api` 反代 + WebSocket upgrade | `8080 → 80` |
 | `lport_backend` | Flask 3 + Gunicorn：路由、入队、Agent；不执行任务 | 容器内 `5000` |
 | `lport_queue_worker` | 持久队列唯一消费者：单 worker 串行执行 | — |
-| `lport_som` | MobileSAM：分割服务（GPU 可选） | 容器内 `8001` |
 | `lport-redis` | GPU 探针状态共享缓存；不参与任务队列 | 容器内 `6379` |
 | `lport-mysql` | MySQL 8.4：项目自有实例，独立卷 | 容器内 `3306` |
 | `lport_cloudflared` | Cloudflare Tunnel：公网入口，隐藏宿主 IP | `frontend:80` |
@@ -314,7 +313,7 @@ plugin.execute({...})                                # 台上：节点图执行
 | **前端** | Vue 3.5 · TypeScript 5.9 · Vite 8 · Pinia 3 · VueFlow · Naive UI · Tailwind 4 + DaisyUI |
 | **后端** | Python 3.13 · Flask 3 · Gunicorn · SQLAlchemy 2 · Pydantic v2 |
 | **数据** | MySQL 8.4（`lport-mysql` 自有实例，独立卷） |
-| **运行** | Docker Compose 七服务 · Nginx · Cloudflare Tunnel |
+| **运行** | Docker Compose 六服务 · Nginx · Cloudflare Tunnel |
 | **AI** | OpenAI 兼容 LLM / 本地 llama / SearXNG；ComfyUI / GPT-Image / Flux / NovelAI / Tsubaki |
 
 ## 公开核心 · 可复核基准
@@ -340,7 +339,7 @@ plugin.execute({...})                                # 台上：节点图执行
 | --- | --- |
 | 前端测试 | 11 文件 / 98 用例全绿；`vue-tsc -b && vite build` 通过 |
 | 后端测试 | `pytest tests/ -q` → **930 passed / 24 skipped / 78 xfailed，0 failed**。78 项是停在重构前契约上的已知漂移（私有 helper 改名、`web_search` 返回值改 dataclass、部署模式兼容层退役等 22 个文件），逐条登记在 `app/backend/tests/known_drift.py`，修好一项删一行 |
-| 运行态 | Compose 七服务全部 healthy；`/api/workflows/`、`/api/tasks/`、`/api/system/gpus/` 冒烟通过 |
+| 运行态 | Compose 六服务全部 healthy；`/api/workflows/`、`/api/tasks/`、`/api/system/gpus/` 冒烟通过 |
 
 > 后端套件能完整跑完（约 1.7 分钟）。`xfail` 不是把红灯藏起来：账本与被测代码同库同评审，新增失败不会被吞，存量债务也看得见。
 >
