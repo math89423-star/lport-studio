@@ -2,6 +2,14 @@
 # L-Port 容器入口：准备 DSH profile 与可写目录，再 exec 原命令。
 set -eu
 
+# dsh 二进制由镜像自带（/opt/dsh/<版本>），缺了就是构建有问题：
+# 直接失败，别等 agent 调用时才报 dsh binary not found。
+DSH_BIN_LOCAL="${LPORT_STEWARD_DSH_BIN:-/opt/dsh/0.2.2-rc.5/bin/dsh}"
+if [ ! -x "$DSH_BIN_LOCAL" ]; then
+  echo "[entrypoint] FATAL: dsh binary missing: $DSH_BIN_LOCAL" >&2
+  exit 1
+fi
+
 DSH_HOME="${DSH_HOME:-/home/steward/.dsh}"
 DSH_PROFILE="${DSH_PROFILE:-lport}"
 

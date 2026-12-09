@@ -101,7 +101,7 @@ class Config:
     # Steward 运行时：direct = 旧的 LLMService.chat_with_tools；dsh = DeepSeek Harness
     # 一会话一 dsh session，DSH 负责文件/命令/检索，Steward 工具经 MCP 桥接。
     STEWARD_RUNTIME = (os.environ.get('LPORT_STEWARD_RUNTIME') or 'dsh').strip().lower()
-    STEWARD_DSH_BIN = (os.environ.get('LPORT_STEWARD_DSH_BIN') or '/opt/dsh/0.2.0-rc.2/bin/dsh').strip()
+    STEWARD_DSH_BIN = (os.environ.get('LPORT_STEWARD_DSH_BIN') or '/opt/dsh/0.2.2-rc.5/bin/dsh').strip()
     STEWARD_DSH_HOME = (os.environ.get('LPORT_STEWARD_DSH_HOME') or os.path.join(BASE_DIR, 'data', 'dsh_home')).strip()
     STEWARD_DSH_PROFILE = (os.environ.get('LPORT_STEWARD_DSH_PROFILE') or 'lport').strip()
     STEWARD_DSH_TIMEOUT_S = int(os.environ.get('LPORT_STEWARD_DSH_TIMEOUT_S', '300'))

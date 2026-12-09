@@ -1,12 +1,23 @@
 # backend/Dockerfile — L-Port Flask API Server
 FROM node:24-bookworm-slim AS node-runtime
 
+# dsh 运行时构建期装进本镜像：每个项目自带一份，不依赖宿主安装/挂载。
+FROM node:24-bookworm-slim AS dsh-runtime
+ARG DSH_VERSION=0.2.2-rc.5
+ARG NPM_REGISTRY=https://registry.npmmirror.com
+RUN npm install -g --prefix "/opt/dsh/${DSH_VERSION}" "@deepseek-ai/dsh@${DSH_VERSION}" \
+      --registry="${NPM_REGISTRY}" --no-audit --no-fund \
+      --allow-scripts=@deepseek-ai/dsh-subprocess-local,koffi,node-pty,protobufjs \
+ && test -x "/opt/dsh/${DSH_VERSION}/bin/dsh" \
+ && test -d "/opt/dsh/${DSH_VERSION}/lib/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-base" \
+ && test -d "/opt/dsh/${DSH_VERSION}/lib/node_modules/@deepseek-ai/dsh/node_modules/@deepseek-ai/dsh-headless"
+
 FROM python:3.13-slim
 
 WORKDIR /app
 
 # 系统依赖 (gcc/python3-dev 为 mysqlclient 等包编译所需)
-# Node 24 只复制二进制与全局模块；DSH runtime 本体由 Compose 挂载到 /opt/dsh。
+# Node 24 只复制二进制与全局模块；DSH runtime 由 dsh-runtime 阶段装进 /opt/dsh/<版本>。
 # 替换为清华 Debian 镜像源 (国内加速)
 RUN sed -i 's|http://deb.debian.org|http://mirrors.tuna.tsinghua.edu.cn|g' /etc/apt/sources.list.d/debian.sources 2>/dev/null; \
     sed -i 's|http://deb.debian.org|http://mirrors.tuna.tsinghua.edu.cn|g' /etc/apt/sources.list 2>/dev/null; \
@@ -25,6 +36,13 @@ RUN ln -sf ../lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
 
 COPY requirements.txt .
 RUN pip install --no-cache-dir -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt
+
+# 镜像内 dsh 运行时（构建期安装；steward 用户需要可读可执行）
+# 放在 pip 之后：dsh 升版不会把 Python 依赖层一起打掉
+ARG DSH_VERSION=0.2.2-rc.5
+LABEL dsh.version=${DSH_VERSION}
+COPY --from=dsh-runtime /opt/dsh /opt/dsh
+RUN chmod -R a+rX /opt/dsh
 
 COPY . .
 

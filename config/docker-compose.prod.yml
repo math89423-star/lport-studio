@@ -75,6 +75,9 @@ services:
     build:
       context: ./app/backend
       dockerfile: Dockerfile
+      args:
+        # dsh 版本构建期装进镜像（/opt/dsh/<版本>），改这里需重建
+        DSH_VERSION: ${DSH_VERSION:-0.2.2-rc.5}
     container_name: lport_backend
     restart: always
     extra_hosts:
@@ -108,7 +111,8 @@ services:
       # Steward 运行时：DSH 以非 root 的 steward 用户跑在独立会话工作区。
       # runtime/home 走 bind/命名卷，不进镜像；动态 provider/model/token 由后端写 --patch。
       - LPORT_STEWARD_RUNTIME=${LPORT_STEWARD_RUNTIME:-dsh}
-      - LPORT_STEWARD_DSH_BIN=/opt/dsh/0.2.0-rc.2/bin/dsh
+      - DSH_VERSION=${DSH_VERSION:-0.2.2-rc.5}
+      - LPORT_STEWARD_DSH_BIN=/opt/dsh/${DSH_VERSION:-0.2.2-rc.5}/bin/dsh
       - LPORT_STEWARD_DSH_HOME=/home/steward/.dsh
       - LPORT_STEWARD_DSH_PROFILE=lport
       - LPORT_STEWARD_WORKSPACE_ROOT=/app/data/steward_workspace
@@ -149,9 +153,9 @@ services:
       # Steward 模型下载落盘：宿主模型目录，由 LPORT_COMFYUI_MODELS_DIR 指定。
       # 仅 backend 需要执行下载；queue-worker 同步挂载以便后续执行链复用。
       - ${LPORT_COMFYUI_MODELS_DIR:-/models}:/comfyui-models:rw
-      # DSH 运行时与 profile：runtime 只读挂载，profile 由 entrypoint 复制进
-      # $DSH_HOME/profiles/lport；home 用命名卷保存 DSH 会话与凭据。
-      - ./dsh-runtime:/opt/dsh:ro
+      # DSH 运行时已打进镜像（/opt/dsh/<版本>，见 app/backend/Dockerfile）：
+      # 不再挂载宿主 dsh-runtime/；profile 仍由 entrypoint 复制进
+      # $DSH_HOME/profiles/lport，home 用命名卷保存 DSH 会话与凭据。
       - ./dsh/profile:/opt/lport-dsh-profile:ro
       - lport-dsh-home:/home/steward/.dsh
       # 每会话独立工作区；backend 重建不丢 DSH 会话文件。
@@ -180,6 +184,8 @@ services:
     build:
       context: ./app/backend
       dockerfile: Dockerfile
+      args:
+        DSH_VERSION: ${DSH_VERSION:-0.2.2-rc.5}
     container_name: lport_queue_worker
     restart: always
     extra_hosts:
