@@ -1,0 +1,10 @@
+# L-Port 运行时技能清单：由 Agent-Skills 拉取，不在本仓维护正文。
+# 每行一个路径，相对 Agent-Skills/skills/；同步时扁平化到 profile 的 skills/。
+tool/lport-incident-response
+tool/lport-model-curation
+tool/lport-model-routing
+tool/lport-plugin-ops
+tool/lport-prompt-bridge
+tool/lport-resource-ops
+tool/lport-steward-ops
+tool/lport-workflow-triage

@@ -13,8 +13,9 @@
 - id: tool-web
   disabled: true
 
-# 资源管家技能包：运行目录对 steward 可写，便于审批式启停；启动时由 entrypoint
-# 从只读源同步。目录结构为 <skill-name>/SKILL.md。
+# 资源管家技能包：源目录由 scripts/sync-skills.sh 从 Agent-Skills 生成；运行目录对
+# steward 可写，便于审批式启停，启动时由 entrypoint 从只读源同步。目录结构为
+# <skill-name>/SKILL.md。
 - id: skill-filesystem
   config:
     includeDefaultRoots: true

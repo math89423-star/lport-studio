@@ -110,8 +110,14 @@ show_status() {
     dev_status
 }
 
+sync_skills() {
+    echo "同步 Agent-Skills 运行时技能..."
+    bash "$ROOT/scripts/sync-skills.sh" || { echo "技能同步失败，已停止"; exit 1; }
+}
+
 case "${1:-start}" in
     start)
+        sync_skills
         SKIP_DEV=0
         for arg in "$@"; do
             case "$arg" in
@@ -172,6 +178,7 @@ case "${1:-start}" in
         ;;
 
     rebuild)
+        sync_skills
         shift || true
         echo "=== L-Port 重新构建并拉起 ${*:-（全部）} ==="
         if [ $# -eq 0 ]; then

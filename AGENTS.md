@@ -148,7 +148,7 @@ Compose 调用约束：必须 `docker compose --project-directory . -f config/do
 | 位置 | 内容 |
 |---|---|
 | `app/backend/src/skills/` | 6 个模型族基座（anima / cloud_nl / flux / novelai / sdxl / tsubaki）+ `intent-expander` + `params` |
-| `dsh/profile/lport/skills/` | 8 个运行时技能：总管/显存资源/模型路由/提示词桥/模型策展/工作流/异常/插件 |
+| `dsh/profile/lport/skills/` | 8 个运行时技能：总管/显存资源/模型路由/提示词桥/模型策展/工作流/异常/插件；由 `scripts/sync-skills.sh` 从 Agent-Skills 同步，正文不在本仓 |
 | `app/plugins/functional/visual_blueprint_system/` | VBS：意图/视觉/检索审查/组装 + 各模型族转写器 + 角色表/漫画分页/Anima 专用节点 |
 | `app/plugins/functional/story_text/`、`prompt_vision/`、`seg_prompt/`、`video_prompt/`、`h3_prompt/` | 故事文本、图像描述、分段提示、视频提示词（PixAI/H3） |
 | `app/plugins/functional/pipeline_static_reviewer/` | Phase A 静态审查（14 linter / Proposal 回路，温冻结） |
